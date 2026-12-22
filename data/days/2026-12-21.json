@@ -1,0 +1,301 @@
+{
+  "label": "2026年12月21日",
+  "topics": [
+    {
+      "id": "t-20261221-1",
+      "category": "綠色與交通",
+      "badgeColor": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200",
+      "title": "綠色轉型與氫能／新能源交通工具基建部署",
+      "summary": "為落實2050年碳中和目標，政府積極推進電動商用車與氫能雙層巴士試驗，並修訂氣體安全法例以支援加氫站與充電網絡擴建，但仍面對基建選址、高昂購車成本及標準制定挑戰。",
+      "keyPoints": [
+        "2050碳中和",
+        "氫能巴士試驗",
+        "充電與加氫基建"
+      ],
+      "references": [
+        {
+          "title": "環境及生態局 — 《香港氣候行動藍圖2050》",
+          "source": "環境及生態局",
+          "summary": "提供「綠色運輸」減碳目標與2035年前碳排放減半的中期路線圖。",
+          "url": "https://www.eeb.gov.hk/"
+        },
+        {
+          "title": "政府新聞公報 — 《香港氫能發展策略》最新進度",
+          "source": "政府新聞公報",
+          "summary": "說明政府在法規完善、標準制定、市場配合及審慎推進氫能試驗的四大支柱。",
+          "url": "https://www.info.gov.hk/"
+        },
+        {
+          "title": "立法會環境事務委員會 — 新能源公共交通配套與補貼",
+          "source": "立法會秘書處",
+          "summary": "討論專營巴士公司轉型成本、充電/加氫用地供應與票價穩定之間的權衡。",
+          "url": "https://www.legco.gov.hk/"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "需修訂《氣體安全條例》以規管氫燃料儲存及運送，並協調環境局、機電工程署及運輸署的審批流程。",
+          "economic": "新能源車輛及加氫基建初期成本高昂，若單靠現金補貼會加重財政負擔，需配合綠色債券與規模化採購降本。",
+          "social": "市民關注加氫站鄰近住宅的潛在安全風險，以及車隊轉型成本會否轉嫁至巴士與的士車費。",
+          "env_culture": "大幅減少路邊空氣污染物及碳排放，提升市民健康與綠色城市形象。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府",
+            "interest": "達成減碳指標同時維持公共交通票價穩定",
+            "constraint": "財政預算緊縮及土地資源稀缺（難覓加氫/快充用地）"
+          },
+          {
+            "role": "巴士／運輸營運商",
+            "interest": "獲取基建支援與長期回報保障",
+            "constraint": "氫能供應鏈尚未成熟，維修人員需重新培訓"
+          },
+          {
+            "role": "前線司機與維修技工",
+            "interest": "駕駛續航力穩定、操作安全簡便",
+            "constraint": "擔心新技術安全標準與職業技能轉型"
+          },
+          {
+            "role": "市民／乘客",
+            "interest": "享有更寧靜清新的乘車環境且不大幅加價",
+            "constraint": "對住宅區附近設加氫設施存在「鄰避效應」"
+          },
+          {
+            "role": "學界／工程界",
+            "interest": "研發適合香港高溫高濕及斜坡路況的電池與氫能系統",
+            "constraint": "缺乏大規模本土測試場景與數據"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "限於車廠內進行氫能與快充試驗，並完成氣體安全法例修訂。",
+          "medium_term": "逐步擴大充電網絡與區域加氫站，推動規模化採購降低單價。",
+          "long_term": "實現公共交通工具全面零排放，與大灣區建立綠色氫能供應鏈。",
+          "criteria_and_tradeoff": "以「減碳效能、安全可靠性、票價可負擔性」比較：氫能適合長途及高負荷巴士，純電適合市區短途，應採取「多技術路線並行」而非押注單一方案。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "成因在於運輸業為香港第二大碳排放源（Why）；須用 5W2H 檢視基建選址（Where）、氫氣來源（What）及風險監測（How）。",
+          "comparison": "可對照內地佛山及歐洲城市的氫能示範區經驗，學習其安全間距標準與公眾教育策略。"
+        },
+        "three_step_flow": {
+          "step1_focus": "關鍵字：「基建部署」「綠色轉型」；身分：評估新能源交通政策可行性。",
+          "step2_angles": "選取「環境與經濟層面」＋「持份者（營運商 vs 市民鄰避效應）」＋「時間軸」。",
+          "step3_loop": "論點（單靠補貼購車難以實現全面轉型）→ 機制（充電與加氫基建不足才是窒礙商業採用的根本樽頸）→ 例證（《香港氫能發展策略》及立法會討論）→ 判斷：政府應優先投資共用的加氫/充電基建用地並加強法規透明度，同時保持電動與氫能並行發展。"
+        }
+      }
+    },
+    {
+      "id": "t-20261221-2",
+      "category": "土地與基建",
+      "badgeColor": "bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200",
+      "title": "簡樸房規管制度落地與基層住戶安置支援",
+      "summary": "為逐步告別劣質「劏房」，政府推行「簡樸房」登記及認證制度，訂立最低面積、消防與衛生標準。政策落地的關鍵在於精準把控寬限期與過渡期安置支援，避免逼遷潮或租金飆升。",
+      "keyPoints": [
+        "簡樸房規管",
+        "告別劣質劏房",
+        "基層安置過渡"
+      ],
+      "references": [
+        {
+          "title": "房屋局 — 簡樸房規管制度與公營房屋供應",
+          "source": "房屋局",
+          "summary": "提供簡樸房法定最低標準（面積、通風、獨立廁所、消防）及登記寬限期安排。",
+          "url": "https://www.hb.gov.hk/"
+        },
+        {
+          "title": "立法會房屋事務委員會 — 取締劣質劏房與安置配套",
+          "source": "立法會秘書處",
+          "summary": "記錄社福團體與政黨對業主提早收樓、改裝成本轉嫁租金及過渡性房屋接駁的關注。",
+          "url": "https://www.legco.gov.hk/"
+        },
+        {
+          "title": "行政長官施政報告 — 完善房屋階梯與安居樂業",
+          "source": "香港特別行政區政府施政報告",
+          "summary": "將簡樸房規管與「簡約公屋」供應時間表互相對接，構築清晰的基層住屋保障網。",
+          "url": "https://www.policyaddress.gov.hk/"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "需動員房屋局、屋宇署及消防處共同執法，並打擊無牌經營及偽造認證。",
+          "economic": "業主須承擔改裝成合規簡樸房的資本開支，可能令低價租盤短期減少並推高租金。",
+          "social": "長遠大幅改善基層市民與兒童的居住安全及身心健康，但過渡期若安置不足易引發流離失所。",
+          "env_culture": "消除隱患舊樓的衛生與消防黑點，提升舊區社區宜居度。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府",
+            "interest": "根除不適切居所、提升城市民生形象",
+            "constraint": "執法成本高，須確保安置盤源能趕上取締進度"
+          },
+          {
+            "role": "業主／營運者",
+            "interest": "獲取穩定租金回報並減低改裝合規成本",
+            "constraint": "部分舊樓結構難以加裝獨立窗戶或符合防火標準"
+          },
+          {
+            "role": "社福機構／服務隊",
+            "interest": "協助弱勢租戶順利過渡至合規居所",
+            "constraint": "人手有限，面對跨區搬遷的學童與長者個案複雜"
+          },
+          {
+            "role": "基層租戶",
+            "interest": "住得安全且負擔得起，盡量維持原有社區網絡",
+            "constraint": "議價能力弱，易受逼遷或隱性加租影響"
+          },
+          {
+            "role": "學界／測量專業",
+            "interest": "制定務實可執行的認證技術指引",
+            "constraint": "需在「安全底線」與「改裝可行性」間取得平衡"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "推行登記期與市場觀望，部分高風險劏房業主可能提早退場。",
+          "medium_term": "「簡約公屋」大批落成承接剛性需求，合規簡樸房供應趨於穩定。",
+          "long_term": "劣質劏房絕跡，形成「公屋＋過渡房屋＋合規私營簡樸房」健康階梯。",
+          "criteria_and_tradeoff": "以「居住安全、租金可負擔性、過渡平穩度」權衡：若「一刀切」立即取締必釀成逼遷危機，採取「先登記、分批認證、先有安置後執法」最為穩妥。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "成因是公屋供應滯後加上舊樓監管漏洞（Why）；需透過 5W2H 檢視認證範圍（What）、分區執法次序（Where/When）及社區服務隊支援（How）。",
+          "comparison": "可參考倫敦及東京對私營分租單位（HMOs）的發牌與安全檢查機制，但須結合香港極高地價與高密度居住現實。"
+        },
+        "three_step_flow": {
+          "step1_focus": "關鍵字：「規管制度落地」「基層安置支援」；身分：設計風險紓緩措施的政務主任。",
+          "step2_angles": "選取「社會與管治層面」＋「持份者（租戶 vs 業主）」＋「時間軸（先安置後取締）」。",
+          "step3_loop": "論點（立例定標準只是第一步）→ 機制（若同期缺乏足夠替代盤源，嚴格執法反會令租戶承受加租或流離風險）→ 例證（房屋局寬限期與簡約公屋供應預測）→ 判斷：必須以「地區簡約公屋與公屋落成量」作為有序執法的先決條件，並設立搬遷津貼與租務法律支援。"
+        }
+      }
+    },
+    {
+      "id": "t-20261221-3",
+      "category": "創科與數碼",
+      "badgeColor": "bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-200",
+      "title": "跨境數據流動與粵港澳大灣區智慧政務協同",
+      "summary": "為促進粵港澳大灣區人流、物流與資金流「軟聯通」，政府推動「跨境通辦」自助服務及《大灣區標準合同》便利數據安全合規流動，但同時須守住個人資料私隱與數據安全底線。",
+      "keyPoints": [
+        "跨境數據流動",
+        "大灣區標準合同",
+        "跨境通辦政務"
+      ],
+      "references": [
+        {
+          "title": "數字政策辦公室 — 大灣區跨境數據流動與標準合同",
+          "source": "數字政策辦公室",
+          "summary": "介紹《粵港澳大灣區（內地、香港）個人信息跨境流動標準合同》的便利措施與適用範圍。",
+          "url": "https://www.digitalpolicy.gov.hk/"
+        },
+        {
+          "title": "政府新聞公報 — 政務服務「跨境通辦」與「智方便」協同",
+          "source": "政府新聞公報",
+          "summary": "列出香港於大灣區內地城市設立自助服務機及推動身分認證互通的最新成果。",
+          "url": "https://www.info.gov.hk/"
+        },
+        {
+          "title": "行政長官施政報告 — 建設數字政府與數據要素市場",
+          "source": "香港特別行政區政府施政報告",
+          "summary": "闡述政府透過開放數據、AI政務應用與跨境合規便利化推動智慧城市群發展。",
+          "url": "https://www.policyaddress.gov.hk/"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "需在「一國兩制」不同法律體系下進行規則銜接，確保香港個人資料私隱條例與內地數據安全法合規對接。",
+          "economic": "大幅降低金融、醫療及電商企業的跨境合規審查成本，鞏固香港國際數據樞紐地位。",
+          "social": "便利在內地生活、就學與養老的港人透過「智方便」與「跨境通辦」處理證件及醫療病歷。",
+          "env_culture": "無紙化跨境政務減少實體往返與紙本消耗，促進大灣區一小時優質生活圈。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府／數字辦",
+            "interest": "推動智慧政務融合與維護香港國際營商信譽",
+            "constraint": "須在促進數據流通與守住數據主權／私隱間取得平衡"
+          },
+          {
+            "role": "跨境企業（金融／醫療）",
+            "interest": "簡化合規程序以降低營運與審批時間成本",
+            "constraint": "中小企缺乏專職數據合規法律團隊"
+          },
+          {
+            "role": "前線政務／醫護",
+            "interest": "快速安全查閱跨境授權病歷或文件",
+            "constraint": "系統介面與編碼標準尚未完全統一"
+          },
+          {
+            "role": "市民／跨境港人",
+            "interest": "免卻兩地奔波、放心使用跨境電子服務",
+            "constraint": "對個人私隱會否外洩或被不當使用存有戒心"
+          },
+          {
+            "role": "學界／私隱專員",
+            "interest": "建立可審計的跨境數據白名單與加密技術標準",
+            "constraint": "AI 與跨境大數據演進速度高於立法檢討速度"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "優先於金融、信貸徵信及醫療三大領域試點《大灣區標準合同》。",
+          "medium_term": "擴展「跨境通辦」至更多高頻政務，並完善「智方便」與內地認證互通。",
+          "long_term": "形成安全可控、具國際競爭力的大灣區數據要素流通生態。",
+          "criteria_and_tradeoff": "以「便利性、私隱保障、合規成本」權衡：若過度設限會阻礙融合與商機；若缺乏加密與授權機制則會動搖香港國際金融中心信任。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "成因在於兩地數據保護法例與執法機構差異（Why）；須以 5W2H 界定可跨境數據類別（What）、明確當事人知情同意（Who）及傳輸加密機制（How）。",
+          "comparison": "可對照歐盟 GDPR 的「充分性認定」與新加坡的數據信託框架，彰顯香港作為雙向「超級聯繫人」的獨特優勢。"
+        },
+        "three_step_flow": {
+          "step1_focus": "關鍵字：「跨境數據流動」「智慧政務協同」；身分：設計合規與便利並重的政策框架。",
+          "step2_angles": "選取「管治與法律銜接」＋「持份者（企業／市民 vs 監管機構）」＋「國際標準對照」。",
+          "step3_loop": "論點（數據安全是跨境政務成功的基石）→ 機制（透過標準合同與明確授權把關，既降合規成本又保私隱）→ 例證（數字辦《標準合同》及跨境通辦自助機）→ 判斷：應持續堅持「當事人自願授權＋用途限定＋最小必要原則」，以爭取國際與本地市民雙重信心。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261221-1",
+      "lang": "EN",
+      "title": "Implementing Basic Housing Units (簡樸房) Without Triggering Displacement",
+      "prompt": "Evaluate the governance, social, and market challenges of rolling out the regulatory regime for Basic Housing Units in Hong Kong, and recommend a phased enforcement strategy.",
+      "framework": [
+        "Focus: Balance raising minimum living standards with preventing short-term rent spikes.",
+        "Stakeholders: Address incentives and risks for landlords, low-income tenants, and NGOs.",
+        "Closure: Tie enforcement timelines strictly to local Light Public Housing completion milestones."
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "category": "綠色與交通",
+      "zh": "香港氫能發展策略",
+      "en": "Strategy of Hydrogen Development in Hong Kong",
+      "note": "完善法規、制訂標準、配合市場與審慎推進四大支柱"
+    },
+    {
+      "category": "土地與基建",
+      "zh": "簡樸房規管制度",
+      "en": "Regulatory regime for Basic Housing Units (BHUs)",
+      "note": "透過法定最低標準有序取締劣質劏房"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "跨境通辦",
+      "en": "Cross-boundary Public Services",
+      "note": "讓大灣區兩地居民免卻往返辦理政務的服務安排"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "標準合同",
+      "en": "Standard Contract",
+      "note": "便利粵港澳大灣區個人信息安全合規跨境流動的工具"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "推動氫能巴士轉型時應否大幅提高環保補貼？",
+      "question": "有意見認為政府應全額資助巴士公司換車以加快實現碳中和；但財政上卻承受壓力。應如何權衡？",
+      "tips": [
+        "強調「基建優先」與「公私分擔」，避免無上限現金補貼削弱營商議價誘因。",
+        "結合綠色債券融資與多元技術路線並行。"
+      ]
+    }
+  ]
+}

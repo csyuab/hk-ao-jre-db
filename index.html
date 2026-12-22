@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK AO/JRE 每日備考詳細資料庫 (GitHub 自動同步版)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    colors: {
+                        govNavy: {
+                            950: '#0a0f1d',
+                            900: '#0f172a',
+                            800: '#1e3a8a',
+                            700: '#1e40af',
+                        },
+                        govGold: {
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                        },
+                        govTeal: {
+                            500: '#0d9488',
+                            600: '#0f766e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { transition: background-color 0.25s ease, color 0.25s ease; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            border: 1px solid rgba(226, 232, 240, 0.95);
+            box-shadow: 0 4px 18px -2px rgba(15, 23, 42, 0.06);
+        }
+        .dark .glass-card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(51, 65, 85, 0.75);
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.45);
+        }
+        .fade-in { animation: fadeIn 0.25s ease-in-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        pre::-webkit-scrollbar { height: 8px; width: 8px; }
+        pre::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        .vocab-masked {
+            filter: blur(6px);
+            user-select: none;
+            transition: filter 0.2s ease;
+        }
+        .vocab-masked.revealed {
+            filter: none;
+            user-select: auto;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-[#f1f5f9] text-slate-800 dark:bg-govNavy-950 dark:text-slate-100">
+
+    <!-- 頂部導航欄 -->
+    <header class="bg-govNavy-900 text-white border-b-4 border-govGold-500 sticky top-0 z-40 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between py-3 gap-3">
+                <!-- 品牌識別 -->
+                <div class="flex items-center justify-between gap-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-lg bg-govGold-500/20 border border-govGold-400/60 flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6 text-govGold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h1 class="text-base sm:text-xl font-bold tracking-wide flex items-center gap-2">
+                                HK AO / JRE 每日備考詳細資料庫
+                                <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-govTeal-600/30 text-teal-200 border border-teal-500/40">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-teal-400 mr-1.5 animate-pulse"></span>
+                                    GitHub 自動累積版
+                                </span>
+                            </h1>
+                            <p class="text-xs text-slate-300">香港特別行政區政務主任聯合招聘考試．AI 每日新聞追蹤與多角度政策拆解平台</p>
+                        </div>
+                    </div>
+
+                    <button onclick="toggleTheme()" class="lg:hidden p-2 rounded-lg bg-govNavy-800 border border-slate-600 text-govGold-400 hover:bg-govNavy-700 transition" aria-label="切換深色或淺色模式">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- 搜尋、日期與主題切換 -->
+                <div class="flex flex-wrap items-center gap-2">
+                    <div class="relative flex-grow sm:flex-grow-0">
+                        <input id="global-search" type="text" oninput="handleSearch()" placeholder="跨日搜尋議題、詞彙、框架..." class="w-full sm:w-56 pl-8 pr-3 py-1.5 text-sm rounded-lg bg-govNavy-950 border border-slate-600 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-govGold-500">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-2.5 top-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <button onclick="stepDate(1)" title="較舊一日" class="px-2 py-1.5 text-sm font-bold rounded-lg bg-govNavy-800 border border-slate-600 text-slate-200 hover:bg-govNavy-700 transition">‹</button>
+                        <select id="date-selector" onchange="changeDate(this.value)" class="px-3 py-1.5 text-sm font-semibold rounded-lg bg-govGold-500 text-govNavy-950 border border-govGold-400 focus:outline-none focus:ring-2 focus:ring-white cursor-pointer">
+                            <option value="">載入日期中...</option>
+                        </select>
+                        <button onclick="stepDate(-1)" title="較新一日" class="px-2 py-1.5 text-sm font-bold rounded-lg bg-govNavy-800 border border-slate-600 text-slate-200 hover:bg-govNavy-700 transition">›</button>
+                    </div>
+
+                    <button onclick="toggleTheme()" class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-govNavy-800 border border-slate-600 text-govGold-400 hover:bg-govNavy-700 transition text-sm font-medium" aria-label="切換深色或淺色模式">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <span id="theme-label">深色</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 五大功能分頁 -->
+            <nav class="flex overflow-x-auto pb-2 gap-1.5 no-scrollbar" aria-label="主功能分頁">
+                <button onclick="switchTab('topics')" id="nav-topics" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-semibold rounded-t-lg transition bg-govGold-500 text-govNavy-950">
+                    1. 每日政策熱點（參考資料與多角度拆解）
+                </button>
+                <button onclick="switchTab('jre')" id="nav-jre" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800">
+                    2. JRE 雙語實戰題
+                </button>
+                <button onclick="switchTab('vocab')" id="nav-vocab" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800">
+                    3. 雙語公文詞彙（總匯）
+                </button>
+                <button onclick="switchTab('interview')" id="nav-interview" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800">
+                    4. 面試情境題
+                </button>
+                <button onclick="switchTab('github')" id="nav-github" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800">
+                    5. GitHub 自動化資料庫架構
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 全域提示 Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transition-all duration-300 transform translate-y-2 opacity-0">
+        <div class="bg-govNavy-900 text-white px-4 py-3 rounded-lg shadow-2xl border-l-4 border-govGold-500 flex items-center gap-3 max-w-sm">
+            <svg class="w-5 h-5 text-govGold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            <span id="toast-msg" class="text-sm font-medium">操作成功</span>
+        </div>
+    </div>
+
+    <!-- 主內容區 -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+        <!-- 載入錯誤提示（如直接以 file:// 開啟） -->
+        <div id="load-error-banner" class="hidden glass-card rounded-xl p-5 border-l-4 border-red-500 bg-red-50 dark:bg-red-950/40 text-sm space-y-2">
+            <p class="font-bold text-red-700 dark:text-red-300">無法讀取 `data/index.json` 資料庫</p>
+            <p class="text-slate-700 dark:text-slate-300">如果你是在電腦直接雙擊打開 HTML 檔案（<code>file://</code>），瀏覽器安全機制會阻擋讀取外部 JSON。請部署至 <strong>GitHub Pages</strong>，或在本地終端機執行 <code>python3 -m http.server 8000</code> 後瀏覽 <code>http://localhost:8000</code>。</p>
+        </div>
+
+        <!-- 跨日期搜尋結果列 -->
+        <section id="cross-date-results" class="hidden glass-card rounded-xl p-4 border-l-4 border-govGold-500 space-y-2">
+            <div class="flex items-center justify-between">
+                <h3 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">跨日期搜尋命中紀錄（點擊日期即刻跳轉）</h3>
+                <button onclick="document.getElementById('global-search').value=''; handleSearch();" class="text-xs text-slate-500 hover:underline">清除搜尋</button>
+            </div>
+            <div id="cross-date-list" class="flex flex-wrap gap-2"></div>
+        </section>
+
+        <!-- 學習進度總覽列 -->
+        <section class="glass-card rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-govNavy-800 dark:border-govGold-500">
+            <div class="flex flex-wrap items-center gap-4">
+                <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">當前檢視日期</p>
+                    <p id="current-date-label" class="text-lg font-bold text-govNavy-900 dark:text-white">載入中...</p>
+                </div>
+                <div class="h-8 w-px bg-slate-200 dark:bg-slate-700 hidden sm:block"></div>
+                <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">已累積資料庫天數</p>
+                    <p class="text-sm font-bold text-govTeal-600 dark:text-teal-400"><span id="total-days-count">0</span> 日（詞彙總匯 <span id="total-vocab-count">0</span> 個）</p>
+                </div>
+                <div class="h-8 w-px bg-slate-200 dark:bg-slate-700 hidden sm:block"></div>
+                <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">當日研讀進度</p>
+                    <p class="text-sm font-bold text-govNavy-800 dark:text-govGold-400">
+                        <span id="progress-completed">0</span> / <span id="progress-total">0</span> 議題已完成 (<span id="progress-pct">0%</span>)
+                    </p>
+                </div>
+            </div>
+            <div class="w-full sm:w-64 space-y-1.5">
+                <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5 overflow-hidden">
+                    <div id="progress-bar" class="bg-govGold-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+                    <span>自動儲存於本機</span>
+                    <div class="flex items-center gap-2">
+                        <button onclick="exportProgress()" class="hover:text-govGold-500 underline">備份進度</button>
+                        <label class="hover:text-govGold-500 underline cursor-pointer">
+                            還原
+                            <input type="file" accept=".json" onchange="importProgress(event)" class="hidden">
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 分頁 1：每日政策熱點（參考資料與多角度拆解框架） -->
+        <!-- ================================================================= -->
+        <section id="tab-topics" class="fade-in space-y-6">
+
+            <!-- 獨立互動面板：三步落地流程視覺步驟條 + 四大常用框架速覽 -->
+            <div class="glass-card rounded-xl p-5 border-t-4 border-govGold-500 space-y-4">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                    <div>
+                        <h2 class="text-base sm:text-lg font-bold text-govNavy-900 dark:text-white flex items-center gap-2">
+                            <span class="w-2 h-5 bg-govNavy-800 dark:bg-govGold-500 rounded-full"></span>
+                            AO / JRE 多角度分析「三步落地流程」與常用拆題框架
+                        </h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">按題目需要組合 4 大框架（範疇／層面、持份者與利益、時間與利弊、機制與脈絡），避免空泛堆砌。</p>
+                    </div>
+                    <button onclick="toggleGuidePanel()" class="text-xs px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0">
+                        <span id="guide-toggle-text">收合速覽</span>
+                    </button>
+                </div>
+
+                <div id="guide-panel-body" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="relative p-3.5 rounded-xl bg-govNavy-900 text-white border border-govNavy-800 flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-govGold-500 text-govNavy-950 font-bold text-sm flex items-center justify-center shrink-0">1</div>
+                            <div>
+                                <h3 class="text-sm font-bold text-govGold-400">審題定焦</h3>
+                                <p class="text-xs text-slate-200 mt-1 leading-relaxed">圈出關鍵字（影響、可行性、比較、建議）與作答身分（如政務主任撰寫政策簡報）。</p>
+                            </div>
+                        </div>
+                        <div class="relative p-3.5 rounded-xl bg-govNavy-800 text-white border border-govNavy-700 flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-govGold-500 text-govNavy-950 font-bold text-sm flex items-center justify-center shrink-0">2</div>
+                            <div>
+                                <h3 class="text-sm font-bold text-govGold-400">挑 2–3 個最切題的角度</h3>
+                                <p class="text-xs text-slate-200 mt-1 leading-relaxed">不求全包，優先選擇能直接回應核心爭議與權衡的維度，避免平均用力。</p>
+                            </div>
+                        </div>
+                        <div class="relative p-3.5 rounded-xl bg-govGold-600 text-white border border-govGold-500 flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-full bg-govNavy-900 text-govGold-400 font-bold text-sm flex items-center justify-center shrink-0">3</div>
+                            <div>
+                                <h3 class="text-sm font-bold">論點—機制—例證閉環</h3>
+                                <p class="text-xs text-amber-50 mt-1 leading-relaxed">說明「為什麼會這樣（how）」並補上具體數據或案例，最後給出有條件的判斷。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+                        <div class="p-3 rounded-lg bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700">
+                            <p class="font-bold text-govNavy-800 dark:text-govGold-400">① 範疇／層面角度</p>
+                            <p class="text-slate-600 dark:text-slate-300 mt-1">最適合看影響與政策：政治／管治、經濟、社會、環境／文化。</p>
+                        </div>
+                        <div class="p-3 rounded-lg bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700">
+                            <p class="font-bold text-govNavy-800 dark:text-govGold-400">② 持份者與利益角度</p>
+                            <p class="text-slate-600 dark:text-slate-300 mt-1">最適合看爭議與立場：對比政府、企業、前線、市民與學界的利益與限制。</p>
+                        </div>
+                        <div class="p-3 rounded-lg bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700">
+                            <p class="font-bold text-govNavy-800 dark:text-govGold-400">③ 時間與利弊角度</p>
+                            <p class="text-slate-600 dark:text-slate-300 mt-1">最適合評成效與可行性：短中長期演變，先定比較準則再做權衡。</p>
+                        </div>
+                        <div class="p-3 rounded-lg bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700">
+                            <p class="font-bold text-govNavy-800 dark:text-govGold-400">④ 機制與脈絡角度</p>
+                            <p class="text-slate-600 dark:text-slate-300 mt-1">最適合找對策與拆題：成因與結構（5W2H）及本地／區域／國際對照。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 議題工具列 -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <h2 class="text-lg sm:text-xl font-bold text-govNavy-900 dark:text-white flex items-center gap-2">
+                    <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
+                    當日三大核心政策議題
+                </h2>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="setAllTopicPanels('refs')" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:border-govGold-500 transition">全部切換：參考資料</button>
+                    <button onclick="setAllTopicPanels('analysis')" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:border-govGold-500 transition">全部切換：多角度拆解</button>
+                    <button onclick="toggleAllDetails(true)" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-govNavy-800 text-white hover:bg-govNavy-900 transition">全部展開</button>
+                    <button onclick="toggleAllDetails(false)" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">全部收合</button>
+                </div>
+            </div>
+
+            <div id="topics-container" class="space-y-6"></div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 分頁 2：JRE 雙語實戰題 -->
+        <!-- ================================================================= -->
+        <section id="tab-jre" class="hidden fade-in space-y-6">
+            <div>
+                <h2 class="text-xl font-bold text-govNavy-900 dark:text-white flex items-center gap-2">
+                    <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
+                    JRE 雙語實戰題 (模擬聯合招聘考試)
+                </h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">結合當日核心議題與多角度框架，點擊展開結構化作答框架與得分要點。</p>
+            </div>
+            <div id="jre-container" class="space-y-5"></div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 分頁 3：雙語公文詞彙（支援歷日總匯 + 分類 + 背誦遮罩） -->
+        <!-- ================================================================= -->
+        <section id="tab-vocab" class="hidden fade-in space-y-5">
+            <div class="glass-card rounded-xl p-4 sm:p-5 space-y-4">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-xl font-bold text-govNavy-900 dark:text-white flex items-center gap-2">
+                            <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
+                            雙語公文與政策高頻詞彙庫
+                        </h2>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">自動累積並去重每日新增詞彙；可切換「歷日總匯」與「背誦遮罩模式」自測。</p>
+                    </div>
+
+                    <!-- 總匯 vs 當日 切換 -->
+                    <div class="flex flex-wrap items-center gap-2">
+                        <div class="inline-flex rounded-lg border border-slate-300 dark:border-slate-600 p-0.5 bg-slate-100 dark:bg-govNavy-900">
+                            <button id="vocab-mode-master" onclick="setVocabMode('master')" class="px-3 py-1.5 text-xs font-bold rounded-md bg-govGold-500 text-govNavy-950 transition">
+                                歷日總匯 (<span id="vocab-master-badge">0</span>)
+                            </button>
+                            <button id="vocab-mode-daily" onclick="setVocabMode('daily')" class="px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 transition">
+                                當日新增 (<span id="vocab-daily-badge">0</span>)
+                            </button>
+                        </div>
+
+                        <select id="vocab-filter" onchange="renderVocab()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 text-slate-800 dark:text-white">
+                            <option value="ALL">全部分類</option>
+                        </select>
+
+                        <select id="vocab-mask" onchange="renderVocab()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 text-slate-800 dark:text-white">
+                            <option value="none">溫習模式：全部顯示</option>
+                            <option value="en">背誦測試：隱藏英文（點擊揭曉）</option>
+                            <option value="zh">背誦測試：隱藏中文（點擊揭曉）</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 分類快速統計標籤 -->
+                <div id="vocab-category-pills" class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-200 dark:border-slate-700"></div>
+            </div>
+
+            <div id="vocab-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 分頁 4：面試情境題 -->
+        <!-- ================================================================= -->
+        <section id="tab-interview" class="hidden fade-in space-y-5">
+            <div>
+                <h2 class="text-xl font-bold text-govNavy-900 dark:text-white flex items-center gap-2">
+                    <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
+                    AO 面試情境題（小組討論與個人面試）
+                </h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">練習以「持份者利益權衡」與「時間利弊比較」回應考官追問。</p>
+            </div>
+            <div id="interview-container" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- 分頁 5：GitHub 自動化資料庫架構 -->
+        <!-- ================================================================= -->
+        <section id="tab-github" class="hidden fade-in space-y-6">
+            <div class="glass-card rounded-xl p-6 space-y-5">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-700 pb-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-govNavy-900 dark:text-white">GitHub 自動化資料庫架構（運行中）</h2>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">每日香港時間 06:00 由 GitHub Actions 自動抓取政府新聞公報及港聞 RSS，透過 Gemini AI 梳理寫入 <code>data/days/YYYY-MM-DD.json</code> 並同步更新 <code>data/vocab_master.json</code>。</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="exportMarkdown()" class="px-4 py-2 text-sm font-semibold rounded-lg bg-govTeal-600 text-white hover:bg-govTeal-500 transition shadow-sm">
+                            匯出當日 Markdown
+                        </button>
+                        <button onclick="exportCurrentDayJSON()" class="px-4 py-2 text-sm font-semibold rounded-lg bg-govNavy-800 text-white hover:bg-govNavy-900 border border-slate-600 transition shadow-sm">
+                            匯出當日 JSON
+                        </button>
+                        <button onclick="exportVocabMasterCSV()" class="px-4 py-2 text-sm font-semibold rounded-lg bg-govGold-500 text-govNavy-950 hover:bg-govGold-400 transition shadow-sm">
+                            匯出詞彙總匯 CSV
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                    <div class="p-4 rounded-xl bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700 space-y-2">
+                        <h3 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">資料夾結構</h3>
+                        <pre class="font-mono text-slate-700 dark:text-slate-300 leading-relaxed">├── index.html
+├── data/
+│   ├── index.json          # 總目錄（支援跨日搜尋）
+│   ├── vocab_master.json   # 雙語詞彙總匯（自動去重）
+│   └── days/
+│       └── YYYY-MM-DD.json # 每日獨立檔案
+├── scripts/
+│   └── daily_update.py     # RSS 抓取 + Gemini AI 生成
+└── .github/workflows/
+    └── daily_ao_db.yml     # 每日 06:00 HKT 自動排程</pre>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700 space-y-2">
+                        <h3 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">自動化運作機制</h3>
+                        <ul class="list-disc pl-4 space-y-1.5 text-slate-700 dark:text-slate-300 leading-relaxed">
+                            <li><strong>真實來源防幻覺</strong>：每日自動讀取 <code>info.gov.hk</code>（政府新聞公報）及 <code>RTHK</code> 港聞 RSS，AI 嚴格依據真實新聞與官方連結拆題。</li>
+                            <li><strong>過去 7 日自動去重</strong>：自動將近 7 日已收錄的議題傳入 Prompt，避免重複相同舊聞。</li>
+                            <li><strong>詞彙總匯自動累積</strong>：新出現的雙語公文詞彙自動合併至 <code>vocab_master.json</code>，並記錄出現次數與首見日期。</li>
+                            <li><strong>手動即時觸發</strong>：隨時可在 GitHub Actions 分頁點擊 <em>Run workflow</em> 手動補跑任何一天。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-govNavy-900 text-slate-400 text-xs py-5 border-t border-slate-800 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <p>© 2026 HK AO / JRE 每日備考詳細資料庫．GitHub Pages 自動累積版</p>
+            <p>資料來源：香港特別行政區政府新聞公報、各政策局、立法會及香港電台</p>
+        </div>
+    </footer>
+
+    <!-- 核心資料載入與互動邏輯 -->
+    <script>
+        let INDEX_DATA = { updatedAt: "", dates: [] };
+        let VOCAB_MASTER = { updatedAt: "", items: [] };
+        let DAY_CACHE = {}; // { "2026-12-23": { label, topics, jreQuestions, vocab, interviews } }
+
+        let currentDate = "";
+        let searchQuery = "";
+        let vocabMode = "master"; // 'master' | 'daily'
+        let completedTopics = JSON.parse(localStorage.getItem("hk_ao_completed_v2") || "{}");
+        let topicSubTabState = {};
+
+        // ---------------------------------------------------------------------
+        // 1. 初始化與動態載入分拆式 JSON
+        // ---------------------------------------------------------------------
+        function initTheme() {
+            const saved = localStorage.getItem("hk_ao_theme") || "light";
+            if (saved === "dark") {
+                document.documentElement.classList.add("dark");
+                const lbl = document.getElementById("theme-label");
+                if (lbl) lbl.textContent = "淺色";
+            }
+        }
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle("dark");
+            localStorage.setItem("hk_ao_theme", isDark ? "dark" : "light");
+            const lbl = document.getElementById("theme-label");
+            if (lbl) lbl.textContent = isDark ? "淺色" : "深色";
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toast-msg").textContent = msg;
+            toast.classList.remove("hidden");
+            setTimeout(() => toast.classList.remove("translate-y-2", "opacity-0"), 10);
+            setTimeout(() => {
+                toast.classList.add("translate-y-2", "opacity-0");
+                setTimeout(() => toast.classList.add("hidden"), 300);
+            }, 2600);
+        }
+
+        async function fetchJSON(path) {
+            const res = await fetch(`${path}?v=${Date.now()}`);
+            if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
+            return await res.json();
+        }
+
+        async function bootstrap() {
+            initTheme();
+            try {
+                const [idxData, vocabData] = await Promise.all([
+                    fetchJSON("./data/index.json"),
+                    fetchJSON("./data/vocab_master.json")
+                ]);
+                INDEX_DATA = idxData;
+                VOCAB_MASTER = vocabData;
+
+                populateDateSelector();
+                document.getElementById("total-days-count").textContent = INDEX_DATA.dates.length;
+                document.getElementById("total-vocab-count").textContent = VOCAB_MASTER.items.length;
+
+                if (INDEX_DATA.dates.length > 0) {
+                    await loadDate(INDEX_DATA.dates[0].date, false);
+                }
+            } catch (err) {
+                console.error(err);
+                document.getElementById("load-error-banner").classList.remove("hidden");
+                document.getElementById("current-date-label").textContent = "載入失敗";
+            }
+        }
+
+        function populateDateSelector() {
+            const sel = document.getElementById("date-selector");
+            sel.innerHTML = INDEX_DATA.dates.map((d, idx) =>
+                `<option value="${d.date}">${d.label || d.date}${idx === 0 ? ' (最新)' : ''}</option>`
+            ).join('');
+        }
+
+        async function loadDate(dateStr, notify = true) {
+            if (!dateStr) return;
+            currentDate = dateStr;
+            document.getElementById("date-selector").value = dateStr;
+
+            if (!DAY_CACHE[dateStr]) {
+                try {
+                    DAY_CACHE[dateStr] = await fetchJSON(`./data/days/${dateStr}.json`);
+                } catch (err) {
+                    showToast(`無法讀取 ${dateStr} 的資料檔`);
+                    return;
+                }
+            }
+            const dayData = DAY_CACHE[dateStr];
+            document.getElementById("current-date-label").textContent = dayData.label || dateStr;
+            renderAll();
+            if (notify) showToast(`已切換至 ${dayData.label || dateStr}`);
+        }
+
+        function changeDate(dateStr) {
+            loadDate(dateStr, true);
+        }
+
+        function stepDate(delta) {
+            const list = INDEX_DATA.dates.map(d => d.date);
+            const idx = list.indexOf(currentDate);
+            const nextIdx = idx + delta;
+            if (nextIdx >= 0 && nextIdx < list.length) {
+                loadDate(list[nextIdx], true);
+            } else {
+                showToast(delta > 0 ? "已經是最早一日的紀錄" : "已經是最新一日的紀錄");
+            }
+        }
+
+        // ---------------------------------------------------------------------
+        // 2. 分頁、搜尋與進度控制
+        // ---------------------------------------------------------------------
+        function toggleGuidePanel() {
+            const body = document.getElementById("guide-panel-body");
+            const txt = document.getElementById("guide-toggle-text");
+            const isHidden = body.classList.toggle("hidden");
+            txt.textContent = isHidden ? "展開速覽" : "收合速覽";
+        }
+
+        function switchTab(tab) {
+            ["topics", "jre", "vocab", "interview", "github"].forEach(id => {
+                document.getElementById(`tab-${id}`).classList.toggle("hidden", id !== tab);
+                const btn = document.getElementById(`nav-${id}`);
+                btn.className = id === tab
+                    ? "nav-btn shrink-0 px-3.5 py-2 text-sm font-semibold rounded-t-lg transition bg-govGold-500 text-govNavy-950"
+                    : "nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800";
+            });
+        }
+
+        function handleSearch() {
+            searchQuery = document.getElementById("global-search").value.trim().toLowerCase();
+            renderCrossDateMatches();
+            renderAll();
+        }
+
+        function renderCrossDateMatches() {
+            const box = document.getElementById("cross-date-results");
+            const listEl = document.getElementById("cross-date-list");
+            if (!searchQuery) {
+                box.classList.add("hidden");
+                return;
+            }
+            const hits = [];
+            INDEX_DATA.dates.forEach(d => {
+                const matchedTopics = (d.topics || []).filter(t =>
+                    t.title.toLowerCase().includes(searchQuery) ||
+                    t.category.toLowerCase().includes(searchQuery) ||
+                    (t.keyPoints || []).some(k => k.toLowerCase().includes(searchQuery))
+                );
+                if (matchedTopics.length > 0) {
+                    hits.push({ date: d.date, label: d.label, topics: matchedTopics });
+                }
+            });
+
+            if (hits.length === 0) {
+                box.classList.add("hidden");
+                return;
+            }
+            box.classList.remove("hidden");
+            listEl.innerHTML = hits.map(h => `
+                <button onclick="loadDate('${h.date}', true); switchTab('topics');" class="text-left px-3 py-1.5 rounded-lg text-xs border transition ${h.date === currentDate ? 'bg-govGold-500 text-govNavy-950 border-govGold-500 font-bold' : 'bg-white dark:bg-govNavy-800 border-slate-300 dark:border-slate-600 hover:border-govGold-500'}">
+                    <span class="font-bold">${h.date}</span>：${h.topics.map(t => t.title).join(' / ')}
+                </button>
+            `).join('');
+        }
+
+        function toggleTopicCompleted(id) {
+            completedTopics[id] = !completedTopics[id];
+            localStorage.setItem("hk_ao_completed_v2", JSON.stringify(completedTopics));
+            updateProgressBar();
+            renderTopics();
+        }
+
+        function updateProgressBar() {
+            const dayData = DAY_CACHE[currentDate];
+            if (!dayData) return;
+            const topics = dayData.topics || [];
+            const total = topics.length;
+            const done = topics.filter(t => completedTopics[t.id]).length;
+            const pct = total ? Math.round((done / total) * 100) : 0;
+            document.getElementById("progress-completed").textContent = done;
+            document.getElementById("progress-total").textContent = total;
+            document.getElementById("progress-pct").textContent = `${pct}%`;
+            document.getElementById("progress-bar").style.width = `${pct}%`;
+        }
+
+        function exportProgress() {
+            const blob = new Blob([JSON.stringify(completedTopics, null, 2)], { type: "application/json" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `hk_ao_progress_${currentDate || 'backup'}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast("已匯出研讀進度備份");
+        }
+
+        function importProgress(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const parsed = JSON.parse(e.target.result);
+                    completedTopics = Object.assign({}, completedTopics, parsed);
+                    localStorage.setItem("hk_ao_completed_v2", JSON.stringify(completedTopics));
+                    updateProgressBar();
+                    renderTopics();
+                    showToast("已成功還原研讀進度！");
+                } catch {
+                    showToast("進度檔案格式無效");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function switchTopicSubTab(topicId, tabName) {
+            topicSubTabState[topicId] = tabName;
+            const refsPane = document.getElementById(`pane-refs-${topicId}`);
+            const anaPane = document.getElementById(`pane-ana-${topicId}`);
+            const refsBtn = document.getElementById(`btn-refs-${topicId}`);
+            const anaBtn = document.getElementById(`btn-ana-${topicId}`);
+            if (!refsPane || !anaPane) return;
+
+            if (tabName === "refs") {
+                refsPane.classList.remove("hidden");
+                anaPane.classList.add("hidden");
+                refsBtn.className = "px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800";
+                anaBtn.className = "px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white";
+            } else {
+                refsPane.classList.add("hidden");
+                anaPane.classList.remove("hidden");
+                anaBtn.className = "px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800";
+                refsBtn.className = "px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white";
+            }
+        }
+
+        function setAllTopicPanels(tabName) {
+            const dayData = DAY_CACHE[currentDate];
+            if (!dayData) return;
+            (dayData.topics || []).forEach(t => {
+                topicSubTabState[t.id] = tabName;
+                switchTopicSubTab(t.id, tabName);
+            });
+            showToast(tabName === "refs" ? "已全部切換至「官方參考資料」" : "已全部切換至「多角度拆解分析」");
+        }
+
+        function toggleAllDetails(expand) {
+            document.querySelectorAll(".topic-accordion").forEach(el => { el.open = expand; });
+        }
+
+        // ---------------------------------------------------------------------
+        // 3. 動態渲染五大分頁
+        // ---------------------------------------------------------------------
+        function getBadgeColor(category, customColor) {
+            if (customColor) return customColor;
+            const map = {
+                "土地與基建": "bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-200",
+                "財政與經濟": "bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200",
+                "醫療與民生": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200",
+                "創科與數碼": "bg-cyan-100 text-cyan-800 dark:bg-cyan-900/50 dark:text-cyan-200",
+                "綠色與交通": "bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-200",
+                "管治與法治": "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-200"
+            };
+            return map[category] || "bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200";
+        }
+
+        function matchesTopicSearch(t, q) {
+            if (!q) return true;
+            const inBasic = t.title.toLowerCase().includes(q) || t.summary.toLowerCase().includes(q) || t.category.toLowerCase().includes(q);
+            const inRefs = (t.references || []).some(r =>
+                r.title.toLowerCase().includes(q) || r.source.toLowerCase().includes(q) || r.summary.toLowerCase().includes(q)
+            );
+            const inAna = JSON.stringify(t.analysis_frameworks || {}).toLowerCase().includes(q);
+            return inBasic || inRefs || inAna;
+        }
+
+        function renderTopics() {
+            const container = document.getElementById("topics-container");
+            const dayData = DAY_CACHE[currentDate];
+            if (!dayData) return;
+
+            const topics = (dayData.topics || []).filter(t => matchesTopicSearch(t, searchQuery));
+            if (topics.length === 0) {
+                container.innerHTML = `<div class="glass-card rounded-xl p-8 text-center text-slate-500 dark:text-slate-400">當日找不到符合「${searchQuery}」的議題；如上方有跨日期搜尋命中結果，可直接點擊跳轉。</div>`;
+                return;
+            }
+
+            container.innerHTML = topics.map((t, idx) => {
+                const isDone = !!completedTopics[t.id];
+                const activeSub = topicSubTabState[t.id] || "refs";
+                const af = t.analysis_frameworks;
+                const badge = getBadgeColor(t.category, t.badgeColor);
+
+                return `
+                <article class="glass-card rounded-xl overflow-hidden border-t-4 ${isDone ? 'border-govTeal-500' : 'border-govNavy-800 dark:border-govGold-500'}">
+                    <div class="p-5 sm:p-6 space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                            <div class="space-y-1.5">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${badge}">${t.category}</span>
+                                    <span class="text-xs font-medium text-slate-500 dark:text-slate-400">議題 ${idx + 1}</span>
+                                </div>
+                                <h3 class="text-lg sm:text-xl font-bold text-govNavy-900 dark:text-white leading-snug">${t.title}</h3>
+                            </div>
+                            <button onclick="toggleTopicCompleted('${t.id}')" class="shrink-0 flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${isDone ? 'bg-govTeal-600 text-white border-govTeal-600' : 'bg-white dark:bg-govNavy-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600 hover:border-govGold-500'}">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                ${isDone ? '已研讀' : '標記已讀'}
+                            </button>
+                        </div>
+
+                        <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${t.summary}</p>
+
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">核心關鍵字：</span>
+                            ${(t.keyPoints || []).map(kp => `<span class="text-xs px-2 py-0.5 rounded bg-slate-100 dark:bg-govNavy-800 text-govNavy-900 dark:text-slate-200 border border-slate-200 dark:border-slate-700"># ${kp}</span>`).join('')}
+                        </div>
+
+                        <details open class="topic-accordion rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden bg-slate-50/70 dark:bg-govNavy-900/50">
+                            <summary class="px-4 py-2.5 flex items-center justify-between cursor-pointer select-none bg-slate-100/80 dark:bg-govNavy-800/70 border-b border-slate-200 dark:border-slate-700">
+                                <span class="text-xs sm:text-sm font-bold text-govNavy-900 dark:text-govGold-400">參考資料 (${(t.references || []).length}) 與多角度拆解分析（4 大框架）</span>
+                                <span class="text-xs text-slate-500">展開 / 收合</span>
+                            </summary>
+
+                            <div class="flex border-b border-slate-200 dark:border-slate-700 px-3 pt-2 gap-1 bg-slate-100/40 dark:bg-govNavy-900/70">
+                                <button id="btn-refs-${t.id}" onclick="switchTopicSubTab('${t.id}', 'refs')" class="${activeSub === 'refs' ? 'px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800' : 'px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white'}">
+                                    官方參考資料與連結
+                                </button>
+                                <button id="btn-ana-${t.id}" onclick="switchTopicSubTab('${t.id}', 'analysis')" class="${activeSub === 'analysis' ? 'px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800' : 'px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white'}">
+                                    多角度拆解分析（套用 4 大框架）
+                                </button>
+                            </div>
+
+                            <div id="pane-refs-${t.id}" class="${activeSub === 'refs' ? '' : 'hidden'} p-4 grid grid-cols-1 md:grid-cols-3 gap-3 bg-white dark:bg-govNavy-900/40">
+                                ${(t.references || []).map((ref, rIdx) => `
+                                <div class="flex flex-col justify-between p-3.5 rounded-lg bg-slate-50 dark:bg-govNavy-800/80 border border-slate-200 dark:border-slate-700 hover:border-govGold-500 transition">
+                                    <div class="space-y-1.5">
+                                        <span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded bg-govNavy-900 text-govGold-400 dark:bg-govNavy-950">來源 ${rIdx + 1}．${ref.source}</span>
+                                        <h4 class="text-sm font-bold text-govNavy-900 dark:text-white leading-snug">${ref.title}</h4>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${ref.summary}</p>
+                                    </div>
+                                    <div class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700/70">
+                                        <a href="${ref.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-govNavy-800 dark:text-govGold-400 hover:text-govGold-600 dark:hover:text-teal-300 transition">
+                                            <span>前往原文／官方網站</span>
+                                            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                                `).join('')}
+                            </div>
+
+                            <div id="pane-ana-${t.id}" class="${activeSub === 'analysis' ? '' : 'hidden'} p-4 space-y-4 bg-white dark:bg-govNavy-900/40">
+                                <div class="rounded-lg border border-slate-200 dark:border-slate-700 p-3.5 space-y-2">
+                                    <h4 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">1. 範疇／層面角度（影響與政策）</h4>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs leading-relaxed">
+                                        <div class="p-2.5 rounded bg-slate-50 dark:bg-govNavy-800/70"><strong class="text-govNavy-800 dark:text-amber-300">政治／管治：</strong>${af.dimensions.governance}</div>
+                                        <div class="p-2.5 rounded bg-slate-50 dark:bg-govNavy-800/70"><strong class="text-govNavy-800 dark:text-amber-300">經濟：</strong>${af.dimensions.economic}</div>
+                                        <div class="p-2.5 rounded bg-slate-50 dark:bg-govNavy-800/70"><strong class="text-govNavy-800 dark:text-amber-300">社會：</strong>${af.dimensions.social}</div>
+                                        <div class="p-2.5 rounded bg-slate-50 dark:bg-govNavy-800/70"><strong class="text-govNavy-800 dark:text-amber-300">環境／文化：</strong>${af.dimensions.env_culture}</div>
+                                    </div>
+                                </div>
+
+                                <div class="rounded-lg border border-slate-200 dark:border-slate-700 p-3.5 space-y-2 overflow-x-auto">
+                                    <h4 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">2. 持份者與利益角度（爭議與立場）</h4>
+                                    <table class="w-full text-left text-xs border-collapse min-w-[520px]">
+                                        <thead>
+                                            <tr class="bg-govNavy-900 text-white">
+                                                <th class="p-2 rounded-tl">持份者角色</th>
+                                                <th class="p-2">核心利益與目標</th>
+                                                <th class="p-2 rounded-tr">限制與權責</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+                                            ${(af.stakeholders || []).map(s => `
+                                            <tr class="bg-slate-50/60 dark:bg-govNavy-800/50">
+                                                <td class="p-2 font-bold text-govNavy-900 dark:text-white whitespace-nowrap">${s.role}</td>
+                                                <td class="p-2 text-slate-700 dark:text-slate-300">${s.interest}</td>
+                                                <td class="p-2 text-slate-600 dark:text-slate-400">${s.constraint}</td>
+                                            </tr>
+                                            `).join('')}
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 text-xs leading-relaxed">
+                                    <div class="rounded-lg border border-slate-200 dark:border-slate-700 p-3.5 space-y-2">
+                                        <h4 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">3. 時間與利弊角度（成效與可行性）</h4>
+                                        <p><strong class="text-govNavy-800 dark:text-amber-300">短期陣痛：</strong>${af.timeline_tradeoffs.short_term}</p>
+                                        <p><strong class="text-govNavy-800 dark:text-amber-300">中期適應：</strong>${af.timeline_tradeoffs.medium_term}</p>
+                                        <p><strong class="text-govNavy-800 dark:text-amber-300">長期結構改變：</strong>${af.timeline_tradeoffs.long_term}</p>
+                                        <div class="p-2.5 rounded bg-amber-50 dark:bg-govNavy-800 border-l-2 border-govGold-500">
+                                            <strong class="text-govGold-600 dark:text-govGold-400">比較準則與權衡：</strong>${af.timeline_tradeoffs.criteria_and_tradeoff}
+                                        </div>
+                                    </div>
+                                    <div class="rounded-lg border border-slate-200 dark:border-slate-700 p-3.5 space-y-2">
+                                        <h4 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">4. 機制與脈絡角度（對策與拆題）</h4>
+                                        <p><strong class="text-govNavy-800 dark:text-amber-300">成因與結構（5W2H）：</strong>${af.mechanism_context.structure_5w2h}</p>
+                                        <p><strong class="text-govNavy-800 dark:text-amber-300">地域／國際對照：</strong>${af.mechanism_context.comparison}</p>
+                                    </div>
+                                </div>
+
+                                <div class="rounded-lg bg-govNavy-900 text-white p-4 border-l-4 border-govGold-500 space-y-2 text-xs leading-relaxed">
+                                    <h4 class="text-sm font-bold text-govGold-400">三步落地示範（應用於本議題作答）</h4>
+                                    <p><span class="inline-block px-1.5 py-0.5 rounded bg-govGold-500 text-govNavy-950 font-bold mr-1.5">步驟 1</span><strong>審題定焦：</strong>${af.three_step_flow.step1_focus}</p>
+                                    <p><span class="inline-block px-1.5 py-0.5 rounded bg-govGold-500 text-govNavy-950 font-bold mr-1.5">步驟 2</span><strong>選取角度：</strong>${af.three_step_flow.step2_angles}</p>
+                                    <p><span class="inline-block px-1.5 py-0.5 rounded bg-govGold-500 text-govNavy-950 font-bold mr-1.5">步驟 3</span><strong>論點—機制—例證閉環：</strong>${af.three_step_flow.step3_loop}</p>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        function renderJRE() {
+            const container = document.getElementById("jre-container");
+            const dayData = DAY_CACHE[currentDate];
+            if (!dayData) return;
+            const list = (dayData.jreQuestions || []).filter(q =>
+                !searchQuery || q.title.toLowerCase().includes(searchQuery) || q.prompt.toLowerCase().includes(searchQuery)
+            );
+            container.innerHTML = list.length ? list.map(q => `
+                <div class="glass-card rounded-xl p-5 sm:p-6 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded bg-govNavy-900 text-govGold-400">${q.lang === 'EN' ? 'English Essay' : '中文申論'}</span>
+                        <h3 class="text-base sm:text-lg font-bold text-govNavy-900 dark:text-white">${q.title}</h3>
+                    </div>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-govNavy-900/60 p-4 rounded-lg border border-slate-200 dark:border-slate-700">${q.prompt}</p>
+                    <details class="rounded-lg border border-govGold-400/60 bg-amber-50/40 dark:bg-govNavy-800/60">
+                        <summary class="px-4 py-2.5 text-sm font-bold text-govGold-600 dark:text-govGold-400 cursor-pointer select-none">展開作答框架與三步落地要點</summary>
+                        <ul class="px-6 pb-4 pt-1 space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 list-disc">
+                            ${(q.framework || []).map(f => `<li>${f}</li>`).join('')}
+                        </ul>
+                    </details>
+                </div>
+            `).join('') : `<div class="glass-card rounded-xl p-6 text-center text-slate-500">暫無符合搜尋的 JRE 題目。</div>`;
+        }
+
+        // 雙語公文詞彙（總匯 + 當日 + 遮罩模式）
+        function setVocabMode(mode) {
+            vocabMode = mode;
+            const mBtn = document.getElementById("vocab-mode-master");
+            const dBtn = document.getElementById("vocab-mode-daily");
+            if (mode === "master") {
+                mBtn.className = "px-3 py-1.5 text-xs font-bold rounded-md bg-govGold-500 text-govNavy-950 transition";
+                dBtn.className = "px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 transition";
+            } else {
+                dBtn.className = "px-3 py-1.5 text-xs font-bold rounded-md bg-govGold-500 text-govNavy-950 transition";
+                mBtn.className = "px-3 py-1.5 text-xs font-semibold rounded-md text-slate-600 dark:text-slate-300 transition";
+            }
+            renderVocab();
+        }
+
+        function setVocabCategory(cat) {
+            document.getElementById("vocab-filter").value = cat;
+            renderVocab();
+        }
+
+        function renderVocab() {
+            const container = document.getElementById("vocab-container");
+            const dayData = DAY_CACHE[currentDate];
+            const dailyList = dayData ? (dayData.vocab || []) : [];
+            const masterList = VOCAB_MASTER.items || [];
+
+            document.getElementById("vocab-master-badge").textContent = masterList.length;
+            document.getElementById("vocab-daily-badge").textContent = dailyList.length;
+
+            const sourceList = vocabMode === "master" ? masterList : dailyList;
+
+            // 動態統計分類並更新下拉選單與快速標籤
+            const catCounts = {};
+            sourceList.forEach(v => {
+                const c = v.category || "綜合政策";
+                catCounts[c] = (catCounts[c] || 0) + 1;
+            });
+
+            const filterSel = document.getElementById("vocab-filter");
+            const prevVal = filterSel.value || "ALL";
+            const cats = Object.keys(catCounts).sort();
+            filterSel.innerHTML = `<option value="ALL">全部分類 (${sourceList.length})</option>` +
+                cats.map(c => `<option value="${c}">${c} (${catCounts[c]})</option>`).join('');
+            filterSel.value = cats.includes(prevVal) ? prevVal : "ALL";
+
+            const pillsEl = document.getElementById("vocab-category-pills");
+            pillsEl.innerHTML = `<button onclick="setVocabCategory('ALL')" class="px-2.5 py-1 text-xs rounded-full border transition ${filterSel.value === 'ALL' ? 'bg-govNavy-900 text-govGold-400 border-govNavy-900 font-bold' : 'bg-white dark:bg-govNavy-800 border-slate-300 dark:border-slate-600 hover:border-govGold-500'}">全部 (${sourceList.length})</button>` +
+                cats.map(c => `<button onclick="setVocabCategory('${c}')" class="px-2.5 py-1 text-xs rounded-full border transition ${filterSel.value === c ? 'bg-govNavy-900 text-govGold-400 border-govNavy-900 font-bold' : 'bg-white dark:bg-govNavy-800 border-slate-300 dark:border-slate-600 hover:border-govGold-500'}">${c} (${catCounts[c]})</button>`).join('');
+
+            const filter = filterSel.value;
+            const maskMode = document.getElementById("vocab-mask").value;
+
+            const list = sourceList.filter(v =>
+                (filter === "ALL" || v.category === filter) &&
+                (!searchQuery || v.zh.toLowerCase().includes(searchQuery) || v.en.toLowerCase().includes(searchQuery) || (v.note || "").toLowerCase().includes(searchQuery))
+            );
+
+            container.innerHTML = list.length ? list.map(v => `
+                <div onclick="this.querySelectorAll('.vocab-masked').forEach(el => el.classList.toggle('revealed'))" class="glass-card rounded-xl p-4 space-y-1.5 hover:border-govGold-500 transition ${maskMode !== 'none' ? 'cursor-pointer' : ''}">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-govNavy-900 text-govGold-400">${v.category}</span>
+                        ${vocabMode === "master" && v.lastSeen ? `<span class="text-[10px] text-slate-500 dark:text-slate-400">${v.count > 1 ? `出現 ${v.count} 次 · ` : ''}${v.lastSeen}</span>` : ''}
+                    </div>
+                    <h4 class="text-base font-bold text-govNavy-900 dark:text-white ${maskMode === 'zh' ? 'vocab-masked' : ''}">${v.zh}</h4>
+                    <p class="text-sm font-medium text-govNavy-800 dark:text-teal-300 ${maskMode === 'en' ? 'vocab-masked' : ''}">${v.en}</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 pt-1">${v.note || ''}</p>
+                </div>
+            `).join('') : `<div class="col-span-full glass-card rounded-xl p-6 text-center text-slate-500">暫無符合條件的雙語詞彙。</div>`;
+        }
+
+        function renderInterviews() {
+            const container = document.getElementById("interview-container");
+            const dayData = DAY_CACHE[currentDate];
+            if (!dayData) return;
+            const list = (dayData.interviews || []).filter(i =>
+                !searchQuery || i.title.toLowerCase().includes(searchQuery) || i.question.toLowerCase().includes(searchQuery)
+            );
+            container.innerHTML = list.length ? list.map(i => `
+                <div class="glass-card rounded-xl p-5 space-y-3 border-l-4 border-govGold-500">
+                    <span class="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200">${i.type}</span>
+                    <h3 class="text-base font-bold text-govNavy-900 dark:text-white">${i.title}</h3>
+                    <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${i.question}</p>
+                    <div class="pt-2 border-t border-slate-200 dark:border-slate-700">
+                        <p class="text-xs font-bold text-govNavy-800 dark:text-govGold-400 mb-1.5">高分回應要點：</p>
+                        <ul class="space-y-1 text-xs text-slate-600 dark:text-slate-300 list-disc pl-4">
+                            ${(i.tips || []).map(tip => `<li>${tip}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `).join('') : `<div class="col-span-full glass-card rounded-xl p-6 text-center text-slate-500">暫無符合的面試題。</div>`;
+        }
+
+        function renderAll() {
+            updateProgressBar();
+            renderTopics();
+            renderJRE();
+            renderVocab();
+            renderInterviews();
+        }
+
+        // ---------------------------------------------------------------------
+        // 4. 匯出功能
+        // ---------------------------------------------------------------------
+        function exportMarkdown() {
+            const data = DAY_CACHE[currentDate];
+            if (!data) return;
+            let md = `# HK AO/JRE 每日備考詳細資料庫 (${data.label})\n\n`;
+            (data.topics || []).forEach((t, idx) => {
+                md += `## ${idx + 1}. [${t.category}] ${t.title}\n\n${t.summary}\n\n**關鍵字**：${(t.keyPoints || []).join("、")}\n\n`;
+                md += `### 參考資料與官方來源\n`;
+                (t.references || []).forEach((r, rIdx) => {
+                    md += `${rIdx + 1}. **${r.title}**（來源：${r.source}）\n   - 摘要：${r.summary}\n   - 連結：[${r.url}](${r.url})\n`;
+                });
+                const af = t.analysis_frameworks;
+                md += `\n### 多角度拆解分析（4 大框架）\n`;
+                md += `- **範疇／層面**：\n  - 政治／管治：${af.dimensions.governance}\n  - 經濟：${af.dimensions.economic}\n  - 社會：${af.dimensions.social}\n  - 環境／文化：${af.dimensions.env_culture}\n`;
+                md += `- **持份者與利益**：\n`;
+                (af.stakeholders || []).forEach(s => {
+                    md += `  - **${s.role}**：利益（${s.interest}）／限制與權責（${s.constraint}）\n`;
+                });
+                md += `- **時間與利弊**：\n  - 短期：${af.timeline_tradeoffs.short_term}\n  - 中期：${af.timeline_tradeoffs.medium_term}\n  - 長期：${af.timeline_tradeoffs.long_term}\n  - 準則與權衡：${af.timeline_tradeoffs.criteria_and_tradeoff}\n`;
+                md += `- **機制與脈絡**：\n  - 5W2H 成因與結構：${af.mechanism_context.structure_5w2h}\n  - 地域／國際對照：${af.mechanism_context.comparison}\n`;
+                md += `- **三步落地示範**：\n  1. 審題定焦：${af.three_step_flow.step1_focus}\n  2. 挑選角度：${af.three_step_flow.step2_angles}\n  3. 閉環判斷：${af.three_step_flow.step3_loop}\n\n---\n\n`;
+            });
+            const blob = new Blob([md], { type: "text/markdown;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `HK_AO_JRE_${currentDate}.md`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast(`已匯出 HK_AO_JRE_${currentDate}.md`);
+        }
+
+        function exportCurrentDayJSON() {
+            const data = DAY_CACHE[currentDate];
+            if (!data) return;
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `${currentDate}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast(`已匯出 ${currentDate}.json`);
+        }
+
+        function exportVocabMasterCSV() {
+            const rows = [["分類", "中文公文詞彙", "英文對照", "備註說明", "首次收錄", "最近出現", "出現次數"]];
+            (VOCAB_MASTER.items || []).forEach(v => {
+                rows.push([v.category, v.zh, v.en, v.note || "", v.firstSeen || "", v.lastSeen || "", v.count || 1]);
+            });
+            const csv = "\uFEFF" + rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(",")).join("\n");
+            const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `HK_AO_Vocab_Master_${VOCAB_MASTER.updatedAt || 'all'}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast("已匯出雙語詞彙總匯 CSV（可用 Excel 打開）");
+        }
+
+        window.onload = bootstrap;
+    </script>
+</body>
+</html>
