@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "items": [
+    {
+      "category": "管治與法治",
+      "zh": "資料外洩",
+      "en": "Data Breach",
+      "note": "指機構未經授權或因疏忽導致個人資料被查閱、披露或丟失。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "強制性通報機制",
+      "en": "Mandatory Notification Mechanism",
+      "note": "公文用語，指法律規定機構發生資料外洩時必須於限時內向監管機構通報。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "高危群組",
+      "en": "High-Risk Groups",
+      "note": "公共衞生政策用語，指如幼童、長者等容易感染嚴重疾病的特定人口。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "基層醫療",
+      "en": "Primary Healthcare",
+      "note": "香港醫療改革核心，強調地區為本、預防為先的醫療健康系統。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "道路承載力",
+      "en": "Road Capacity",
+      "note": "運輸及基建規劃用語，指道路網絡在安全及流量方面的承受極限。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "count": 1
+    },
     {
       "category": "土地與基建",
       "zh": "片區開發試點",
