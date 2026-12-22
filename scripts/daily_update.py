@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """
-HK AO / JRE 每日備考資料庫自動更新腳本
+HK AO / JRE 每日備考資料庫自動更新腳本 (v2 升級版)
 功能：
-1. 抓取香港特區政府新聞公報 (info.gov.hk) 及香港電台 (RTHK) 港聞 RSS
+1. 抓取香港特區政府新聞公報 (info.gov.hk) 及香港電台 (RTHK) 港聞 RSS（含具體原文連結）
 2. 讀取 data/index.json 過去 7 日已收錄議題，避免重複
-3. 呼叫 Google Gemini API (gemini-2.5-flash) 生成當日完整備考 JSON
+3. 呼叫 Google Gemini API (gemini-3.5-flash-lite) 生成當日完整備考 JSON：
+   - 每日政策熱點（強制使用新聞原文直達連結）
+   - JRE 雙語實戰題（含詳細作答框架 Elaboration + 高分示範段落 Sample）
+   - 雙語公文詞彙（自動去重累積至 vocab_master.json）
+   - 面試情境題（含高分要點 + 作答框架 Elaboration + 示範回應 Sample）
 4. 寫入 data/days/YYYY-MM-DD.json，並更新 data/index.json 及 data/vocab_master.json
 """
 
@@ -50,7 +54,7 @@ def format_zh_date(date_str: str) -> str:
     return f"{dt.year}年{dt.month}月{dt.day}日"
 
 
-def fetch_rss_news(max_per_feed: int = 20) -> list[dict]:
+def fetch_rss_news(max_per_feed: int = 25) -> list[dict]:
     items = []
     for source_name, url in RSS_FEEDS:
         try:
@@ -59,14 +63,13 @@ def fetch_rss_news(max_per_feed: int = 20) -> list[dict]:
                 title = (entry.get("title") or "").strip()
                 link = (entry.get("link") or "").strip()
                 summary = (entry.get("summary") or entry.get("description") or "").strip()
-                # 簡單清除 HTML 標籤
                 summary = summary.replace("<p>", "").replace("</p>", " ").replace("<br/>", " ").strip()
                 if title and link:
                     items.append({
                         "source": source_name,
                         "title": title,
                         "url": link,
-                        "summary": summary[:220],
+                        "summary": summary[:250],
                     })
         except Exception as e:
             print(f"[警告] 讀取 RSS 失敗 ({source_name}): {e}", file=sys.stderr)
@@ -86,8 +89,8 @@ def load_recent_titles(days: int = 7) -> list[str]:
 
 def build_prompt(date_str: str, zh_date: str, news_items: list[dict], recent_titles: list[str]) -> str:
     news_text = "\n".join(
-        f"- [{n['source']}] {n['title']} | URL: {n['url']} | 摘要: {n['summary']}"
-        for n in news_items[:35]
+        f"- [{n['source']}] {n['title']} | 原文URL: {n['url']} | 摘要: {n['summary']}"
+        for n in news_items[:45]
     )
     recent_text = "\n".join(f"- {t}" for t in recent_titles) if recent_titles else "（暫無）"
     compact_date = date_str.replace("-", "")
@@ -106,11 +109,14 @@ def build_prompt(date_str: str, zh_date: str, news_items: list[dict], recent_tit
 【嚴格要求】：
 1. 全部中文內容必須使用**香港繁體中文及特區政府公文用語**。
 2. `category` 必須從以下 6 個分類中選一：{", ".join(ALLOWED_CATEGORIES)}。
-3. 每個議題的 `references` 必須有 **3 項**，優先直接使用上方素材提供的真實 URL；若需補充相關政策局／立法會官方頁面，只能使用真實官方網域（如 `https://www.policyaddress.gov.hk/`、`https://www.legco.gov.hk/`、`https://www.budget.gov.hk/`、`https://www.info.gov.hk/` 等），切勿編造不存在的深層網址。
+3. **參考資料連結（極重要）**：每個議題的 `references` 必須有 **3 項**，**必須優先直接使用上方素材提供的具體原文 URL（例如 `info.gov.hk/gia/general/...` 或 `news.rthk.hk/...`）**，讓用戶一按即直達新聞或政府新聞公報原文！只有在素材不足 3 條相關新聞時，才可補上真實政策局／立法會主頁，切勿編造不存在的深層網址。
 4. `analysis_frameworks` 必須包含 4 大框架（`dimensions`、`stakeholders` 至少 4 個角色、`timeline_tradeoffs`、`mechanism_context`）及 `three_step_flow`。
-5. `jreQuestions` 必須包含 **2 題**（1 題 `EN` 英文申論 + 1 題 `ZH` 中文申論），緊扣今日議題。
+5. `jreQuestions` 必須包含 **2 題**（1 題 `EN` 英文申論 + 1 題 `ZH` 中文申論），緊扣今日議題：
+   - `framework` 必須包含 3 至 4 個詳盡的結構化要點（每點包含「論點 + 具體展開/機制分析」）。
+   - `sampleParagraph` 必須提供一段 120-180 字（或英文 100-150 words）的**高分示範段落（Sample Answer Excerpt）**，展示 AO 公文語氣與論證邏輯。
 6. `vocab` 必須包含 **5 至 6 個**今日議題涉及的標準雙語公文詞彙，並準確填寫 `category`。
-7. `interviews` 必須包含 **2 題**（1 題「小組討論」+ 1 題「個人面試 / 情境題」）。
+7. `interviews` 必須包含 **2 題**（1 題「小組討論」+ 1 題「個人面試 / 情境題」）：
+   - 除了 `tips`（高分回應要點）外，必須同時提供 `framework`（3 個結構化作答框架與詳細展開 Elaboration）及 `sampleAnswer`（一段 120-180 字的**高分面試示範回應 Sample**）。
 
 請直接輸出純 JSON（不要加 markdown code fence），結構如下：
 {{
@@ -124,10 +130,10 @@ def build_prompt(date_str: str, zh_date: str, news_items: list[dict], recent_tit
       "keyPoints": ["關鍵字1", "關鍵字2", "關鍵字3"],
       "references": [
         {{
-          "title": "文獻或新聞標題",
-          "source": "來源機構",
+          "title": "新聞或政府公報原文標題",
+          "source": "香港政府新聞公報 / 香港電台",
           "summary": "重點說明",
-          "url": "https://..."
+          "url": "https://...（直接複製上方素材的原文 URL）"
         }}
       ],
       "analysis_frameworks": {{
@@ -167,14 +173,24 @@ def build_prompt(date_str: str, zh_date: str, news_items: list[dict], recent_tit
       "lang": "EN",
       "title": "English Title",
       "prompt": "Detailed JRE essay prompt...",
-      "framework": ["Point 1...", "Point 2...", "Point 3..."]
+      "framework": [
+        "1. [Core Argument] Detailed elaboration with policy mechanism and concrete examples...",
+        "2. [Trade-off & Stakeholders] Detailed elaboration...",
+        "3. [Actionable Recommendations] Phased implementation and KPIs..."
+      ],
+      "sampleParagraph": "A polished 100-150 word model paragraph demonstrating formal AO policy-memo tone and analytical closure..."
     }},
     {{
       "id": "jre-{compact_date}-2",
       "lang": "ZH",
       "title": "中文題目",
       "prompt": "詳細中文申論題...",
-      "framework": ["要點 1...", "要點 2...", "要點 3..."]
+      "framework": [
+        "1. 【審題與核心立場】詳細展開說明政策背景與目標...",
+        "2. 【持份者與利弊權衡】具體分析各方阻力與取捨機制...",
+        "3. 【分階段落地建議】提出短中長期可執行方案與量化指標..."
+      ],
+      "sampleParagraph": "一段約 150 字的高分中文公文示範段落，展示嚴謹邏輯、公文用語與具體論證..."
     }}
   ],
   "vocab": [
@@ -190,13 +206,25 @@ def build_prompt(date_str: str, zh_date: str, news_items: list[dict], recent_tit
       "type": "小組討論",
       "title": "題目標題",
       "question": "情境描述與提問",
-      "tips": ["回應技巧 1", "回應技巧 2"]
+      "tips": ["高分回應要點 1", "高分回應要點 2"],
+      "framework": [
+        "1. 【破題定調】如何先釐清討論準則...",
+        "2. 【多方權衡】如何兼顧財政、民生與執行可行性...",
+        "3. 【折衷落地】如何提出具體且可操作的共識方案..."
+      ],
+      "sampleAnswer": "一段約 150 字的高分面試口語示範回應，展示冷靜、結構清晰且具政務主任思維的表達方式..."
     }},
     {{
       "type": "個人面試 / 情境題",
       "title": "題目標題",
       "question": "情境描述與提問",
-      "tips": ["回應技巧 1", "回應技巧 2"]
+      "tips": ["高分回應要點 1", "高分回應要點 2"],
+      "framework": [
+        "1. 【即時應變】如何穩定公眾/持份者情緒...",
+        "2. 【根因排查】如何跨部門協調與檢視制度漏洞...",
+        "3. 【長遠防範】如何建立監測機制與向公眾交代..."
+      ],
+      "sampleAnswer": "一段約 150 字的高分個人面試示範回應..."
     }}
   ]
 }}
@@ -223,7 +251,6 @@ def generate_daily_data(date_str: str, news_items: list[dict], recent_titles: li
     raw_text = response.text.strip()
     data = json.loads(raw_text)
 
-    # 基本欄位驗證
     assert "topics" in data and len(data["topics"]) >= 1, "AI 回傳缺少 topics"
     data["label"] = data.get("label") or format_zh_date(date_str)
     return data
