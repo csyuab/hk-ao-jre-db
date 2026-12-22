@@ -91,7 +91,7 @@
                                 HK AO / JRE 每日備考詳細資料庫
                                 <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-govTeal-600/30 text-teal-200 border border-teal-500/40">
                                     <span class="w-1.5 h-1.5 rounded-full bg-teal-400 mr-1.5 animate-pulse"></span>
-                                    GitHub 自動累積版
+                                    v2 互動打卡版
                                 </span>
                             </h1>
                             <p class="text-xs text-slate-300">香港特別行政區政務主任聯合招聘考試．AI 每日新聞追蹤與多角度政策拆解平台</p>
@@ -105,21 +105,48 @@
                     </button>
                 </div>
 
-                <!-- 搜尋、日期與主題切換 -->
+                <!-- 搜尋、月曆選擇器與主題切換 -->
                 <div class="flex flex-wrap items-center gap-2">
                     <div class="relative flex-grow sm:flex-grow-0">
-                        <input id="global-search" type="text" oninput="handleSearch()" placeholder="跨日搜尋議題、詞彙、框架..." class="w-full sm:w-56 pl-8 pr-3 py-1.5 text-sm rounded-lg bg-govNavy-950 border border-slate-600 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-govGold-500">
+                        <input id="global-search" type="text" oninput="handleSearch()" placeholder="跨日搜尋議題、詞彙、筆記..." class="w-full sm:w-52 pl-8 pr-3 py-1.5 text-sm rounded-lg bg-govNavy-950 border border-slate-600 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-govGold-500">
                         <svg class="w-4 h-4 text-slate-400 absolute left-2.5 top-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                         </svg>
                     </div>
 
-                    <div class="flex items-center gap-1">
+                    <!-- 互動式月曆選擇器 -->
+                    <div class="relative flex items-center gap-1" id="calendar-wrapper">
                         <button onclick="stepDate(1)" title="較舊一日" class="px-2 py-1.5 text-sm font-bold rounded-lg bg-govNavy-800 border border-slate-600 text-slate-200 hover:bg-govNavy-700 transition">‹</button>
-                        <select id="date-selector" onchange="changeDate(this.value)" class="px-3 py-1.5 text-sm font-semibold rounded-lg bg-govGold-500 text-govNavy-950 border border-govGold-400 focus:outline-none focus:ring-2 focus:ring-white cursor-pointer">
-                            <option value="">載入日期中...</option>
-                        </select>
+                        <button id="calendar-trigger" onclick="toggleCalendarPopover()" class="flex items-center gap-2 px-3 py-1.5 text-sm font-semibold rounded-lg bg-govGold-500 text-govNavy-950 border border-govGold-400 hover:bg-govGold-400 transition">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span id="calendar-btn-label">載入中...</span>
+                            <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
                         <button onclick="stepDate(-1)" title="較新一日" class="px-2 py-1.5 text-sm font-bold rounded-lg bg-govNavy-800 border border-slate-600 text-slate-200 hover:bg-govNavy-700 transition">›</button>
+
+                        <!-- 月曆彈出視窗 -->
+                        <div id="calendar-popover" class="hidden absolute right-0 top-11 w-80 rounded-xl bg-white dark:bg-govNavy-900 text-slate-800 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700 p-4 z-50 fade-in">
+                            <div class="flex items-center justify-between mb-3">
+                                <button onclick="shiftCalendarMonth(-1)" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-govNavy-800 transition font-bold">‹</button>
+                                <div class="text-sm font-bold text-govNavy-900 dark:text-govGold-400" id="calendar-month-title">2026年 12月</div>
+                                <button onclick="shiftCalendarMonth(1)" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-govNavy-800 transition font-bold">›</button>
+                            </div>
+                            <div class="grid grid-cols-7 text-center text-[11px] font-semibold text-slate-400 mb-1.5">
+                                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+                            </div>
+                            <div id="calendar-grid" class="grid grid-cols-7 gap-1 text-center text-xs"></div>
+                            <div class="mt-3 pt-2.5 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between text-[11px]">
+                                <div class="flex items-center gap-2.5 text-slate-500 dark:text-slate-400">
+                                    <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-govGold-500"></span>有資料</span>
+                                    <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-govTeal-500"></span>已打卡/完成</span>
+                                </div>
+                                <button onclick="jumpToLatestDate()" class="font-bold text-govNavy-800 dark:text-govGold-400 hover:underline">跳至最新</button>
+                            </div>
+                        </div>
                     </div>
 
                     <button onclick="toggleTheme()" class="hidden lg:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-govNavy-800 border border-slate-600 text-govGold-400 hover:bg-govNavy-700 transition text-sm font-medium" aria-label="切換深色或淺色模式">
@@ -134,7 +161,7 @@
             <!-- 五大功能分頁 -->
             <nav class="flex overflow-x-auto pb-2 gap-1.5 no-scrollbar" aria-label="主功能分頁">
                 <button onclick="switchTab('topics')" id="nav-topics" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-semibold rounded-t-lg transition bg-govGold-500 text-govNavy-950">
-                    1. 每日政策熱點（參考資料與多角度拆解）
+                    1. 每日政策熱點（原文與筆記）
                 </button>
                 <button onclick="switchTab('jre')" id="nav-jre" class="nav-btn shrink-0 px-3.5 py-2 text-sm font-medium rounded-t-lg transition text-slate-300 hover:text-white hover:bg-govNavy-800">
                     2. JRE 雙語實戰題
@@ -163,12 +190,12 @@
     </div>
 
     <!-- 主內容區 -->
-    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-5">
 
-        <!-- 載入錯誤提示（如直接以 file:// 開啟） -->
+        <!-- 載入錯誤提示 -->
         <div id="load-error-banner" class="hidden glass-card rounded-xl p-5 border-l-4 border-red-500 bg-red-50 dark:bg-red-950/40 text-sm space-y-2">
             <p class="font-bold text-red-700 dark:text-red-300">無法讀取 `data/index.json` 資料庫</p>
-            <p class="text-slate-700 dark:text-slate-300">如果你是在電腦直接雙擊打開 HTML 檔案（<code>file://</code>），瀏覽器安全機制會阻擋讀取外部 JSON。請部署至 <strong>GitHub Pages</strong>，或在本地終端機執行 <code>python3 -m http.server 8000</code> 後瀏覽 <code>http://localhost:8000</code>。</p>
+            <p class="text-slate-700 dark:text-slate-300">請部署至 <strong>GitHub Pages</strong>，或在本地終端機執行 <code>python3 -m http.server 8000</code> 後瀏覽 <code>http://localhost:8000</code>。</p>
         </div>
 
         <!-- 跨日期搜尋結果列 -->
@@ -180,45 +207,68 @@
             <div id="cross-date-list" class="flex flex-wrap gap-2"></div>
         </section>
 
-        <!-- 學習進度總覽列 -->
-        <section class="glass-card rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-govNavy-800 dark:border-govGold-500">
-            <div class="flex flex-wrap items-center gap-4">
-                <div>
-                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">當前檢視日期</p>
-                    <p id="current-date-label" class="text-lg font-bold text-govNavy-900 dark:text-white">載入中...</p>
+        <!-- 政務主任晉升之路：遊戲化打卡與經驗值總覽列 -->
+        <section class="glass-card rounded-xl p-4 sm:p-5 border-l-4 border-govGold-500 bg-gradient-to-r from-white to-amber-50/40 dark:from-govNavy-900 dark:to-govNavy-800/40">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <!-- 職級與 XP -->
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-xl bg-govNavy-900 border-2 border-govGold-500 flex flex-col items-center justify-center shrink-0 shadow-md">
+                        <span class="text-[10px] font-bold text-govGold-400 leading-none">LV.<span id="game-level">1</span></span>
+                        <span class="text-base leading-none mt-0.5" id="game-rank-icon">🎓</span>
+                    </div>
+                    <div class="space-y-1 min-w-[180px]">
+                        <div class="flex items-center gap-2">
+                            <span id="game-rank-title" class="text-sm sm:text-base font-bold text-govNavy-900 dark:text-white">見習考生</span>
+                            <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200"><span id="game-xp">0</span> XP</span>
+                        </div>
+                        <div class="w-full sm:w-52 bg-slate-200 dark:bg-slate-700 rounded-full h-2 overflow-hidden">
+                            <div id="game-xp-bar" class="bg-gradient-to-r from-govGold-500 to-amber-400 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400" id="game-next-rank">距離下一職級還需 100 XP</p>
+                    </div>
                 </div>
-                <div class="h-8 w-px bg-slate-200 dark:bg-slate-700 hidden sm:block"></div>
-                <div>
-                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">已累積資料庫天數</p>
-                    <p class="text-sm font-bold text-govTeal-600 dark:text-teal-400"><span id="total-days-count">0</span> 日（詞彙總匯 <span id="total-vocab-count">0</span> 個）</p>
-                </div>
-                <div class="h-8 w-px bg-slate-200 dark:bg-slate-700 hidden sm:block"></div>
-                <div>
-                    <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">當日研讀進度</p>
-                    <p class="text-sm font-bold text-govNavy-800 dark:text-govGold-400">
-                        <span id="progress-completed">0</span> / <span id="progress-total">0</span> 議題已完成 (<span id="progress-pct">0%</span>)
-                    </p>
+
+                <!-- 連續打卡 + 當日進度 + 打卡按鈕 -->
+                <div class="flex flex-wrap items-center gap-3 sm:gap-5">
+                    <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-100/90 dark:bg-govNavy-950/70 border border-slate-200 dark:border-slate-700">
+                        <span class="text-xl">🔥</span>
+                        <div>
+                            <p class="text-[10px] font-semibold uppercase text-slate-500 dark:text-slate-400">連續溫書打卡</p>
+                            <p class="text-sm font-bold text-govNavy-900 dark:text-govGold-400"><span id="game-streak">0</span> 天 <span class="text-xs font-normal text-slate-500">(累計 <span id="game-total-checkins">0</span> 天)</span></p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-100/90 dark:bg-govNavy-950/70 border border-slate-200 dark:border-slate-700">
+                        <div>
+                            <p class="text-[10px] font-semibold uppercase text-slate-500 dark:text-slate-400">當日研讀 (<span id="current-date-label">...</span>)</p>
+                            <p class="text-sm font-bold text-govTeal-600 dark:text-teal-400"><span id="progress-completed">0</span> / <span id="progress-total">0</span> 議題 · 庫存 <span id="total-days-count">0</span> 日</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <button id="checkin-btn" onclick="dailyCheckIn()" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-govGold-500 hover:bg-govGold-400 text-govNavy-950 shadow-md transition flex items-center gap-1.5">
+                            <span>✅</span>
+                            <span id="checkin-btn-text">今日打卡 (+20 XP)</span>
+                        </button>
+                    </div>
                 </div>
             </div>
-            <div class="w-full sm:w-64 space-y-1.5">
-                <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2.5 overflow-hidden">
-                    <div id="progress-bar" class="bg-govGold-500 h-2.5 rounded-full transition-all duration-500" style="width: 0%"></div>
-                </div>
-                <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
-                    <span>自動儲存於本機</span>
-                    <div class="flex items-center gap-2">
-                        <button onclick="exportProgress()" class="hover:text-govGold-500 underline">備份進度</button>
-                        <label class="hover:text-govGold-500 underline cursor-pointer">
-                            還原
-                            <input type="file" accept=".json" onchange="importProgress(event)" class="hidden">
-                        </label>
-                    </div>
+
+            <!-- 備份與還原細列 -->
+            <div class="mt-3 pt-2.5 border-t border-slate-200/80 dark:border-slate-700/80 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+                <span>🎯 獲取 XP：每日打卡 (+20) · 標記已讀議題 (+10) · 撰寫個人筆記 (+10)</span>
+                <div class="flex items-center gap-3">
+                    <button onclick="exportProgress()" class="hover:text-govGold-500 font-semibold underline">備份進度與筆記</button>
+                    <label class="hover:text-govGold-500 font-semibold underline cursor-pointer">
+                        還原備份
+                        <input type="file" accept=".json" onchange="importProgress(event)" class="hidden">
+                    </label>
                 </div>
             </div>
         </section>
 
         <!-- ================================================================= -->
-        <!-- 分頁 1：每日政策熱點（參考資料與多角度拆解框架） -->
+        <!-- 分頁 1：每日政策熱點（參考資料、多角度拆解 + 個人筆記） -->
         <!-- ================================================================= -->
         <section id="tab-topics" class="fade-in space-y-6">
 
@@ -290,7 +340,7 @@
                     當日三大核心政策議題
                 </h2>
                 <div class="flex flex-wrap items-center gap-2">
-                    <button onclick="setAllTopicPanels('refs')" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:border-govGold-500 transition">全部切換：參考資料</button>
+                    <button onclick="setAllTopicPanels('refs')" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:border-govGold-500 transition">全部切換：新聞原文</button>
                     <button onclick="setAllTopicPanels('analysis')" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:border-govGold-500 transition">全部切換：多角度拆解</button>
                     <button onclick="toggleAllDetails(true)" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-govNavy-800 text-white hover:bg-govNavy-900 transition">全部展開</button>
                     <button onclick="toggleAllDetails(false)" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-govNavy-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">全部收合</button>
@@ -301,7 +351,7 @@
         </section>
 
         <!-- ================================================================= -->
-        <!-- 分頁 2：JRE 雙語實戰題 -->
+        <!-- 分頁 2：JRE 雙語實戰題（含詳細框架 + 高分示範段落） -->
         <!-- ================================================================= -->
         <section id="tab-jre" class="hidden fade-in space-y-6">
             <div>
@@ -309,13 +359,13 @@
                     <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
                     JRE 雙語實戰題 (模擬聯合招聘考試)
                 </h2>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">結合當日核心議題與多角度框架，點擊展開結構化作答框架與得分要點。</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">結合當日核心議題與多角度框架，點擊展開結構化作答框架（Elaboration）與高分示範段落（Sample）。</p>
             </div>
             <div id="jre-container" class="space-y-5"></div>
         </section>
 
         <!-- ================================================================= -->
-        <!-- 分頁 3：雙語公文詞彙（支援歷日總匯 + 分類 + 背誦遮罩） -->
+        <!-- 分頁 3：雙語公文詞彙（總匯 + 分類 + 背誦遮罩） -->
         <!-- ================================================================= -->
         <section id="tab-vocab" class="hidden fade-in space-y-5">
             <div class="glass-card rounded-xl p-4 sm:p-5 space-y-4">
@@ -328,7 +378,6 @@
                         <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">自動累積並去重每日新增詞彙；可切換「歷日總匯」與「背誦遮罩模式」自測。</p>
                     </div>
 
-                    <!-- 總匯 vs 當日 切換 -->
                     <div class="flex flex-wrap items-center gap-2">
                         <div class="inline-flex rounded-lg border border-slate-300 dark:border-slate-600 p-0.5 bg-slate-100 dark:bg-govNavy-900">
                             <button id="vocab-mode-master" onclick="setVocabMode('master')" class="px-3 py-1.5 text-xs font-bold rounded-md bg-govGold-500 text-govNavy-950 transition">
@@ -351,7 +400,6 @@
                     </div>
                 </div>
 
-                <!-- 分類快速統計標籤 -->
                 <div id="vocab-category-pills" class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-200 dark:border-slate-700"></div>
             </div>
 
@@ -359,7 +407,7 @@
         </section>
 
         <!-- ================================================================= -->
-        <!-- 分頁 4：面試情境題 -->
+        <!-- 分頁 4：面試情境題（高分要點 + 作答框架 + 示範回應） -->
         <!-- ================================================================= -->
         <section id="tab-interview" class="hidden fade-in space-y-5">
             <div>
@@ -367,9 +415,9 @@
                     <span class="w-2 h-6 bg-govGold-500 rounded-full"></span>
                     AO 面試情境題（小組討論與個人面試）
                 </h2>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">練習以「持份者利益權衡」與「時間利弊比較」回應考官追問。</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">包含高分回應要點、結構化作答框架（Elaboration）及高分示範回應（Sample）。</p>
             </div>
-            <div id="interview-container" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+            <div id="interview-container" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
         </section>
 
         <!-- ================================================================= -->
@@ -380,11 +428,11 @@
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-700 pb-4">
                     <div>
                         <h2 class="text-xl font-bold text-govNavy-900 dark:text-white">GitHub 自動化資料庫架構（運行中）</h2>
-                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">每日香港時間 06:00 由 GitHub Actions 自動抓取政府新聞公報及港聞 RSS，透過 Gemini AI 梳理寫入 <code>data/days/YYYY-MM-DD.json</code> 並同步更新 <code>data/vocab_master.json</code>。</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">每日香港時間 06:00 自動抓取政府新聞公報及 RTHK 港聞 RSS 原文，透過 Gemini AI 梳理寫入 <code>data/days/YYYY-MM-DD.json</code> 並同步更新詞彙總匯。</p>
                     </div>
                     <div class="flex flex-wrap gap-2">
                         <button onclick="exportMarkdown()" class="px-4 py-2 text-sm font-semibold rounded-lg bg-govTeal-600 text-white hover:bg-govTeal-500 transition shadow-sm">
-                            匯出當日 Markdown
+                            匯出當日 Markdown (含筆記)
                         </button>
                         <button onclick="exportCurrentDayJSON()" class="px-4 py-2 text-sm font-semibold rounded-lg bg-govNavy-800 text-white hover:bg-govNavy-900 border border-slate-600 transition shadow-sm">
                             匯出當日 JSON
@@ -394,31 +442,6 @@
                         </button>
                     </div>
                 </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                    <div class="p-4 rounded-xl bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700 space-y-2">
-                        <h3 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">資料夾結構</h3>
-                        <pre class="font-mono text-slate-700 dark:text-slate-300 leading-relaxed">├── index.html
-├── data/
-│   ├── index.json          # 總目錄（支援跨日搜尋）
-│   ├── vocab_master.json   # 雙語詞彙總匯（自動去重）
-│   └── days/
-│       └── YYYY-MM-DD.json # 每日獨立檔案
-├── scripts/
-│   └── daily_update.py     # RSS 抓取 + Gemini AI 生成
-└── .github/workflows/
-    └── daily_ao_db.yml     # 每日 06:00 HKT 自動排程</pre>
-                    </div>
-                    <div class="p-4 rounded-xl bg-slate-50 dark:bg-govNavy-900/70 border border-slate-200 dark:border-slate-700 space-y-2">
-                        <h3 class="text-sm font-bold text-govNavy-900 dark:text-govGold-400">自動化運作機制</h3>
-                        <ul class="list-disc pl-4 space-y-1.5 text-slate-700 dark:text-slate-300 leading-relaxed">
-                            <li><strong>真實來源防幻覺</strong>：每日自動讀取 <code>info.gov.hk</code>（政府新聞公報）及 <code>RTHK</code> 港聞 RSS，AI 嚴格依據真實新聞與官方連結拆題。</li>
-                            <li><strong>過去 7 日自動去重</strong>：自動將近 7 日已收錄的議題傳入 Prompt，避免重複相同舊聞。</li>
-                            <li><strong>詞彙總匯自動累積</strong>：新出現的雙語公文詞彙自動合併至 <code>vocab_master.json</code>，並記錄出現次數與首見日期。</li>
-                            <li><strong>手動即時觸發</strong>：隨時可在 GitHub Actions 分頁點擊 <em>Run workflow</em> 手動補跑任何一天。</li>
-                        </ul>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -426,25 +449,216 @@
 
     <footer class="bg-govNavy-900 text-slate-400 text-xs py-5 border-t border-slate-800 mt-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
-            <p>© 2026 HK AO / JRE 每日備考詳細資料庫．GitHub Pages 自動累積版</p>
+            <p>© 2026 HK AO / JRE 每日備考詳細資料庫．v2 互動打卡版</p>
             <p>資料來源：香港特別行政區政府新聞公報、各政策局、立法會及香港電台</p>
         </div>
     </footer>
 
-    <!-- 核心資料載入與互動邏輯 -->
+    <!-- 核心資料載入、月曆、筆記與遊戲化邏輯 -->
     <script>
         let INDEX_DATA = { updatedAt: "", dates: [] };
         let VOCAB_MASTER = { updatedAt: "", items: [] };
-        let DAY_CACHE = {}; // { "2026-12-23": { label, topics, jreQuestions, vocab, interviews } }
+        let DAY_CACHE = {};
 
         let currentDate = "";
         let searchQuery = "";
-        let vocabMode = "master"; // 'master' | 'daily'
+        let vocabMode = "master";
+        let calViewYear = 2026;
+        let calViewMonth = 11; // 0-indexed (11 = Dec)
+
+        // 本地持久化資料（進度、個人筆記、遊戲化打卡）
         let completedTopics = JSON.parse(localStorage.getItem("hk_ao_completed_v2") || "{}");
+        let topicNotes = JSON.parse(localStorage.getItem("hk_ao_notes_v1") || "{}");
+        let gameState = JSON.parse(localStorage.getItem("hk_ao_game_v1") || JSON.stringify({
+            xp: 0,
+            checkIns: [],      // ["2026-12-23", "2026-12-24"]
+            xpAwarded: {}      // { "read:t-...": true, "note:t-...": true }
+        }));
         let topicSubTabState = {};
 
+        const RANKS = [
+            { level: 1, minXp: 0,    title: "見習考生",          icon: "🎓" },
+            { level: 2, minXp: 100,  title: "政務主任 (AO)",      icon: "🏛️" },
+            { level: 3, minXp: 300,  title: "高級政務主任 (SAO)", icon: "📋" },
+            { level: 4, minXp: 600,  title: "首長級丙級政務官",    icon: "⭐" },
+            { level: 5, minXp: 1000, title: "副秘書長 (DSG)",     icon: "🎖️" },
+            { level: 6, minXp: 1500, title: "常任秘書長 (PS)",    icon: "👑" }
+        ];
+
         // ---------------------------------------------------------------------
-        // 1. 初始化與動態載入分拆式 JSON
+        // 1. 遊戲化與打卡系統
+        // ---------------------------------------------------------------------
+        function getTodayHKT() {
+            const now = new Date();
+            const utc = now.getTime() + now.getTimezoneOffset() * 60000;
+            const hkt = new Date(utc + 8 * 3600000);
+            const y = hkt.getFullYear();
+            const m = String(hkt.getMonth() + 1).padStart(2, '0');
+            const d = String(hkt.getDate()).padStart(2, '0');
+            return `${y}-${m}-${d}`;
+        }
+
+        function saveGameState() {
+            localStorage.setItem("hk_ao_game_v1", JSON.stringify(gameState));
+            renderGamificationBar();
+            renderCalendarGrid();
+        }
+
+        function awardXP(eventKey, amount, reason) {
+            if (gameState.xpAwarded[eventKey]) return;
+            gameState.xpAwarded[eventKey] = true;
+            gameState.xp += amount;
+            saveGameState();
+            showToast(`✨ ${reason} (+${amount} XP)`);
+        }
+
+        function calculateStreak() {
+            const set = new Set(gameState.checkIns || []);
+            if (set.size === 0) return 0;
+            const sorted = Array.from(set).sort().reverse();
+            let streak = 1;
+            for (let i = 0; i < sorted.length - 1; i++) {
+                const d1 = new Date(sorted[i] + "T00:00:00");
+                const d2 = new Date(sorted[i + 1] + "T00:00:00");
+                const diffDays = Math.round((d1 - d2) / 86400000);
+                if (diffDays === 1) streak++;
+                else break;
+            }
+            return streak;
+        }
+
+        function dailyCheckIn() {
+            const today = getTodayHKT();
+            if (!gameState.checkIns.includes(today)) {
+                gameState.checkIns.push(today);
+                gameState.xp += 20;
+                saveGameState();
+                showToast(`🔥 打卡成功！連續溫書 ${calculateStreak()} 天 (+20 XP)`);
+            } else {
+                showToast("今日已經打過卡喇，繼續加油！");
+            }
+        }
+
+        function renderGamificationBar() {
+            const xp = gameState.xp || 0;
+            let currentRank = RANKS[0];
+            let nextRank = RANKS[1];
+            for (let i = 0; i < RANKS.length; i++) {
+                if (xp >= RANKS[i].minXp) {
+                    currentRank = RANKS[i];
+                    nextRank = RANKS[i + 1] || null;
+                }
+            }
+            document.getElementById("game-level").textContent = currentRank.level;
+            document.getElementById("game-rank-icon").textContent = currentRank.icon;
+            document.getElementById("game-rank-title").textContent = currentRank.title;
+            document.getElementById("game-xp").textContent = xp;
+
+            if (nextRank) {
+                const pct = Math.min(100, Math.round(((xp - currentRank.minXp) / (nextRank.minXp - currentRank.minXp)) * 100));
+                document.getElementById("game-xp-bar").style.width = `${pct}%`;
+                document.getElementById("game-next-rank").textContent = `距離「${nextRank.title}」還需 ${nextRank.minXp - xp} XP`;
+            } else {
+                document.getElementById("game-xp-bar").style.width = "100%";
+                document.getElementById("game-next-rank").textContent = "已達最高職級！👑";
+            }
+
+            document.getElementById("game-streak").textContent = calculateStreak();
+            document.getElementById("game-total-checkins").textContent = (gameState.checkIns || []).length;
+
+            const today = getTodayHKT();
+            const checked = (gameState.checkIns || []).includes(today);
+            const btn = document.getElementById("checkin-btn");
+            const txt = document.getElementById("checkin-btn-text");
+            if (checked) {
+                btn.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-govTeal-600 text-white shadow-sm transition flex items-center gap-1.5";
+                txt.textContent = "今日已打卡 ✓";
+            } else {
+                btn.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-govGold-500 hover:bg-govGold-400 text-govNavy-950 shadow-md transition flex items-center gap-1.5";
+                txt.textContent = "今日打卡 (+20 XP)";
+            }
+        }
+
+        // ---------------------------------------------------------------------
+        // 2. 互動式月曆選擇器
+        // ---------------------------------------------------------------------
+        function toggleCalendarPopover() {
+            const pop = document.getElementById("calendar-popover");
+            const isHidden = pop.classList.toggle("hidden");
+            if (!isHidden) renderCalendarGrid();
+        }
+
+        document.addEventListener("click", function(e) {
+            const wrap = document.getElementById("calendar-wrapper");
+            const pop = document.getElementById("calendar-popover");
+            if (wrap && pop && !wrap.contains(e.target)) {
+                pop.classList.add("hidden");
+            }
+        });
+
+        function shiftCalendarMonth(delta) {
+            calViewMonth += delta;
+            if (calViewMonth < 0) { calViewMonth = 11; calViewYear--; }
+            if (calViewMonth > 11) { calViewMonth = 0; calViewYear++; }
+            renderCalendarGrid();
+        }
+
+        function jumpToLatestDate() {
+            if (INDEX_DATA.dates.length > 0) {
+                const latest = INDEX_DATA.dates[0].date;
+                loadDate(latest, true);
+                document.getElementById("calendar-popover").classList.add("hidden");
+            }
+        }
+
+        function isDateCompleted(dateStr) {
+            const entry = INDEX_DATA.dates.find(d => d.date === dateStr);
+            if (!entry || !entry.topics || entry.topics.length === 0) return false;
+            return entry.topics.every(t => completedTopics[t.id]);
+        }
+
+        function renderCalendarGrid() {
+            const titleEl = document.getElementById("calendar-month-title");
+            const gridEl = document.getElementById("calendar-grid");
+            if (!titleEl || !gridEl) return;
+
+            titleEl.textContent = `${calViewYear}年 ${calViewMonth + 1}月`;
+            const availableSet = new Set(INDEX_DATA.dates.map(d => d.date));
+            const checkInSet = new Set(gameState.checkIns || []);
+
+            const firstDay = new Date(calViewYear, calViewMonth, 1).getDay();
+            const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+
+            let html = "";
+            for (let i = 0; i < firstDay; i++) {
+                html += `<div class="p-1.5"></div>`;
+            }
+
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dateStr = `${calViewYear}-${String(calViewMonth + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+                const hasData = availableSet.has(dateStr);
+                const isSelected = dateStr === currentDate;
+                const isDone = isDateCompleted(dateStr) || checkInSet.has(dateStr);
+
+                if (hasData) {
+                    const cls = isSelected
+                        ? "bg-govNavy-900 text-govGold-400 font-bold ring-2 ring-govGold-500"
+                        : "bg-slate-100 dark:bg-govNavy-800 hover:bg-govGold-500 hover:text-govNavy-950 font-semibold text-govNavy-900 dark:text-white";
+                    html += `
+                        <button onclick="loadDate('${dateStr}', true); document.getElementById('calendar-popover').classList.add('hidden');" class="relative p-1.5 rounded-lg transition ${cls}">
+                            <span>${day}</span>
+                            <span class="block w-1.5 h-1.5 rounded-full mx-auto mt-0.5 ${isDone ? 'bg-govTeal-500' : 'bg-govGold-500'}"></span>
+                        </button>
+                    `;
+                } else {
+                    html += `<div class="p-1.5 text-slate-300 dark:text-slate-600 cursor-default">${day}</div>`;
+                }
+            }
+            gridEl.innerHTML = html;
+        }
+
+        // ---------------------------------------------------------------------
+        // 3. 初始化與資料載入
         // ---------------------------------------------------------------------
         function initTheme() {
             const saved = localStorage.getItem("hk_ao_theme") || "light";
@@ -481,6 +695,7 @@
 
         async function bootstrap() {
             initTheme();
+            renderGamificationBar();
             try {
                 const [idxData, vocabData] = await Promise.all([
                     fetchJSON("./data/index.json"),
@@ -489,9 +704,7 @@
                 INDEX_DATA = idxData;
                 VOCAB_MASTER = vocabData;
 
-                populateDateSelector();
                 document.getElementById("total-days-count").textContent = INDEX_DATA.dates.length;
-                document.getElementById("total-vocab-count").textContent = VOCAB_MASTER.items.length;
 
                 if (INDEX_DATA.dates.length > 0) {
                     await loadDate(INDEX_DATA.dates[0].date, false);
@@ -499,21 +712,15 @@
             } catch (err) {
                 console.error(err);
                 document.getElementById("load-error-banner").classList.remove("hidden");
-                document.getElementById("current-date-label").textContent = "載入失敗";
+                document.getElementById("calendar-btn-label").textContent = "載入失敗";
             }
-        }
-
-        function populateDateSelector() {
-            const sel = document.getElementById("date-selector");
-            sel.innerHTML = INDEX_DATA.dates.map((d, idx) =>
-                `<option value="${d.date}">${d.label || d.date}${idx === 0 ? ' (最新)' : ''}</option>`
-            ).join('');
         }
 
         async function loadDate(dateStr, notify = true) {
             if (!dateStr) return;
             currentDate = dateStr;
-            document.getElementById("date-selector").value = dateStr;
+            const [y, m] = dateStr.split("-").map(Number);
+            if (y && m) { calViewYear = y; calViewMonth = m - 1; }
 
             if (!DAY_CACHE[dateStr]) {
                 try {
@@ -524,13 +731,12 @@
                 }
             }
             const dayData = DAY_CACHE[dateStr];
-            document.getElementById("current-date-label").textContent = dayData.label || dateStr;
+            const label = dayData.label || dateStr;
+            document.getElementById("current-date-label").textContent = label;
+            document.getElementById("calendar-btn-label").textContent = label;
+            renderCalendarGrid();
             renderAll();
-            if (notify) showToast(`已切換至 ${dayData.label || dateStr}`);
-        }
-
-        function changeDate(dateStr) {
-            loadDate(dateStr, true);
+            if (notify) showToast(`已切換至 ${label}`);
         }
 
         function stepDate(delta) {
@@ -545,7 +751,7 @@
         }
 
         // ---------------------------------------------------------------------
-        // 2. 分頁、搜尋與進度控制
+        // 4. 分頁、搜尋、個人筆記與進度控制
         // ---------------------------------------------------------------------
         function toggleGuidePanel() {
             const body = document.getElementById("guide-panel-body");
@@ -573,26 +779,20 @@
         function renderCrossDateMatches() {
             const box = document.getElementById("cross-date-results");
             const listEl = document.getElementById("cross-date-list");
-            if (!searchQuery) {
-                box.classList.add("hidden");
-                return;
-            }
+            if (!searchQuery) { box.classList.add("hidden"); return; }
+
             const hits = [];
             INDEX_DATA.dates.forEach(d => {
                 const matchedTopics = (d.topics || []).filter(t =>
                     t.title.toLowerCase().includes(searchQuery) ||
                     t.category.toLowerCase().includes(searchQuery) ||
-                    (t.keyPoints || []).some(k => k.toLowerCase().includes(searchQuery))
+                    (t.keyPoints || []).some(k => k.toLowerCase().includes(searchQuery)) ||
+                    (topicNotes[t.id] || "").toLowerCase().includes(searchQuery)
                 );
-                if (matchedTopics.length > 0) {
-                    hits.push({ date: d.date, label: d.label, topics: matchedTopics });
-                }
+                if (matchedTopics.length > 0) hits.push({ date: d.date, topics: matchedTopics });
             });
 
-            if (hits.length === 0) {
-                box.classList.add("hidden");
-                return;
-            }
+            if (hits.length === 0) { box.classList.add("hidden"); return; }
             box.classList.remove("hidden");
             listEl.innerHTML = hits.map(h => `
                 <button onclick="loadDate('${h.date}', true); switchTab('topics');" class="text-left px-3 py-1.5 rounded-lg text-xs border transition ${h.date === currentDate ? 'bg-govGold-500 text-govNavy-950 border-govGold-500 font-bold' : 'bg-white dark:bg-govNavy-800 border-slate-300 dark:border-slate-600 hover:border-govGold-500'}">
@@ -604,32 +804,45 @@
         function toggleTopicCompleted(id) {
             completedTopics[id] = !completedTopics[id];
             localStorage.setItem("hk_ao_completed_v2", JSON.stringify(completedTopics));
+            if (completedTopics[id]) {
+                awardXP(`read:${id}`, 10, "完成研讀議題");
+            }
             updateProgressBar();
+            renderCalendarGrid();
             renderTopics();
+        }
+
+        function saveTopicNote(topicId, value) {
+            topicNotes[topicId] = value;
+            localStorage.setItem("hk_ao_notes_v1", JSON.stringify(topicNotes));
+            const statusEl = document.getElementById(`note-status-${topicId}`);
+            if (statusEl) {
+                statusEl.textContent = value.trim() ? "已自動儲存 ✓" : "未填寫";
+            }
+            if (value.trim().length >= 5) {
+                awardXP(`note:${topicId}`, 10, "撰寫個人溫習筆記");
+            }
         }
 
         function updateProgressBar() {
             const dayData = DAY_CACHE[currentDate];
             if (!dayData) return;
             const topics = dayData.topics || [];
-            const total = topics.length;
             const done = topics.filter(t => completedTopics[t.id]).length;
-            const pct = total ? Math.round((done / total) * 100) : 0;
             document.getElementById("progress-completed").textContent = done;
-            document.getElementById("progress-total").textContent = total;
-            document.getElementById("progress-pct").textContent = `${pct}%`;
-            document.getElementById("progress-bar").style.width = `${pct}%`;
+            document.getElementById("progress-total").textContent = topics.length;
         }
 
         function exportProgress() {
-            const blob = new Blob([JSON.stringify(completedTopics, null, 2)], { type: "application/json" });
+            const payload = { completedTopics, topicNotes, gameState };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a");
             a.href = url;
-            a.download = `hk_ao_progress_${currentDate || 'backup'}.json`;
+            a.download = `hk_ao_backup_${getTodayHKT()}.json`;
             a.click();
             URL.revokeObjectURL(url);
-            showToast("已匯出研讀進度備份");
+            showToast("已匯出研讀進度、個人筆記及打卡紀錄");
         }
 
         function importProgress(event) {
@@ -639,13 +852,24 @@
             reader.onload = function(e) {
                 try {
                     const parsed = JSON.parse(e.target.result);
-                    completedTopics = Object.assign({}, completedTopics, parsed);
-                    localStorage.setItem("hk_ao_completed_v2", JSON.stringify(completedTopics));
-                    updateProgressBar();
-                    renderTopics();
-                    showToast("已成功還原研讀進度！");
+                    if (parsed.completedTopics) {
+                        completedTopics = Object.assign({}, completedTopics, parsed.completedTopics);
+                        localStorage.setItem("hk_ao_completed_v2", JSON.stringify(completedTopics));
+                    }
+                    if (parsed.topicNotes) {
+                        topicNotes = Object.assign({}, topicNotes, parsed.topicNotes);
+                        localStorage.setItem("hk_ao_notes_v1", JSON.stringify(topicNotes));
+                    }
+                    if (parsed.gameState) {
+                        gameState = parsed.gameState;
+                        localStorage.setItem("hk_ao_game_v1", JSON.stringify(gameState));
+                    }
+                    renderGamificationBar();
+                    renderCalendarGrid();
+                    renderAll();
+                    showToast("已成功還原進度、筆記與打卡紀錄！");
                 } catch {
-                    showToast("進度檔案格式無效");
+                    showToast("備份檔案格式無效");
                 }
             };
             reader.readAsText(file);
@@ -679,7 +903,7 @@
                 topicSubTabState[t.id] = tabName;
                 switchTopicSubTab(t.id, tabName);
             });
-            showToast(tabName === "refs" ? "已全部切換至「官方參考資料」" : "已全部切換至「多角度拆解分析」");
+            showToast(tabName === "refs" ? "已全部切換至「新聞原文與參考資料」" : "已全部切換至「多角度拆解分析」");
         }
 
         function toggleAllDetails(expand) {
@@ -687,8 +911,12 @@
         }
 
         // ---------------------------------------------------------------------
-        // 3. 動態渲染五大分頁
+        // 5. 動態渲染五大分頁
         // ---------------------------------------------------------------------
+        function escapeHTML(str) {
+            return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        }
+
         function getBadgeColor(category, customColor) {
             if (customColor) return customColor;
             const map = {
@@ -709,7 +937,8 @@
                 r.title.toLowerCase().includes(q) || r.source.toLowerCase().includes(q) || r.summary.toLowerCase().includes(q)
             );
             const inAna = JSON.stringify(t.analysis_frameworks || {}).toLowerCase().includes(q);
-            return inBasic || inRefs || inAna;
+            const inNote = (topicNotes[t.id] || "").toLowerCase().includes(q);
+            return inBasic || inRefs || inAna || inNote;
         }
 
         function renderTopics() {
@@ -719,7 +948,7 @@
 
             const topics = (dayData.topics || []).filter(t => matchesTopicSearch(t, searchQuery));
             if (topics.length === 0) {
-                container.innerHTML = `<div class="glass-card rounded-xl p-8 text-center text-slate-500 dark:text-slate-400">當日找不到符合「${searchQuery}」的議題；如上方有跨日期搜尋命中結果，可直接點擊跳轉。</div>`;
+                container.innerHTML = `<div class="glass-card rounded-xl p-8 text-center text-slate-500 dark:text-slate-400">當日找不到符合「${escapeHTML(searchQuery)}」的議題；如上方有跨日期搜尋命中結果，可直接點擊跳轉。</div>`;
                 return;
             }
 
@@ -728,6 +957,7 @@
                 const activeSub = topicSubTabState[t.id] || "refs";
                 const af = t.analysis_frameworks;
                 const badge = getBadgeColor(t.category, t.badgeColor);
+                const savedNote = topicNotes[t.id] || "";
 
                 return `
                 <article class="glass-card rounded-xl overflow-hidden border-t-4 ${isDone ? 'border-govTeal-500' : 'border-govNavy-800 dark:border-govGold-500'}">
@@ -744,7 +974,7 @@
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
                                 </svg>
-                                ${isDone ? '已研讀' : '標記已讀'}
+                                ${isDone ? '已研讀 (+10 XP)' : '標記已讀'}
                             </button>
                         </div>
 
@@ -757,13 +987,13 @@
 
                         <details open class="topic-accordion rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden bg-slate-50/70 dark:bg-govNavy-900/50">
                             <summary class="px-4 py-2.5 flex items-center justify-between cursor-pointer select-none bg-slate-100/80 dark:bg-govNavy-800/70 border-b border-slate-200 dark:border-slate-700">
-                                <span class="text-xs sm:text-sm font-bold text-govNavy-900 dark:text-govGold-400">參考資料 (${(t.references || []).length}) 與多角度拆解分析（4 大框架）</span>
+                                <span class="text-xs sm:text-sm font-bold text-govNavy-900 dark:text-govGold-400">新聞原文參考 (${(t.references || []).length}) 與多角度拆解分析（4 大框架）</span>
                                 <span class="text-xs text-slate-500">展開 / 收合</span>
                             </summary>
 
                             <div class="flex border-b border-slate-200 dark:border-slate-700 px-3 pt-2 gap-1 bg-slate-100/40 dark:bg-govNavy-900/70">
                                 <button id="btn-refs-${t.id}" onclick="switchTopicSubTab('${t.id}', 'refs')" class="${activeSub === 'refs' ? 'px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800' : 'px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white'}">
-                                    官方參考資料與連結
+                                    新聞原文與官方連結
                                 </button>
                                 <button id="btn-ana-${t.id}" onclick="switchTopicSubTab('${t.id}', 'analysis')" class="${activeSub === 'analysis' ? 'px-3.5 py-2 text-xs sm:text-sm font-bold rounded-t-lg border-b-2 border-govGold-500 text-govNavy-900 dark:text-govGold-400 bg-white dark:bg-govNavy-800' : 'px-3.5 py-2 text-xs sm:text-sm font-medium rounded-t-lg border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-govNavy-900 dark:hover:text-white'}">
                                     多角度拆解分析（套用 4 大框架）
@@ -780,7 +1010,7 @@
                                     </div>
                                     <div class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700/70">
                                         <a href="${ref.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-govNavy-800 dark:text-govGold-400 hover:text-govGold-600 dark:hover:text-teal-300 transition">
-                                            <span>前往原文／官方網站</span>
+                                            <span>直達新聞／公報原文</span>
                                             <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
                                             </svg>
@@ -848,6 +1078,17 @@
                                 </div>
                             </div>
                         </details>
+
+                        <!-- 個人溫習筆記 / Remark 欄位 -->
+                        <div class="rounded-xl border border-amber-300/70 dark:border-amber-700/60 bg-amber-50/40 dark:bg-govNavy-900/60 p-3.5 space-y-2">
+                            <div class="flex items-center justify-between">
+                                <label for="note-${t.id}" class="text-xs font-bold text-govNavy-900 dark:text-govGold-400 flex items-center gap-1.5">
+                                    <span>📝</span> 我的溫習筆記 / Remark（自動儲存，可匯出至 Markdown）
+                                </label>
+                                <span id="note-status-${t.id}" class="text-[11px] text-govTeal-600 dark:text-teal-400 font-medium">${savedNote.trim() ? '已自動儲存 ✓' : '輸入即可自動儲存 (+10 XP)'}</span>
+                            </div>
+                            <textarea id="note-${t.id}" rows="2" oninput="saveTopicNote('${t.id}', this.value)" placeholder="記低你對呢個議題嘅個人見解、數據補充、或者 JRE 可以套用嘅金句..." class="w-full text-xs sm:text-sm rounded-lg p-2.5 bg-white dark:bg-govNavy-950 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-govGold-500 resize-y">${escapeHTML(savedNote)}</textarea>
+                        </div>
                     </div>
                 </article>
                 `;
@@ -869,16 +1110,26 @@
                     </div>
                     <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-govNavy-900/60 p-4 rounded-lg border border-slate-200 dark:border-slate-700">${q.prompt}</p>
                     <details class="rounded-lg border border-govGold-400/60 bg-amber-50/40 dark:bg-govNavy-800/60">
-                        <summary class="px-4 py-2.5 text-sm font-bold text-govGold-600 dark:text-govGold-400 cursor-pointer select-none">展開作答框架與三步落地要點</summary>
-                        <ul class="px-6 pb-4 pt-1 space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 list-disc">
-                            ${(q.framework || []).map(f => `<li>${f}</li>`).join('')}
-                        </ul>
+                        <summary class="px-4 py-2.5 text-sm font-bold text-govGold-600 dark:text-govGold-400 cursor-pointer select-none">展開作答框架（Elaboration）與高分示範段落（Sample）</summary>
+                        <div class="px-5 pb-5 pt-2 space-y-4">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-govNavy-800 dark:text-amber-300 mb-2">📌 結構化作答框架與展開</p>
+                                <ul class="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-200 list-disc pl-5 leading-relaxed">
+                                    ${(q.framework || []).map(f => `<li>${f}</li>`).join('')}
+                                </ul>
+                            </div>
+                            ${q.sampleParagraph ? `
+                            <div class="p-4 rounded-lg bg-white dark:bg-govNavy-950 border-l-4 border-govTeal-500 space-y-1.5">
+                                <p class="text-xs font-bold text-govTeal-600 dark:text-teal-400">✍️ 高分示範段落 (Model Sample Excerpt)</p>
+                                <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed whitespace-pre-line">${q.sampleParagraph}</p>
+                            </div>
+                            ` : ''}
+                        </div>
                     </details>
                 </div>
             `).join('') : `<div class="glass-card rounded-xl p-6 text-center text-slate-500">暫無符合搜尋的 JRE 題目。</div>`;
         }
 
-        // 雙語公文詞彙（總匯 + 當日 + 遮罩模式）
         function setVocabMode(mode) {
             vocabMode = mode;
             const mBtn = document.getElementById("vocab-mode-master");
@@ -908,8 +1159,6 @@
             document.getElementById("vocab-daily-badge").textContent = dailyList.length;
 
             const sourceList = vocabMode === "master" ? masterList : dailyList;
-
-            // 動態統計分類並更新下拉選單與快速標籤
             const catCounts = {};
             sourceList.forEach(v => {
                 const c = v.category || "綜合政策";
@@ -956,16 +1205,39 @@
                 !searchQuery || i.title.toLowerCase().includes(searchQuery) || i.question.toLowerCase().includes(searchQuery)
             );
             container.innerHTML = list.length ? list.map(i => `
-                <div class="glass-card rounded-xl p-5 space-y-3 border-l-4 border-govGold-500">
+                <div class="glass-card rounded-xl p-5 space-y-3.5 border-l-4 border-govGold-500">
                     <span class="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200">${i.type}</span>
                     <h3 class="text-base font-bold text-govNavy-900 dark:text-white">${i.title}</h3>
-                    <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${i.question}</p>
-                    <div class="pt-2 border-t border-slate-200 dark:border-slate-700">
-                        <p class="text-xs font-bold text-govNavy-800 dark:text-govGold-400 mb-1.5">高分回應要點：</p>
-                        <ul class="space-y-1 text-xs text-slate-600 dark:text-slate-300 list-disc pl-4">
+                    <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-govNavy-900/60 p-3.5 rounded-lg border border-slate-200 dark:border-slate-700">${i.question}</p>
+
+                    <div class="pt-1">
+                        <p class="text-xs font-bold text-govNavy-800 dark:text-govGold-400 mb-1.5">🎯 高分回應要點：</p>
+                        <ul class="space-y-1 text-xs text-slate-600 dark:text-slate-300 list-disc pl-4 leading-relaxed">
                             ${(i.tips || []).map(tip => `<li>${tip}</li>`).join('')}
                         </ul>
                     </div>
+
+                    ${(i.framework || i.sampleAnswer) ? `
+                    <details class="rounded-lg border border-govGold-400/60 bg-amber-50/40 dark:bg-govNavy-800/60">
+                        <summary class="px-4 py-2.5 text-xs sm:text-sm font-bold text-govGold-600 dark:text-govGold-400 cursor-pointer select-none">展開作答框架（Elaboration）與高分示範回應（Sample）</summary>
+                        <div class="px-4 pb-4 pt-2 space-y-3">
+                            ${i.framework ? `
+                            <div>
+                                <p class="text-xs font-bold text-govNavy-800 dark:text-amber-300 mb-1.5">📌 結構化作答框架</p>
+                                <ul class="space-y-1.5 text-xs text-slate-700 dark:text-slate-200 list-disc pl-4 leading-relaxed">
+                                    ${i.framework.map(f => `<li>${f}</li>`).join('')}
+                                </ul>
+                            </div>
+                            ` : ''}
+                            ${i.sampleAnswer ? `
+                            <div class="p-3.5 rounded-lg bg-white dark:bg-govNavy-950 border-l-4 border-govTeal-500 space-y-1">
+                                <p class="text-xs font-bold text-govTeal-600 dark:text-teal-400">🗣️ 高分面試示範回應 (Sample Response)</p>
+                                <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed whitespace-pre-line">${i.sampleAnswer}</p>
+                            </div>
+                            ` : ''}
+                        </div>
+                    </details>
+                    ` : ''}
                 </div>
             `).join('') : `<div class="col-span-full glass-card rounded-xl p-6 text-center text-slate-500">暫無符合的面試題。</div>`;
         }
@@ -979,7 +1251,7 @@
         }
 
         // ---------------------------------------------------------------------
-        // 4. 匯出功能
+        // 6. 匯出功能
         // ---------------------------------------------------------------------
         function exportMarkdown() {
             const data = DAY_CACHE[currentDate];
@@ -987,7 +1259,10 @@
             let md = `# HK AO/JRE 每日備考詳細資料庫 (${data.label})\n\n`;
             (data.topics || []).forEach((t, idx) => {
                 md += `## ${idx + 1}. [${t.category}] ${t.title}\n\n${t.summary}\n\n**關鍵字**：${(t.keyPoints || []).join("、")}\n\n`;
-                md += `### 參考資料與官方來源\n`;
+                if (topicNotes[t.id] && topicNotes[t.id].trim()) {
+                    md += `> **我的溫習筆記**：${topicNotes[t.id].trim()}\n\n`;
+                }
+                md += `### 參考資料與原文來源\n`;
                 (t.references || []).forEach((r, rIdx) => {
                     md += `${rIdx + 1}. **${r.title}**（來源：${r.source}）\n   - 摘要：${r.summary}\n   - 連結：[${r.url}](${r.url})\n`;
                 });
@@ -1009,7 +1284,7 @@
             a.download = `HK_AO_JRE_${currentDate}.md`;
             a.click();
             URL.revokeObjectURL(url);
-            showToast(`已匯出 HK_AO_JRE_${currentDate}.md`);
+            showToast(`已匯出 HK_AO_JRE_${currentDate}.md（包含個人筆記）`);
         }
 
         function exportCurrentDayJSON() {
