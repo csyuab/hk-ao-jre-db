@@ -212,7 +212,7 @@ def generate_daily_data(date_str: str, news_items: list[dict], recent_titles: li
     prompt = build_prompt(date_str, format_zh_date(date_str), news_items, recent_titles)
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
