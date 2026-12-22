@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "items": [
+    {
+      "category": "醫療與民生",
+      "zh": "高危群組",
+      "en": "High-Risk Groups",
+      "note": "公共衞生政策用語，指如幼童、長者等容易感染嚴重疾病的特定人口。",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "count": 2
+    },
+    {
+      "category": "管治與法治",
+      "zh": "強制資料外洩通報機制",
+      "en": "Mandatory Data Breach Notification Mechanism",
+      "note": "指要求公私營機構在發現資料外洩後必須於法定時限內向監管機構及受影響人士通報的法律制度。",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "基層醫療健康",
+      "en": "Primary Healthcare",
+      "note": "特區政府醫療改革核心，強調預防為主，透過地區康健中心及疫苗接種築牢社區健康防線。",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "交通承載力",
+      "en": "Traffic Carrying Capacity / Transportation Capacity",
+      "note": "評估特定地區（如大嶼山南）道路網及公共交通設施所能承受的最大車流與人流量指標。",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "資訊安全風險評估",
+      "en": "Information Security Risk Assessment",
+      "note": "公私營機構定期對其數碼系統及資料處理程序進行的合規與安全審查。",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "智慧交通管理",
+      "en": "Intelligent Traffic Management",
+      "note": "利用科技手段（如閉路電視、感應器及大數據分析）監控及疏導路面交通的現代化管理模式。",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "count": 1
+    },
     {
       "category": "管治與法治",
       "zh": "資料外洩",
@@ -15,15 +69,6 @@
       "zh": "強制性通報機制",
       "en": "Mandatory Notification Mechanism",
       "note": "公文用語，指法律規定機構發生資料外洩時必須於限時內向監管機構通報。",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "count": 1
-    },
-    {
-      "category": "醫療與民生",
-      "zh": "高危群組",
-      "en": "High-Risk Groups",
-      "note": "公共衞生政策用語，指如幼童、長者等容易感染嚴重疾病的特定人口。",
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
       "count": 1

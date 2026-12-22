@@ -1,0 +1,320 @@
+{
+  "label": "2026年12月25日",
+  "topics": [
+    {
+      "id": "t-20261225-1",
+      "category": "管治與法治",
+      "title": "個人資料外洩事故頻生與強制通報機制之法治完善",
+      "summary": "近期本港接連發生機構（如民政事務總署、美亞保險及各大商戶）資料外洩或不當顯示收件人電郵地址事故，引發社會對《個人資料（私隱）條例》未具備強制通報機制的關注。公眾與立法會議員紛紛要求盡快修例，引入法定通報時限及具阻嚇力的罰則，並探討循私隱條例第66B條協助苦主索償，平衡數碼政務推行與公民私隱權益保障。",
+      "keyPoints": [
+        "資料外洩",
+        "強制通報機制",
+        "《個人資料（私隱）條例》",
+        "公私營機構合規"
+      ],
+      "references": [
+        {
+          "title": "民政總署所發電郵不當顯示其他收件人電郵地址　就事件由衷致歉",
+          "source": "香港電台港聞",
+          "summary": "民政總署發出招聘覆函時不當顯示其他收件人電郵地址，已即時通報個人資料私隱專員公署並展開內部檢視。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882505-20261222.htm"
+        },
+        {
+          "title": "市民遇電騙損失逾150萬元　議員贊成盡快修例",
+          "source": "香港電台港聞",
+          "summary": "立法會議員及民間團體建議透過修訂《私隱條例》，強制機構在限定時間內通報資料外洩，防範騙徒精準詐騙。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882490-20261222.htm"
+        },
+        {
+          "title": "美亞保險：早前資訊安全事件影響部分客戶資料　正通知受影響客戶",
+          "source": "香港電台港聞",
+          "summary": "美亞保險因資訊安全事件影響部分客戶資料並暫停平台運作，正積極通知受影響客戶並加強資安防護。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882503-20261222.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "政府部門與公私營機構在數碼化轉型中須提升資訊安全管治，建立嚴格的內部電郵及數據審查機制。",
+          "economic": "企業因資料外洩面臨法律訴訟、商譽受損及合規成本上升，長遠影響香港作為國際數據樞紐的信譽。",
+          "social": "市民個人私隱面臨嚴峻威脅，數據外洩往往成為不法分子實施精準電訊詐騙的溫床，加劇社會不信任。",
+          "env_culture": "推動全社會建立「數字私隱與資安第一」的合規文化，提升各界對個人資料保護的守法意識。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府",
+            "interest": "維持公眾對政府數碼政務及公營機構管治的信心",
+            "constraint": "立法修例需平衡法規阻嚇力與中小企業營商成本"
+          },
+          {
+            "role": "企業／業界",
+            "interest": "維持商業運作流暢並降低合規與保險支出",
+            "constraint": "資訊保安技術投資不足及前線員工合規意識參差"
+          },
+          {
+            "role": "市民／受影響群體",
+            "interest": "確保個人私隱不被濫用及享有獲得賠償與通報的權利",
+            "constraint": "缺乏足夠的法律支援與資安防範知識"
+          },
+          {
+            "role": "學界／監察機構",
+            "interest": "推動法治完善與私隱專員公署權力擴大",
+            "constraint": "現行條例缺乏強制通報與具體民事索償便捷途徑"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "加強政府內部員工培訓與即時通報私隱專員公署，遏止人為疏忽與資安漏洞。",
+          "medium_term": "檢討及修訂《個人資料（私隱）條例》，研究引入強制資料外洩通報機制。",
+          "long_term": "建立完善的大數據防護生態圈，實現數碼經濟發展與個人資料保護的動態平衡。",
+          "criteria_and_tradeoff": "在加強法規監管與減輕中小企業行政負擔之間取得平衡，避免過度立例窒礙創科發展。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "針對近期多宗資料外洩事件，特區政府與私隱專員公署透過法律檢討、行政指引與執法跟進，全面堵塞公私營機構的資安漏洞。",
+          "comparison": "對比歐盟GDPR的嚴格強制通報與高額罰款機制，本港現行《私隱條例》在主動通報及民事索償方面相對溫和，有改革必要。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視公私營機構資料外洩頻生對公眾私隱及防詐機制的衝擊。",
+          "step2_angles": "從管治效率、法治完善、經濟商譽及市民權益四大維度進行全方位政策剖析。",
+          "step3_loop": "落實「預防、通報、追責、支援」四位一體政策閉環，提升香港整體資安韌性。"
+        }
+      }
+    },
+    {
+      "id": "t-20261225-2",
+      "category": "醫療與民生",
+      "title": "冬季流感高峰期與幼童高危群組疫苗接種政策之落實",
+      "summary": "隨着冬季流感高峰期逼近，衞生防護中心錄得兒童感染流感嚴重個案，涉及未接種疫苗並併發急性壞死性腦病變的幼童情況危殆。事件突顯推動高危群組（如學童及幼兒）盡快接種季節性流感疫苗的迫切性，政府須透過跨部門協作與學校外展，打破家長猶豫心理，築牢學童健康防線。",
+      "keyPoints": [
+        "冬季流感",
+        "急性壞死性腦病變",
+        "疫苗接種率",
+        "高危群組"
+      ],
+      "references": [
+        {
+          "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
+          "source": "香港政府新聞公報",
+          "summary": "衞生防護中心公布一宗三歲未接種流感疫苗女童感染甲型流感併發嚴重腦病變個案，呼籲高危群組盡快接種。",
+          "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200291.htm"
+        },
+        {
+          "title": "3歲女童染甲型流感併發急性壞死性腦病變　情況危殆",
+          "source": "香港電台港聞",
+          "summary": "詳細報道三歲女童於威爾斯親王醫院兒童深切治療部留醫情況，強調潛伏期未外遊且未打流感針。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882473-20261222.htm"
+        },
+        {
+          "title": "歡度節日假期健康「部署全攻略」",
+          "source": "香港政府新聞公報",
+          "summary": "衞生防護中心提醒市民在假期前後注意衞生與休息，保持免疫力，慎防呼吸道傳染病爆發。",
+          "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122100624.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "考驗公營醫療體系在流感高峰期的應變調配能力，以及衞生署與教育局的跨部門動員效率。",
+          "economic": "幼童染病住院及家長需請假照顧，對家庭生產力及公營醫療財政構成一定負擔。",
+          "social": "兒童健康牽動千家萬戶，提高幼童疫苗接種率是保障社會整體公共衞生安全的核心民生工程。",
+          "env_culture": "推動公眾建立科學防疫與主動接種疫苗的預防醫學文化，消除對疫苗副作用的疑慮。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府",
+            "interest": "降低社區流感傳播率並防止重症及死亡個案出現",
+            "constraint": "基層醫療人手有限及部分家長對接種疫苗持猶豫態度"
+          },
+          {
+            "role": "企業／業界",
+            "interest": "維持正常商業運作，減少員工因照顧病童而缺勤",
+            "constraint": "難以完全掌控員工因家庭醫療需要而造成的短暫人手短缺"
+          },
+          {
+            "role": "市民／受影響群體",
+            "interest": "確保學童獲得安全、便捷的醫療服務與疫苗接種途徑",
+            "constraint": "對疫苗安全性的誤解及預約安排不夠便利"
+          },
+          {
+            "role": "學界／監察機構",
+            "interest": "推動校園外展疫苗接種覆蓋率全面提升",
+            "constraint": "學校行政負擔及家長同意書回收率落差"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "加強公立醫院兒童深切治療病床及藥物儲備，並透過外展隊深入幼稚園及中小學接種。",
+          "medium_term": "強化公私營協作，資助私家醫生參與疫苗接種計劃，擴大基層醫療網絡。",
+          "long_term": "建立常態化的學童及長者年度流感疫苗接種追蹤與激勵機制。",
+          "criteria_and_tradeoff": "在尊重個人選擇與保障公眾衞生集體免疫屏障之間取得平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "衞生署聯同醫管局在流感高峰期透過「外展接種、精準宣傳、醫療分流」三管齊下策略，應對兒童高危群組感染威脅。",
+          "comparison": "相比成年人，幼童免疫系統尚未成熟，流感併發症風險極高，必須採取比一般群組更進取的強制或外展介入措施。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視幼童流感重症個案敲響的公共衞生警鐘。",
+          "step2_angles": "從醫療承載、社會民生、行政動員及公眾教育四大維度審視防疫缺口。",
+          "step3_loop": "貫徹「疫苗預防為主、醫療救治為輔」的基層醫療政策主軸。"
+        }
+      }
+    },
+    {
+      "id": "t-20261225-3",
+      "category": "綠色與交通",
+      "title": "大嶼山南山區道路安全與交通承載力挑戰",
+      "summary": "大嶼山南（如東涌道近伯公拗）近期頻生致命及嚴重交通意外，暴露出山區道路狹窄、坡度大及車流量大增帶來的安全隱患。隨著大嶼山持續發展及假日訪客增加，如何在推動旅遊與保育的同時，透過優化道路基礎建設、加強交通監管及檢討運輸承載力，成為特區政府亟待解決的交通安全考驗。",
+      "keyPoints": [
+        "東涌道車禍",
+        "山區道路安全",
+        "交通承載力",
+        "大嶼山發展"
+      ],
+      "references": [
+        {
+          "title": "大嶼山南致命交通意外",
+          "source": "香港政府新聞公報",
+          "summary": "警方調查大嶼山東涌道致命交通意外，輕型貨車與私家車相撞釀成一死多傷，涉案司機涉危駕被捕。",
+          "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200611.htm"
+        },
+        {
+          "title": "東涌道一死五傷車禍　輕型貨車司機涉危駕引致他人死亡被捕",
+          "source": "香港電台港聞",
+          "summary": "報道東涌道近伯公拗迎頭相撞意外細節，傷者包括六歲男童，警方正循危險駕駛方向深入調查。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882496-20261222.htm"
+        },
+        {
+          "title": "特區政府節慶安排跨部門工作小組發放最新資訊",
+          "source": "香港政府新聞公報",
+          "summary": "跨部門工作小組公布假期交通及口岸安排，提醒市民及旅客預早規劃行程，應對假日交通高峰。",
+          "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122100656.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "考驗運輸及物流局與警方在偏遠山區道路的安全監管、交通執法及基建改善規劃能力。",
+          "economic": "交通意外引致道路癱瘓及救援延誤，影響大嶼山旅遊業經濟效益與物流運輸效率。",
+          "social": "山區居民與旅客出行安全受到威脅，公眾對山區道路安全標準與公共交通管理要求殷切。",
+          "env_culture": "在大嶼山保育與發展並重的原則下，擴建道路需平衡生態環境保護與行車安全需求。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府",
+            "interest": "保障公眾出行安全並優化山區道路網絡",
+            "constraint": "地形限制導致道路擴建工程難度高、成本大"
+          },
+          {
+            "role": "企業／業界",
+            "interest": "確保物流運輸及旅遊客運暢順運行",
+            "constraint": "司機駕駛行為規範與山區惡劣路況帶來的意外風險"
+          },
+          {
+            "role": "市民／受影響群體",
+            "interest": "享有安全可靠的交通出行環境",
+            "constraint": "山區公共交通選擇有限且依賴單一幹道"
+          },
+          {
+            "role": "學界／監察機構",
+            "interest": "推動智能交通管理及道路安全審計",
+            "constraint": "現有道路設計受地理條件限制難以徹底改造"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "增設閉路電視、加強東涌道及南大嶼路段的超速與危險駕駛執法。",
+          "medium_term": "檢討大嶼山封閉道路通行證發放機制，研究引入智能交通監控及限流措施。",
+          "long_term": "長遠規劃大嶼山基建升級，檢視山區道路走線及避車處擴建工程。",
+          "criteria_and_tradeoff": "在確保行車安全與維護大嶼山自然生態平衡之間作出理性取捨。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "運輸署與警方透過「嚴厲執法、工程改善、公眾教育」三管齊下，加強大嶼山南複雜山區道路的交通安全管理。",
+          "comparison": "相比市區平坦寬闊幹道，大嶼山南山區道路坡度大、彎位多，對駕駛技術及車輛性能要求更高，傳統交通管理模式不足應付。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視大嶼山南山區道路頻生嚴重車禍的結構性安全隱患。",
+          "step2_angles": "從道路工程、交通執法、生態保育及旅客承載四大核心切入分析。",
+          "step3_loop": "建立「基建優化、智慧監管、安全駕駛」聯動機制，提升山區道路安全水平。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261225-1",
+      "lang": "EN",
+      "title": "Balancing Data Privacy and Digital Governance in Public Sector",
+      "prompt": "Recent data leakage incidents involving government departments and public institutions have sparked public debate on whether Hong Kong should introduce a mandatory data breach notification mechanism under the Personal Data (Privacy) Ordinance. As a Senior Administrative Officer, discuss how the HKSAR Government should balance the promotion of digital government services with robust citizens' privacy protection, and outline your policy recommendations to enhance information security compliance across both public and private sectors.",
+      "framework": [
+        "Acknowledge the rising public concern over data leakage incidents and their implications for digital trust.",
+        "Analyze the limitations of the current voluntary notification framework compared with international standards (e.g., GDPR).",
+        "Propose policy measures including mandatory statutory notification timelines, enhanced civil remedies, and cross-sectoral cybersecurity audits.",
+        "Conclude with a forward-looking perspective on fostering a robust compliance culture while sustaining Hong Kong's status as a smart digital hub."
+      ]
+    },
+    {
+      "id": "jre-20261225-2",
+      "lang": "ZH",
+      "title": "論冬季流感高峰期之基層醫療動員與疫苗接種政策",
+      "prompt": "隨着冬季流感高峰期逼近，本港近期錄得幼童感染流感引致嚴重併發症的危殆個案，突顯推動高危群組疫苗接種及跨部門協作的迫切性。試以資深政務主任（AO）身份，分析政府在落實基層醫療防禦時面臨的挑戰，並就如何提高學童及幼兒疫苗接種率、加強公私營醫療協作及公眾衞生教育提出具體政策建議。",
+      "framework": [
+        "分析冬季流感對公營醫療體系承載力及高危幼童健康的嚴峻挑戰。",
+        "剖析家長對疫苗接種猶豫不決的心理因素及校園外展機制的行政瓶頸。",
+        "提出針對性政策建議：包括深化學校外展接種、善用私營醫療網絡分流、以及加強公眾健康教育宣傳。",
+        "總結應建立長效之預防醫學與基層醫療聯動機制，保障公眾健康安全。"
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "category": "管治與法治",
+      "zh": "強制資料外洩通報機制",
+      "en": "Mandatory Data Breach Notification Mechanism",
+      "note": "指要求公私營機構在發現資料外洩後必須於法定時限內向監管機構及受影響人士通報的法律制度。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "基層醫療健康",
+      "en": "Primary Healthcare",
+      "note": "特區政府醫療改革核心，強調預防為主，透過地區康健中心及疫苗接種築牢社區健康防線。"
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "交通承載力",
+      "en": "Traffic Carrying Capacity / Transportation Capacity",
+      "note": "評估特定地區（如大嶼山南）道路網及公共交通設施所能承受的最大車流與人流量指標。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "資訊安全風險評估",
+      "en": "Information Security Risk Assessment",
+      "note": "公私營機構定期對其數碼系統及資料處理程序進行的合規與安全審查。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "高危群組",
+      "en": "High-Risk Groups",
+      "note": "指在傳染病爆發時（如流感）最容易出現嚴重併發症或死亡的人士，如幼童及長者。"
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "智慧交通管理",
+      "en": "Intelligent Traffic Management",
+      "note": "利用科技手段（如閉路電視、感應器及大數據分析）監控及疏導路面交通的現代化管理模式。"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "如何有效應對公私營機構資料外洩與重建公眾數碼信任",
+      "question": "各位考官好。近期本港多個公私營機構接連發生資料外洩事件，不僅打擊市民對數碼政務的信心，更淪為不法分子詐騙溫床。若你是領導跨部門專責小組的AO，你會建議採取哪些組合拳措施，既不窒礙本港創科發展，又能有效堵塞私隱漏洞？請討論。",
+      "tips": [
+        "展現宏觀思維，平衡資安法規與數碼經濟發展。",
+        "提出具體且具操作性的行政與立法建議（如法定通報時限、技術支援）。"
+      ]
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "面對冬季流感重症危機之宣傳與疫苗推廣策略",
+      "question": "政府近期積極呼籲高危群組接種流感疫苗，但仍有部分家長因擔憂副作用而對幼童接種流感疫苗持觀望態度。作為負責衞生政策協調的AO，若今日有議員質疑現行宣傳力度不足，並要求將幼童流感疫苗納入強制接種，你會如何向局長提供政策應對建議？",
+      "tips": [
+        "展現同理心，理解家長憂慮，並強調以科學數據與外展便利性作回應。",
+        "分析強制接種在法律、行政及公眾接受度上的可行性與限制。"
+      ]
+    }
+  ]
+}
