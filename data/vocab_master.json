@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "items": [
     {
       "category": "醫療與民生",
@@ -7,8 +7,44 @@
       "en": "High-Risk Groups",
       "note": "公共衞生政策用語，指如幼童、長者等容易感染嚴重疾病的特定人口。",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25",
-      "count": 2
+      "lastSeen": "2026-12-26",
+      "count": 3
+    },
+    {
+      "category": "管治與法治",
+      "zh": "強制通報機制",
+      "en": "Mandatory Breach Notification Mechanism",
+      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "count": 1
+    },
+    {
+      "category": "土地與基建",
+      "zh": "附屬法例",
+      "en": "Subsidiary Legislation",
+      "note": "由行政長官會同行政會議或主管當局根據主體條例賦予的權力所訂立的法律文件。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "精準詐騙",
+      "en": "Precision Scam",
+      "note": "騙徒利用外洩的個人資料度身訂造更具說服力的欺詐手法。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "count": 1
+    },
+    {
+      "category": "土地與基建",
+      "zh": "跨境要素流動",
+      "en": "Cross-boundary Flow of Factors of Production",
+      "note": "指人流、物流、資金流及信息流在不同司法管轄區（如大灣區）之間的安全高效流通。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "count": 1
     },
     {
       "category": "管治與法治",

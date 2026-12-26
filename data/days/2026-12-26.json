@@ -1,0 +1,326 @@
+{
+  "label": "2026年12月26日",
+  "topics": [
+    {
+      "id": "t-20261226-1",
+      "category": "管治與法治",
+      "title": "個人資料外洩事故強制通報機制與《私隱條例》修例檢討",
+      "summary": "鑑於近期連串資料外洩事件頻生，政府積極推動修訂《個人資料（私隱）條例》，建議引入強制通報機制，要求涉事機構在事故發生後特定時限（如48小時內）向監管機構及受影響市民通報。此舉旨在平衡企業營運壓力與公眾知情權，堵塞現行自願申報制度的漏洞，全面提升香港的網絡安全與法治防範水平。",
+      "keyPoints": [
+        "強制通報機制",
+        "《個人資料（私隱）條例》",
+        "精準詐騙防範",
+        "中間落墨與合規成本"
+      ],
+      "references": [
+        {
+          "title": "政府修例加強網絡安全規管 議員稱48小時內通報屬「中間落墨」",
+          "source": "香港電台",
+          "summary": "探討《私隱條例》修例中48小時強制通報時限的政策考量與業界反應。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm"
+        },
+        {
+          "title": "金管局節日推出新一輪防騙宣傳 多管齊下提醒市民慎防「精準詐騙」",
+          "source": "香港政府新聞公報",
+          "summary": "金管局針對資料外洩後的精準詐騙風險，推出公眾教育及防騙宣傳。",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm"
+        },
+        {
+          "title": "公共機構資料外洩通報機制與《個人資料（私隱）條例》修例檢討",
+          "source": "香港政府新聞公報",
+          "summary": "回顧近期資料外洩對公眾信任的衝擊與法例檢討的必要性。",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400497.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "完善法定通報機制，提升政府對資安事件的危機應變與監管主動性。",
+          "economic": "平衡中小企業的合規成本與數據安全保障，避免過度規管窒礙數碼轉型。",
+          "social": "保障公眾知情權，重建市民對數碼服務及公共機構的信任，減低詐騙風險。",
+          "env_culture": "建立重視個人資料保護及網絡安全的社會合規文化。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府（個人資料私隱專員公署 / 決策局）",
+            "interest": "維護資訊安全與法治秩序，防範資料外洩被利用作詐騙。",
+            "constraint": "執法資源有限，需平衡規管嚴格度與社會承受力。"
+          },
+          {
+            "role": "商界／中小企業",
+            "interest": "減低合規成本及行政負擔，避免因事故遭受過度懲罰。",
+            "constraint": "技術及資安防護能力參差，短期內適應48小時通報具挑戰。"
+          },
+          {
+            "role": "市民大眾",
+            "interest": "獲得及時的私隱外洩警示，防範個人身份遭盜用或「精準詐騙」。",
+            "constraint": "對繁複的資安提示可能出現疲勞或麻痺。"
+          },
+          {
+            "role": "立法會議員／專家學者",
+            "interest": "確保修例既具阻嚇力，又符合業界實際營運環境。",
+            "constraint": "在立法過程中需協調不同界別的利益訴求。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "推出指引與過渡期支援，協助企業建立應急響應及通報流程。",
+          "medium_term": "完成《私隱條例》修例立法，落實強制通報及相應罰則。",
+          "long_term": "構建全方位的數碼防禦網，實現大灣區以至國際間的數據安全協同。",
+          "criteria_and_tradeoff": "在「維護公眾利益與資安防護」與「維持營商便利度」之間作政務智慧權衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "透過立法訂明通報時限（如48小時）、對象及罰則，由私隱專員公署主導監管，輔以金管局及警方防騙協同。",
+          "comparison": "對比歐盟GDPR的72小時通報要求及內地的即時通報，香港的48小時屬務實的「中間落墨」。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦個人資料外洩引發的「精準詐騙」治安威脅與現行自願通報的不足。",
+          "step2_angles": "從法治完善、企業合規成本、公眾保障多維度剖析修例的必要性與挑戰。",
+          "step3_loop": "總結必須透過循序漸進的法規落實與支援，達至高效管治與營商環境的平衡。"
+        }
+      }
+    },
+    {
+      "id": "t-20261226-2",
+      "category": "醫療與民生",
+      "title": "冬季流感高峰期與幼童高危群組疫苗接種政策之落實",
+      "summary": "本港正值冬季流感高峰期，衞生防護中心近期錄得兒童感染流感嚴重個案，凸顯高危群組（特別是幼童及長者）疫苗接種率的重要性。政府透過跨部門協作，聯同社署與醫管局加強長者與學童的關顧護理，並積極推動避寒中心及醫療支援，以應對嚴寒天氣與流感夾擊帶來的雙重公營醫療壓力。",
+      "keyPoints": [
+        "冬季流感高峰",
+        "高危群組疫苗接種",
+        "跨部門醫療應變",
+        "長者與幼童關顧"
+      ],
+      "references": [
+        {
+          "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
+          "source": "香港政府新聞公報",
+          "summary": "報道11歲男童感染甲型流感併發重症，呼籲高危群組盡快接種疫苗。",
+          "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500385.htm"
+        },
+        {
+          "title": "社署提醒長者天氣嚴寒保重身體",
+          "source": "香港政府新聞公報",
+          "summary": "社署聯同衞生署呼籲社會各界關心獨居及體弱長者，抵禦嚴寒天氣。",
+          "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500440.htm"
+        },
+        {
+          "title": "民政事務總署已開放臨時避寒中心",
+          "source": "香港政府新聞公報",
+          "summary": "全港十八間臨時避寒中心全面開放，為有需要市民提供禦寒支援。",
+          "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500453.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "加強跨部門（醫務衞生局、社署、民政總署）聯防聯控機制，提升公營醫療抗壓能力。",
+          "economic": "減低因大規模爆發流感導致的勞動力損失及沉重的公立醫院財政負擔。",
+          "social": "保障兒童及長者等社會脆弱群組的生命安全，紓緩照顧者壓力。",
+          "env_culture": "建立主動預防、社區互助及每年定期接種疫苗的公共衞生文化。"
+        },
+        "stakeholders": [
+          {
+            "role": "醫務衞生局／衞生署",
+            "interest": "推動疫苗接種覆蓋率，監測病毒變異與疫情走勢。",
+            "constraint": "市民對接種疫苗的觀望態度及醫療人手緊絀。"
+          },
+          {
+            "role": "醫院管理局",
+            "interest": "確保急症室及深切治療部應付流感重症高峰期。",
+            "constraint": "病床佔用率高企，醫護人員工作負荷沉重。"
+          },
+          {
+            "role": "長者及幼童家屬",
+            "interest": "獲得便捷的醫療服務與及時的疫苗保護。",
+            "constraint": "部分基層家庭或獨居長者缺乏資訊或行動不便。"
+          },
+          {
+            "role": "社會福利機構／地區關愛隊",
+            "interest": "落實社區支援，探訪獨居長者並派發禦寒物資。",
+            "constraint": "義工資源及動員能力在嚴寒期間面臨考驗。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "全方位開放避寒中心、加強流感疫苗外展接種及醫療分流。",
+          "medium_term": "優化學校外展疫苗接種計劃，提升幼童及學童接種比率。",
+          "long_term": "深化基層醫療系統建設，建立常態化的公私營協作防疫網絡。",
+          "criteria_and_tradeoff": "在「公共醫療資源即時承載力」與「長遠預防投資效益」之間作出資源調配取捨。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "透過衞生署發放警示、社署與關愛隊落戶支援、醫管局收治重症，形成全鏈條防範體系。",
+          "comparison": "相較過往單純被動治療，現行政策更強調「疫苗預防為主、社區聯防為輔」的主動防禦。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦冬季流感與嚴寒天氣夾擊下，兒童重症與長者健康的民生痛點。",
+          "step2_angles": "從醫療系統承載力、疫苗接種政策落地、跨部門社區支援進行立體剖析。",
+          "step3_loop": "總結必須透過預防行先與動員社會網絡，實現公共衞生的可持续治理。"
+        }
+      }
+    },
+    {
+      "id": "t-20261226-3",
+      "category": "土地與基建",
+      "title": "北部都會區發展條例附屬法例刊憲與提速協同發展",
+      "summary": "發展局落實首批《北部都會區發展條例》附屬法例刊憲，涵蓋城市規劃、收地補償、建築工程審批、噪音管制及河套人員跨境流動等關鍵範疇。此舉標誌著北都發展由綱領性規劃正式進入實質法制化與提速加快階段，透過拆牆松綁便利企業落戶與跨境要素流通，助力香港融入國家發展大局。",
+      "keyPoints": [
+        "北部都會區條例",
+        "附屬法例刊憲",
+        "提速加快發展",
+        "跨境要素流動"
+      ],
+      "references": [
+        {
+          "title": "根據《北部都會區發展條例》訂立的附屬法例刊憲",
+          "source": "香港政府新聞公報",
+          "summary": "詳細公佈首批涵蓋規劃、收地、環保及河套跨境便利措施的附屬法例內容。",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400434.htm"
+        },
+        {
+          "title": "金澤培：北環綫每個站點都是北都發展重要位置",
+          "source": "香港電台",
+          "summary": "港鐵主席指出北環綫站點配合北都發展區規劃及產業布局的重要作用。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882851-20261225.htm"
+        },
+        {
+          "title": "北部都會區「片區開發」試點與公私營協作（PPP）的財政平衡",
+          "source": "香港政府新聞公報",
+          "summary": "回顧北都發展在融資與土地行政方面的創新政策探索。",
+          "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300000.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "完善法定框架與附屬法例，體現行政主導下「提速、效能、拆牆松綁」的管治新風.",
+          "economic": "藉由簡化審批與便利河套人員流動，吸引海内外重點企業落戶，激發創科與產業新動力。",
+          "social": "推動跨界基建與房屋土地供應，為長遠解決房屋及就業問題奠定基石。",
+          "env_culture": "平衡法定噪音與環保審批要求，落實綠色發展與生態保育並重的理念。"
+        },
+        "stakeholders": [
+          {
+            "role": "發展局／相關政策局",
+            "interest": "確保首批附屬法例順利通過審議，推動北都工程全速落地。",
+            "constraint": "立法會審議時間表與各界對收地補償的訴求平衡。"
+          },
+          {
+            "role": "商界／創科企業",
+            "interest": "享有清晰的法規指引與高效的跨境人員、貨物流動便利。",
+            "constraint": "適應新規例下的合規要求與初期基建未完全完善的銜接。"
+          },
+          {
+            "role": "受影響居民／原居民",
+            "interest": "爭取合理收地補償與妥善安置方案。",
+            "constraint": "收地進程加速可能帶來的社區適應與搬遷壓力。"
+          },
+          {
+            "role": "港鐵等公共基建營辦商",
+            "interest": "配合北都規劃同步推進鐵路及周邊站點發展。",
+            "constraint": "工程技術挑戰與融資成本的考量。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "完成附屬法例刊憲與立法會審議，落實河套等重點區域的便利跨境措施。",
+          "medium_term": "全面展開片區開發與基建動工，推進北環綫等核心交通網絡建設。",
+          "long_term": "實現北部都會區成為香港發展新引擎及國際創科中心樞紐。",
+          "criteria_and_tradeoff": "在「突破行政程序以提速發展」與「嚴謹法定程序保障公眾權益」之間取得平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "依據《北部都會區發展條例》第660章，訂立涵蓋規劃、收地、環保及跨境流動的附屬法例，推動多方協同落實。",
+          "comparison": "相比傳統發展項目受制於多個散落條例，北都專屬條例及其附屬法例實現了「拆牆松綁、綜合統籌」的制度創新。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦北部都會區首批附屬法例刊憲，標誌法定規劃進入實質執行階段。",
+          "step2_angles": "從法制拆牆松綁、跨境要素流動、產業與基建協同多維度進行政策審視。",
+          "step3_loop": "總結必須透過高效行政與完善法治並重，確保北都成為香港經濟長遠發展的強大支柱。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261226-1",
+      "lang": "EN",
+      "title": "Balancing Data Privacy Regulation and Business Compliance in the Digital Economy",
+      "prompt": "In light of recent data leakage incidents and the proposed introduction of a mandatory breach notification mechanism under the Personal Data (Privacy) Ordinance (PDPO), discuss the policy challenges for the HKSAR Government in balancing stringent cybersecurity regulations with the operational viability of businesses, particularly SMEs. Outline a phased administrative strategy to implement this reform effectively.",
+      "framework": [
+        "1. [Policy Rationale & Urgency] Address how recurring data leaks expose citizens to precision scams, justifying mandatory reporting as a cornerstone of digital governance and public trust.",
+        "2. [Stakeholder Trade-offs] Analyze the dilemma between imposing strict 48-hour reporting timeframes (protecting public interest) and minimizing compliance/administrative burdens on SMEs.",
+        "3. [Actionable Recommendations] Propose a three-phased approach: (a) grace periods and capacity-building grants for SMEs; (b) clear statutory guidelines and automated reporting portals; (c) robust post-incident audit and cross-sectoral anti-fraud collaboration."
+      ],
+      "sampleParagraph": "The recent surge in data leakage incidents underscores the imperative for a robust statutory mandatory breach notification mechanism under the PDPO. As an administrative leader, balancing heightened cybersecurity standards with business operability requires a pragmatic 'intermediate' approach, such as a 48-hour reporting timeframe. While critics cite potential compliance pressures on SMEs, the government must adopt a supportive rather than purely punitive stance. By introducing grace periods, technical guidance grants, and streamlined digital reporting portals, the administration can safeguard public interest and privacy rights without stifling digital innovation, thereby reinforcing Hong Kong's reputation as a secure international smart city."
+    },
+    {
+      "id": "jre-20261226-2",
+      "lang": "ZH",
+      "title": "論北部都會區附屬法例落實與提速發展中的跨部門協同挑戰",
+      "prompt": "隨著《北部都會區發展條例》首批附屬法例正式刊憲，涵蓋城市規劃、收地補償及河套人員跨境流動等範疇，試以政務主任（AO）的宏觀思維，分析政府在推動北都「提速發展」的同時，如何有效平衡法定程序的嚴謹性、持份者的利益訴求以及跨境要素的高效協同，並提出具體落實建議。",
+      "framework": [
+        "1. 【政策定位與戰略意義】闡述首批附屬法例刊憲標誌著北都由藍圖走向法制化落實，是實踐行政主導與提速發展的重要里程碑。",
+        "2. 【核心矛盾與持份者博弈】分析簡化審批程序與保障公眾知情權/收地權益之間的張力，以及平衡商界合規成本與大局發展的考量。",
+        "3. 【分階段執行建議】建議透過跨局統籌、建立數位化審批沙盒、加強地區解說與支援收地安置，確保北都建設兼具效率與公義。"
+      ],
+      "sampleParagraph": "北部都會區首批附屬法例的刊憲，標誌著本港土地發展進入提速轉型的關鍵期。作為政務主任，我們必須體會到「拆牆松綁」與「程序公義」之間的政務權衡。面對收地補償、規劃審批及河套跨境流動等複雜挑戰，政府不能單靠行政指令，更須建立跨部門協同機制，主動向受影響社群做好解說與安置。同時，應引入數碼化審批與彈性過渡安排，在確保法治與公眾利益的前提下，全速釋放北都的發展潛能，鞏固香港作為國際創科樞紐的戰略地位。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "管治與法治",
+      "zh": "強制通報機制",
+      "en": "Mandatory Breach Notification Mechanism",
+      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。"
+    },
+    {
+      "category": "土地與基建",
+      "zh": "附屬法例",
+      "en": "Subsidiary Legislation",
+      "note": "由行政長官會同行政會議或主管當局根據主體條例賦予的權力所訂立的法律文件。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "高危群組",
+      "en": "High-risk Groups",
+      "note": "指在傳染病或極端天氣下面臨較高健康風險的人群，如長者、長期病患者及幼童。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "精準詐騙",
+      "en": "Precision Scam",
+      "note": "騙徒利用外洩的個人資料度身訂造更具說服力的欺詐手法。"
+    },
+    {
+      "category": "土地與基建",
+      "zh": "跨境要素流動",
+      "en": "Cross-boundary Flow of Factors of Production",
+      "note": "指人流、物流、資金流及信息流在不同司法管轄區（如大灣區）之間的安全高效流通。"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "應對冬季流感高峰與長者雙重支援策略",
+      "question": "「近日寒冷天氣警告與冬季流感高峰夾擊，公立醫院服務需求急升，同時獨居長者及基層幼童面臨健康威脅。小組請討論政府除開放避寒中心及呼籲打針外，應如何制動更具主動性與長效的跨部門應對方案？」",
+      "tips": [
+        "展現跨部門協作（醫衞局、社署、民政總署、關愛隊）的宏觀思維",
+        "兼顧短期醫療分流與長期基層醫療網絡建設的平衡"
+      ],
+      "framework": [
+        "1. 【破題定調】肯定現行避寒與疫苗措施的及時性，並指出需從「被動治療」轉向「主動社區外展防禦」。",
+        "2. 【多方權衡】分析公院人手極限與基層醫療承載力的矛盾，權衡動員地區力量（如關愛隊）的成本效益。",
+        "3. 【折衷落地】建議建立「醫社結合」的快應機制，由關愛隊實名配對獨居長者，並透過外展隊直接落區為高危群組接種疫苗。"
+      ],
+      "sampleAnswer": "各位組員，面對嚴寒與流感夾擊，我們首先應肯定現行避寒中心及疫苗呼籲的成效。然而，要解決公立醫院爆滿的痛點，單靠事後分流並不足夠。我們必須推行『醫社協同』的主動防禦策略。建議由民政總署統籌地區關愛隊，聯同社署資源，對獨居及體弱長者進行精準探訪與健康篩查；同時協調衞生署增設流動疫苗外展隊深入社區與屋邨。這樣既能減低重症入院率，也能體現政府施政以民為本的關懷。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "面對資料外洩事故與公眾質疑的危機公關與政策解說",
+      "question": "「假設你是負責資訊科技與私隱政策的政務主任，某大型機構在節日前夕發生嚴重資料外洩，引起公眾恐慌並擔憂遭遇精準詐騙，議員及傳媒嚴厲批評政府修例進度緩慢。你將如何向上司匯報應對策略及向公眾作抗辯解說？」",
+      "tips": [
+        "展現政務主任在危機中的冷靜、承擔與跨部門協調能力",
+        "具體說明法理依據、行政支援及對公眾透明溝通的步驟"
+      ],
+      "framework": [
+        "1. 【即時應變與平息恐慌】迅速啟動跨部門聯合發布，聯同金管局及警方發出防騙警示，並為受影響市民提供具體求助指引。",
+        "2. 【根因排查與法理檢視】與私隱專員公署緊密跟進調查，審視現行漏洞，堅定推動強制通報機制的立法時間表。",
+        "3. 【長遠防範與溝通交代】向公眾及立法會展現政府『依法規管、支援企業』的平衡立場，重建社會對數碼安全的信心。"
+      ],
+      "sampleAnswer": "面對公眾對資料外洩的憂慮，首要任務是『止血與安定民心』。我會立刻協調私隱專員公署、警方及金管局發出聯合預警，指導市民『唔撳、唔講、唔信』，並設立熱線支援受影響者。同時，針對外界對修例進度的批評，我會如實向局長匯報，明確指出政府正全速推進《私隱條例》修例，引入48小時強制通報機制。我們不能因噎廢食，而應透過立法與過渡支援並行，向公眾展現政府堵塞漏洞的決心與行政效率。"
+    }
+  ]
+}
