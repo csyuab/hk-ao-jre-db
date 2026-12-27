@@ -1,0 +1,329 @@
+{
+  "label": "2026年12月27日",
+  "topics": [
+    {
+      "id": "t-20261227-1",
+      "category": "醫療與民生",
+      "title": "極端寒冷天氣下的跨部門應急協調與弱勢社群支援",
+      "summary": "受強烈冬季季候風影響，本港氣溫急降並錄得入冬以來最低紀錄，新界嚴寒且高地氣溫接近冰點。民政事務總署開放共18間臨時避寒中心，勞工處、社署及衞生署分別針對戶外僱員、獨居長者及重點人群發出防寒指引，考驗特區政府在極端天氣下的跨部門動員能力、資源錯配防範與基層關顧機制。",
+      "keyPoints": [
+        "臨時避寒中心",
+        "強烈冬季季候風",
+        "跨部門應急協調"
+      ],
+      "references": [
+        {
+          "title": "民政事務總署已開放臨時避寒中心",
+          "source": "香港政府新聞公報",
+          "summary": "民政總署開放全港18間臨時避寒中心，免費提供墊褥、熱食及熱水，並規範物資捐贈流程。",
+          "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600440.htm"
+        },
+        {
+          "title": "僱主及僱員在寒冷天氣應採取預防措施",
+          "source": "香港政府新聞公報",
+          "summary": "勞工處提醒僱主須為戶外或偏遠地方工作僱員提供禦寒衣物及交替工作安排。",
+          "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700001.htm"
+        },
+        {
+          "title": "截至早上7時半天文台錄得最低8.8度　入冬以來最低紀錄",
+          "source": "香港電台",
+          "summary": "天文台錄得市區最低8.8度為入冬以來最低，高地氣溫接近冰點，強烈季候風信號及寒冷天氣警告生效。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "檢視特區政府各部門（天文台、民政總署、勞工處、社署）在突發極端天氣下的指揮架構、跨部門信息發布及資源聯動效率。",
+          "economic": "評估戶外作業停工或調整安排對建造業、物流業及零售業生產力的短暫影響，以及公營醫療系統因低溫引發的慢性病發應對成本。",
+          "social": "聚焦獨居長者、長期病患者、露宿者及戶外工人的保障網是否織得密，避免出現民生盲點。",
+          "env_culture": "在全球氣候加劇極端化的背景下，提升城市抗災韌性與公眾防災意識的長遠教育。"
+        },
+        "stakeholders": [
+          {
+            "role": "特區政府（民政、勞工、社福）",
+            "interest": "維持社會公共秩序，確保公共安全及防範人命傷亡。",
+            "constraint": "資源有限，需在短時間內準確識別並觸達真正有需要的弱勢社群。"
+          },
+          {
+            "role": "戶外及偏遠地區僱員",
+            "interest": "保障自身職業安全與健康，獲得合理禦寒支援。",
+            "constraint": "部分基層勞工因計件工資或生計壓力，可能選擇冒寒工作而忽視身體警號。"
+          },
+          {
+            "role": "社福機構與地區義工",
+            "interest": "迅速落實關愛探訪，將禦寒物資送達獨居長者及露宿者。",
+            "constraint": "人手配置在假期或深夜時段可能出現短缺。"
+          },
+          {
+            "role": "公營醫療系統（醫管局）",
+            "interest": "應對因寒冷引發的心血管及呼吸道急症求診潮。",
+            "constraint": "冬季本已處於流感高峰期，急症室負荷面臨雙重夾擊。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "立即開放避寒中心、發出勞工及醫療警示，全力動員地區網絡探訪基層。",
+          "medium_term": "加強社區基層醫療網絡對長期病患者的慢性病管理與防寒教育。",
+          "long_term": "檢討城市基建的抗寒韌性及房屋隔熱標準，完善極端天氣預警及應對法規。",
+          "criteria_and_tradeoff": "在行政干預與市場自主之間取得平衡，既要保障勞工權益，又不能對中小企造成過度合規負擔。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 強烈冬季季候風襲港；Who: 政府各部門協同基層團體；When: 2026年12月嚴寒期間；Where: 全港各區；How: 跨部門聯防、避寒中心聯動、分流探訪；How much: 善用現有公帑與社區資源。",
+          "comparison": "與過往依賴被動求助相比，現行政策更強調主動關顧、精準識別高危群組（如獨居長者及戶外勞工）。"
+        },
+        "three_step_flow": {
+          "step1_focus": "從極端天氣防衛切入，聚焦公私營協作與跨部門動員機制。",
+          "step2_angles": "剖析民生支援、勞工保障及醫療系統承載力之互為影響。",
+          "step3_loop": "總結出具前瞻性的城市抗災治理框架。"
+        }
+      }
+    },
+    {
+      "id": "t-20261227-2",
+      "category": "管治與法治",
+      "title": "個人資料外洩事故頻生與強制通報機製立法完善",
+      "summary": "面對近期連串資料外洩事件及數字銀行（如Livi Bank）因異常活動暫停部分服務，金管局推出防騙宣傳應對「精準詐騙」，立法會議員亦就《個人資料（私隱）條例》修例及引入強制通報機制達成共識。事件凸顯網絡安全與私隱保障已成為特區維護數字經濟信心的核心法治議題。",
+      "keyPoints": [
+        "強制通報機制",
+        "《私隱條例》修例",
+        "精準詐騙防範"
+      ],
+      "references": [
+        {
+          "title": "金管局節日推出新一輪防騙宣傳　多管齊下提醒市民慎防「精準詐騙」",
+          "source": "香港政府新聞公報",
+          "summary": "金管局針對資料外洩後的精準詐騙風險，推出公眾教育與防騙信息。",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm"
+        },
+        {
+          "title": "立法會議員同意修訂私隱條例方向",
+          "source": "香港電台",
+          "summary": "立法會議員支持修訂《個人資料（私隱）條例》以加強網絡安全規管及引入具阻嚇力的罰則。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882917-20261226.htm"
+        },
+        {
+          "title": "Livi Bank流動應用程式有異常活動　轉數快功能暫停服務",
+          "source": "香港電台",
+          "summary": "數字銀行因流動程式異常及網絡安全考慮，主動暫停轉數快功能以保障客戶利益。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "政府如何透過修例與行政指引，壓實企業作為資料控制者的網絡安全主體責任。",
+          "economic": "平衡合規成本與數字經濟發展，避免過嚴規管窒礙金融科技創新，但同時維護香港作為國際金融中心的資安信譽。",
+          "social": "重建公眾對數字服務與個人私隱保障的信任，減少因資料外洩導致的精準網絡詐騙受害者。",
+          "env_culture": "推動全社會的數據治理文化，提升企業與市民的資安防護意識。"
+        },
+        "stakeholders": [
+          {
+            "role": "特區政府（私隱專員公署、金管局）",
+            "interest": "完善法治框架，加強監管與執法力度，維護公眾利益。",
+            "constraint": "執法人手與技術鑑證能力需緊貼日新月異的網絡攻擊手段。"
+          },
+          {
+            "role": "金融機構及科網企業",
+            "interest": "確保業務連續性與客戶資產安全。",
+            "constraint": "升級資安系統與合規申報需投入龐大財政及技術資源。"
+          },
+          {
+            "role": "立法會議員及政黨",
+            "interest": "反映民意，推動具阻嚇力但具彈性的法律修訂。",
+            "constraint": "需在立法阻嚇力與營商便利度之間拿捏平衡。"
+          },
+          {
+            "role": "廣大市民",
+            "interest": "個人私隱受到嚴密保護，免受詐騙滋擾。",
+            "constraint": "數位素養參差，對複雜網絡釣魚及資料外洩風險的警覺性有待提高。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "要求受影響機構立即補救、向公眾透明通報，並由監管機構加強巡查與防騙宣傳。",
+          "medium_term": "推進《個人資料（私隱）條例》修例工作，確立強制通報時限與分級罰則。",
+          "long_term": "構建大灣區以至國際間的跨域資安協同防禦機制，全面提升數字經濟韌性。",
+          "criteria_and_tradeoff": "法例既要有足夠阻嚇力防止企業疏忽，又需允許因應個案情節作合理酌情處理，避免「一刀切」。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 資料外洩頻生引發「精準詐騙」危機；Who: 政府監管機構、立法會、金融機構；When: 2026年12月；Where: 全港各界；How: 修訂私隱條例、落實強制通報、加強防騙聯動；How much: 投入資源升級資安基建。",
+          "comparison": "由過往的自願通報指引轉向強制通報機制，是香港資料治理法治化的重要里程碑。"
+        },
+        "three_step_flow": {
+          "step1_focus": "從近期資料外洩與數字銀行安全事件切入，指出法治與私隱漏洞。",
+          "step2_angles": "分析修例必要性、企業合規負擔與公眾信任之三角關係。",
+          "step3_loop": "提出建立預防、通報與懲處並重的綜合治理方案。"
+        }
+      }
+    },
+    {
+      "id": "t-20261227-3",
+      "category": "綠色與交通",
+      "title": "郊野公園熱點預約機制成效與遊客承載力管理",
+      "summary": "聖誕長假期期間市民及旅客出入境人次破百萬，其中漁護署針對萬宜水庫東壩破邊洲段實施的預約機制錄得約2150人預約及約740人爽約，反映「爽約率」與人流調配機制的實務挑戰。事件凸顯本港在推動「生態旅遊」與保護自然資源之間，對遊客承載力管理與預約資源優化的精細化治理需求。",
+      "keyPoints": [
+        "破邊洲預約機制",
+        "爽約率管理",
+        "生態旅遊承載力"
+      ],
+      "references": [
+        {
+          "title": "漁護署：全日約2150人預約到訪破邊洲段　當中約740人爽約",
+          "source": "香港電台",
+          "summary": "漁護署公布破邊洲預約到訪數據，指出引入機制後爽約人數減少，並透過分散人流措施維持山徑秩序。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm"
+        },
+        {
+          "title": "紅色火災危險警告",
+          "source": "香港政府新聞公報",
+          "summary": "天文台發出紅色火災危險警告，呼籲市民前往郊野旅行小心防火及切勿非法生火。",
+          "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600141.htm"
+        },
+        {
+          "title": "截至晚上9時　本港逾110萬人次出入境",
+          "source": "香港電台",
+          "summary": "聖誕長假期出入境人次突破百萬，各口岸及旅遊熱點迎來龐大人流挑戰。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "政府部門（漁護署、運輸署）在假期旅遊高峰期間的跨部門協調、現場人流管控與預約核證效率。",
+          "economic": "平衡旅遊業發展、綠色生態遊經濟效益與郊野保育成本之間的長遠可持續性。",
+          "social": "滿足市民與旅客親近大自然的需求，同時透過分流與教育維護郊野環境及本地居民生活質素。",
+          "env_culture": "保護脆弱的海岸地質公園（如破邊洲）免受過度踩踏破壞，推行低碳及負責任的綠色旅遊文化。"
+        },
+        "stakeholders": [
+          {
+            "role": "漁護署及郊野公園管理部門",
+            "interest": "落實保育法規，保護郊野生態與地貌，維持遊覽秩序。",
+            "constraint": "前線人手有限，需處理預約核證、突發救援及防火巡邏。"
+          },
+          {
+            "role": "本地及外地遊客",
+            "interest": "暢順便捷地前往郊野景點打卡及進行康樂活動。",
+            "constraint": "受制於預約名額限制及「爽約」造成的名額浪費現象。"
+          },
+          {
+            "role": "旅遊業界（旅行社、導遊）",
+            "interest": "開辦生態遊路線以吸引遊客，推動盛事與旅遊經濟。",
+            "constraint": "景點預約全滿或名額流失可能影響行程編排與商業收益。"
+          },
+          {
+            "role": "鄉郊居民及交通營辦商",
+            "interest": "維持正常交通運作，避免山徑及鄉郊道路癱瘓。",
+            "constraint": "假日人潮對郊區公共交通（如專線小巴）造成巨大載客壓力。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "落實預約核證、加派人手巡邏、發出紅色火災危險警告以防範山火。",
+          "medium_term": "引入更完善的「爽約懲罰機制」或候補機制，提升預約名額使用效率。",
+          "long_term": "結合大數據與智能導流系統，全面評估各郊野公園與海岸公園的生態承載力上限。",
+          "criteria_and_tradeoff": "在「開放公眾享用」與「保育生態環境」之間作出精細化權衡，以行政手段矯正免費預約機制的濫用問題。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 假日人流激增導致郊野熱點負荷過重；Who: 漁護署聯同遊客與旅遊業界；When: 2026年12月聖誕長假期；Where: 萬宜水庫東壩破邊洲段；How: 實施預約核證、打卡點分散、加派巡邏；How much: 善用數位行政工具減少爽約率。",
+          "comparison": "由以往毫無限制的自由進出，過渡至現時的景點預約管制與承載力管理，標誌香港郊野管理邁向精細化。"
+        },
+        "three_step_flow": {
+          "step1_focus": "從長假期破邊洲預約數據切入，聚焦生態旅遊的承載力挑戰。",
+          "step2_angles": "剖析預約機制的成效、爽約漏洞與防火安全之綜合治理要求。",
+          "step3_loop": "總結出具前瞻性的綠色基建與旅遊可持續發展策略。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261227-1",
+      "lang": "EN",
+      "title": "Enhancing Resilience and Crisis Management in Extreme Weather Events",
+      "prompt": "Against the backdrop of the recent severe cold spell and historical low temperatures recorded in Hong Kong, discuss how the HKSAR Government should optimize its cross-departmental coordination and targeted support mechanisms for vulnerable groups (such as outdoor workers and elderly citizens). Evaluate the policy trade-offs between administrative intervention and market flexibility.",
+      "framework": [
+        "1. [Multi-Departmental Synergy] Analyze the coordination framework among Home and Youth Affairs Bureau, Labour Department, and Social Welfare Department to ensure seamless emergency response.",
+        "2. [Targeted Intervention & Welfare] Examine the effectiveness of temporary cold shelters and proactive outreach for vulnerable groups, addressing operational gaps in resource allocation.",
+        "3. [Economic & Compliance Trade-offs] Evaluate the impact of mandatory cold-weather safety measures on business productivity versus occupational health protection."
+      ],
+      "sampleParagraph": "Effectively managing extreme weather events requires a paradigm shift from reactive relief to proactive, cross-departmental resilience. The HKSAR Government must synergize the efforts of the Home Affairs Department, Labour Department, and Social Welfare Bureau to establish a seamless safety net. While mandatory guidelines protect outdoor workers from hypothermia, policymakers must carefully balance occupational health with the operational flexibility of SMEs. Ultimately, robust crisis governance relies on predictive risk identification and community-level execution to safeguard public safety without stifling economic vitality."
+    },
+    {
+      "id": "jre-20261227-2",
+      "lang": "ZH",
+      "title": "論極端天氣下特區政府的跨部門應急協調與基層治理",
+      "prompt": "本港近日受強烈冬季季候風影響錄得入冬以來最低氣溫，政府跨部門動員開放避寒中心並發出防寒指引。試從公共行政角度，分析政府在應對極端天氣時如何平衡「市民個人自主」與「政府強制介入」，並就提升地區基層關愛網絡及跨部門協同效能提出具體政策建議。",
+      "framework": [
+        "1. 【審題與核心定位】闡述極端天氣對公營醫療與基層民生的衝擊，確立政府在公共安全上的主體責任。",
+        "2. 【權衡與持份者分析】剖析在防寒指引下，行政干預與企業/勞工自主之拿捏，以及資源錯配與精準識別的挑戰。",
+        "3. 【政策建議與落地KPI】提出短中長期優化方案，包括善用大數據預警、強化地區關愛隊協作及檢討避寒物資分配機制。"
+      ],
+      "sampleParagraph": "面對嚴寒天氣，特區政府展現了高效的跨部門動員能力，透過民政總署開放避寒中心及勞工處發布防寒指引，築牢民生安全網。然而，公共行政的核心在於「應急」與「善治」的結合。政府應進一步透過地區關愛隊發揮精準探訪機制，主動接觸隱蔽長者及戶外工人群組，而非過度依賴被動求助。長遠而言，必須完善極端天氣下的跨部門協同預警機制，平衡勞工保障與企業營運彈性，全方位提升香港的城市抗災韌性。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "醫療與民生",
+      "zh": "臨時避寒中心",
+      "en": "Temporary Cold Shelter",
+      "note": "民政事務總署於寒冷天氣警告生效時開放予公眾避寒之處所。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "強制通報機制",
+      "en": "Mandatory Notification Mechanism",
+      "note": "私隱條例修例中擬引入要求機構在發生資料外洩時必須通報之法定要求。"
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "遊客承載力",
+      "en": "Visitor Carrying Capacity",
+      "note": "郊野公園或景點在不破壞生態環境下所能承受之最大遊客數量。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "強烈冬季季候風",
+      "en": "Strong Winter Monsoon",
+      "note": "引致本港氣溫急降及寒冷天氣警告生效的主要氣象系統。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "精準詐騙",
+      "en": "Precision Scam / Targeted Scam",
+      "note": "騙徒利用外洩個人資料度身訂造更具說服力之新型詐騙手法。"
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "預約核證",
+      "en": "Reservation Verification",
+      "note": "郊野公園特定熱點（如破邊洲）落實之進場預核及分流管理措施。"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "如何有效解決郊野公園預約機制的「爽約率」與資源浪費問題？",
+      "question": "在討論郊野公園熱點（如破邊洲）的預約管理時，委員發現儘管設有預約系統，但假期仍出現顯著的「爽約率」，導致名額浪費並引起未能預約市民的不滿。如果你是組長，你會如何引導小組平衡保育、公眾享用權及行政成本？",
+      "tips": [
+        "展現數據敏感度，分析爽約背後的原因（如免費預約缺乏違約成本）。",
+        "提出具建設性的優化方案，例如引入候補機制或短訊確認。"
+      ],
+      "framework": [
+        "1. 【破題定調】肯定預約機制在保護郊野生態的必要性，點出「爽約率」反映的資源錯配問題。",
+        "2. 【多方權衡】兼顧市民遊覽權利、旅遊業界需求與政府行政成本，避免過度官僚。",
+        "3. 【折衷落地】建議引入自動候補補位、實名登記或輕度信用懲罰機制以提升名額使用率。"
+      ],
+      "sampleAnswer": "大家好，對於破邊洲預約機制出現約三成爽約率的現象，我的看法是：預約制本身方向正確，有助落實生態保育，但免費且缺乏約束力的機制導致了資源浪費。在討論時，我們不應直接加重市民負擔，而是應透過優化行政流程來解決。我建議引入『自動候補補位機制』及短訊二次確認，並對多次爽約帳號採取短暫凍結預約權利的行政措施。這樣既能維持郊野承載力，又可確保珍貴名額留給真正有需要的市民。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "面對資料外洩與數字銀行異常，政府監管部門應如何向公眾及立法會交代？",
+      "question": "假設你是財經事務及庫庫務局或私隱專員公署的AO，近期連續發生企業資料外洩及數字銀行暫停轉數快服務事件，引起公眾恐慌與立法會議員質疑監管不力。面試官問：你認為政府現行監管有何漏洞？應如何迅速重建公眾對數字金融的信心？",
+      "tips": [
+        "表現出政務主任的承擔與危機溝通能力，避免推卸責任。",
+        "結合強制通報立法與跨部門防騙宣傳提出具體對策。"
+      ],
+      "framework": [
+        "1. 【即時應變】承認事件對公眾信心造成的衝擊，並肯定監管機構即時介入與要求企業排查的果斷性。",
+        "2. 【根因排查】指出現行法例在罰則阻嚇力及強制通報時限上的不足，強調修例迫切性。",
+        "3. 【長遠防範】提出多管齊下策略，包括加強與金管局協同防騙教育、推動資安基建升級與立法完善。"
+      ],
+      "sampleAnswer": "面對連串資料外洩與數字銀行異常事件，政府首要任務是確保公眾資金與私隱安全，並保持高度透明的危機溝通。作為AO，我認為事件暴露出現行《私隱條例》在強制通報與罰則阻嚇力上的不足。我們正全力推進修例工作，引入強制通報機制。同時，我們須聯同金管局及警方跨部門協同，透過精準的防騙宣傳提醒市民慎防二次詐騙，並督促金融機構全面升級網絡安全防護，以實質行動重塑公眾對香港數字金融體系的信心。"
+    }
+  ]
+}

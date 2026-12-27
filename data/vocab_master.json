@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "items": [
+    {
+      "category": "管治與法治",
+      "zh": "強制通報機制",
+      "en": "Mandatory Breach Notification Mechanism",
+      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
+      "count": 2
+    },
+    {
+      "category": "管治與法治",
+      "zh": "精準詐騙",
+      "en": "Precision Scam",
+      "note": "騙徒利用外洩的個人資料度身訂造更具說服力的欺詐手法。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
+      "count": 2
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "臨時避寒中心",
+      "en": "Temporary Cold Shelter",
+      "note": "民政事務總署於寒冷天氣警告生效時開放予公眾避寒之處所。",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "遊客承載力",
+      "en": "Visitor Carrying Capacity",
+      "note": "郊野公園或景點在不破壞生態環境下所能承受之最大遊客數量。",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "強烈冬季季候風",
+      "en": "Strong Winter Monsoon",
+      "note": "引致本港氣溫急降及寒冷天氣警告生效的主要氣象系統。",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "預約核證",
+      "en": "Reservation Verification",
+      "note": "郊野公園特定熱點（如破邊洲）落實之進場預核及分流管理措施。",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "count": 1
+    },
     {
       "category": "醫療與民生",
       "zh": "高危群組",
@@ -11,28 +65,10 @@
       "count": 3
     },
     {
-      "category": "管治與法治",
-      "zh": "強制通報機制",
-      "en": "Mandatory Breach Notification Mechanism",
-      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "count": 1
-    },
-    {
       "category": "土地與基建",
       "zh": "附屬法例",
       "en": "Subsidiary Legislation",
       "note": "由行政長官會同行政會議或主管當局根據主體條例賦予的權力所訂立的法律文件。",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "count": 1
-    },
-    {
-      "category": "管治與法治",
-      "zh": "精準詐騙",
-      "en": "Precision Scam",
-      "note": "騙徒利用外洩的個人資料度身訂造更具說服力的欺詐手法。",
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",
       "count": 1
