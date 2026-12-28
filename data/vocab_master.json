@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "items": [
+    {
+      "category": "醫療與民生",
+      "zh": "社區藥房計劃",
+      "en": "Community Pharmacy Programme",
+      "note": "指政府推行讓病人自選社區藥房分期配藥以減少浪費的基層醫療試行計劃。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "分期配藥",
+      "en": "Dispensing by Instalments",
+      "note": "公私營協作中常用之藥物管理方式，有助妥善用藥及減低浪費。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "不良教育中介",
+      "en": "Unscrupulous Education Intermediaries",
+      "note": "指以虛假宣傳、保證取錄或偽造錄取通知書牟利之非法中介機構。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "學歷審查與防偽",
+      "en": "Credential Verification and Anti-Forgery",
+      "note": "高等院校為應對假學歷及偽造文件而加強的過濾與查核機制。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "AI效能提升組",
+      "en": "AI Efficiency Enhancement Task Force",
+      "note": "由政務司副司長帶領推動政府部門創新應用人工智能的跨部門組織。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "智慧政務",
+      "en": "Smart Government / Smart Public Services",
+      "note": "運用創新科技與人工智能革新公共服務與行政文書的現代化治理模式。",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "count": 1
+    },
     {
       "category": "管治與法治",
       "zh": "強制通報機制",

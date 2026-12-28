@@ -1,0 +1,331 @@
+{
+  "label": "2026年12月28日",
+  "topics": [
+    {
+      "id": "t-20261228-1",
+      "category": "醫療與民生",
+      "title": "公營醫療基層承載力與社區藥房計劃分期配藥之推展",
+      "summary": "面對冬季流感高峰期與長期病患者的醫療需求，政府積極推進「社區藥房計劃」，首階段選定四區共20間藥房試行分期配藥。截至2026年12月中已逾600名病人完成配對。然而，如何在確保公私營協作順暢、藥劑師專業支援及病人用藥依從性的同時，應對流感高發期對公立醫院急症室及深切治療部的巨大壓力，成為公共醫療管治的重要考驗。",
+      "keyPoints": [
+        "社區藥房計劃",
+        "分期配藥與減少浪費",
+        "冬季流感高峰期與公營醫療承載力"
+      ],
+      "references": [
+        {
+          "title": "社區藥房 貼心幫忙",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400461.htm",
+          "summary": "介紹社區藥房計劃首階段試行進展、病人藥費資助與分期配藥成效。"
+        },
+        {
+          "title": "衞生防護中心再錄得一宗兒童感染流感嚴重個案",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500385.htm",
+          "summary": "通報兒童流感嚴重個案，呼籲高危群組盡快接種季節性流感疫苗以應對冬季高峰。"
+        },
+        {
+          "title": "許樹昌料流感爆發持續至農曆新年假期 籲盡快接種疫苗",
+          "source": "香港電台港聞",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883009-20261227.htm",
+          "summary": "專家預計流感爆發期較長將持續至農曆新年，需加強基層醫療及疫苗接種宣導。"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "檢視公私營醫療協作（PPP）在分流慢性病患者與減輕公院負荷上的制度成效與跨界治理能力。",
+          "economic": "優化公帑資助運用，減少公立醫院藥物浪費，同時透過社區藥房網絡發揮規模經濟效益。",
+          "social": "提升基層市民及長者對社區藥房的信任度，確保高危群組在流感季節獲得適切防護與藥物支援。",
+          "env_culture": "建立可持續的社區用藥習慣，倡導「及早預防、分流就醫」的公眾衞生文化。"
+        },
+        "stakeholders": [
+          {
+            "role": "醫務衞生局",
+            "interest": "推動基層醫療健康藍圖，分流公院慢性病人，控制整體醫療開支。",
+            "constraint": "社區藥房網絡覆蓋面及藥劑師人手資源有限，需逐步擴展。"
+          },
+          {
+            "role": "私營社區藥劑師",
+            "interest": "擴大專業角色，參與配藥與健康諮詢服務。",
+            "constraint": "需要嚴格的品質控制與統一的資訊系統對接（如醫健通）。"
+          },
+          {
+            "role": "長期病患者及長者",
+            "interest": "獲得便捷、近居的配藥服務及藥費資助，減少往返醫院之勞頓。",
+            "constraint": "對新模式的適應期及對社區藥房專業性的認知需時建立。"
+          },
+          {
+            "role": "公立醫院前線醫護人員",
+            "interest": "減緩急症室及專科門診在冬季流感高峰期的超負荷壓力。",
+            "constraint": "流感重症個案增加導致深切治療部資源持續緊張。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "應對冬季流感高峰，透過加強疫苗接種宣導及臨時避寒措施保障弱勢，維持急症室運作。",
+          "medium_term": "全面檢討社區藥房計劃首階段4區20間藥房成效，擴展至全港各區以分流慢病患者。",
+          "long_term": "落實基層醫療系統重塑，透過數字化醫療數據互通，徹底根治公營醫療結構性超載問題。",
+          "criteria_and_tradeoff": "在推動公私營協作分流的行政效率與確保基層醫療服務品質及公眾信任之間取得平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "特區政府透過醫務衞生局主導，聯同社區藥房與私營藥劑師，在冬季流感及長期病患管理高峰期，利用分期配藥及疫苗接種政策，精準分流病源。",
+          "comparison": "相較於傳統依賴公立醫院專科門診長年複診配藥的模式，社區藥房計劃強調「就近配藥、分期跟進」，更具主動性與靈活性。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦公營醫療系統在流感高峰與慢性病雙重夾擊下的結構性承載力挑戰。",
+          "step2_angles": "從公私營協作效率、基層醫療分流機制及弱勢社群支援多維度切入剖析。",
+          "step3_loop": "強調必須透過政策解難與資源下沉社區，實現醫療體系可持續發展。"
+        }
+      }
+    },
+    {
+      "id": "t-20261228-2",
+      "category": "管治與法治",
+      "title": "打擊不良教育中介與保障非本地生招生制度之公信力",
+      "summary": "隨着本港高等教育國際化與吸引海内外及內地人才政策的深化，不良教育中介假借「內部推薦」、「保證取錄」名義斂財，甚至偽造高仿真度錄取通知書以騙取服務費的情況日益猖獗。嶺大與城大等多所本地高校公開澄清並打擊假學歷與詐騙中介。如何在擴大優質生源、推動高才通與專上教育發展的同時，維護本港高等教育的崇高法治與信譽，成為當務之急。",
+      "keyPoints": [
+        "不良教育中介詐騙",
+        "偽造錄取通知書與假學歷篩查",
+        "高等教育招生制度公信力"
+      ],
+      "references": [
+        {
+          "title": "有大學稱有中介偽造錄取通知書 倡院校到內地海外巡迴招生",
+          "source": "香港電台港聞",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883050-20261228.htm",
+          "summary": "消委會及大學指出不良中介轉換手法偽造錄取通知書，建議政府牽頭赴內地及海外巡迴招生。"
+        },
+        {
+          "title": "中介稱付數十萬元可獲內推入讀 城大：中介代交申請將取消資格",
+          "source": "香港電台港聞",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883047-20261228.htm",
+          "summary": "城大等高校嚴正澄清無授權中介招生，強調代交申請將取消資格，教育局重申無內部推薦。"
+        },
+        {
+          "title": "更新高才通計劃合資格大學綜合名單",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400235.htm",
+          "summary": "公布2027年高才通合資格大學綜合名單，突顯人才入境與學歷甄審機關之嚴謹性。"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "加強教育局、大學聯招與執法部門（如警方、海關）對跨境不良中介的聯合監管與打擊力度。",
+          "economic": "維護本港作為區域教育樞紐的國際聲譽，避免因詐騙事件損害知識經濟與留學產業的長遠經濟效益。",
+          "social": "保障內地及海外學子的合法權益，防止誤信虛假承諾而蒙受重大財物損失（動輒數十萬元）。",
+          "env_culture": "建立誠信招生文化，推動官方認證渠道與透明化資訊發布，肅清不良營銷風氣。"
+        },
+        "stakeholders": [
+          {
+            "role": "教育局",
+            "interest": "維護本港高等教育公平公正與崇高學術聲譽，澄清「內部推薦」謬誤。",
+            "constraint": "跨境執法存在司法管轄權限制，打擊海外及內地網上中介存在技術難度。"
+          },
+          {
+            "role": "本地高等院校（如城大、嶺大）",
+            "interest": "確保收生質素與甄審程序嚴謹，維護學術自主與品牌價值。",
+            "constraint": "需投入額外行政資源進行文件查核與嚴格審查防範造假。"
+          },
+          {
+            "role": "非本地學生及家長",
+            "interest": "尋求合法、透明的升學途徑，期望獲得優質教育資源。",
+            "constraint": "易受社交平台（如小紅書等）誇大宣傳與信息差誤導。"
+          },
+          {
+            "role": "消委會及執法機構",
+            "interest": "保障消費者權益，打擊不良營商手法與詐騙犯罪。",
+            "constraint": "中介機構常採取隱蔽或跨境運作，取證及追查需時。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "高校與官方發出嚴正聲明，設立清晰的申請免責與舉報機制，加強對假錄取信的查核。",
+          "medium_term": "由政府牽頭組織本地院校赴內地及海外官方巡迴招生，建立官方認可的直通報名管道。",
+          "long_term": "完善跨境教育中介規管立法，深化粵港澳大灣區教育誠信監管協作機制。",
+          "criteria_and_tradeoff": "在便利海外優秀人才及生源來港的開放政策與嚴格打击學歷造假維護法治公信之間取得平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "特區政府教育局聯同各大專院校，針對社交平台上以「內推保錄」為名向非本地生詐騙的高發現象，透過嚴正澄清、取消違規申請資格及加強官方招生宣導進行綜合治理。",
+          "comparison": "相較於以往單純處理個别消費投訴，現時採取「高校零容忍、官方主動巡迴、跨部門協查」的組合拳，治理力度顯著升級。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦不良教育中介偽造文件與詐騙對香港高等教育國際聲譽造成的衝擊。",
+          "step2_angles": "從高校收生管治、跨境消費者權益保護及官方招生渠道建設切入分析。",
+          "step3_loop": "強調唯有建立標本兼治的官方直招機制與嚴刑峻法，方能捍衛香港教育樞紐的金漆招牌。"
+        }
+      }
+    },
+    {
+      "id": "t-20261228-3",
+      "category": "創科與數碼",
+      "title": "AI效能提升組推動部門創新與公共服務數碼轉型",
+      "summary": "由政務司副司長帶領的「AI效能提升組」自2025年10月成立以來積極推動跨部門創新應用人工智能，至今已促成首批涉及13個部門的30個效能提升項目（涵蓋運輸牌照、康體設施、食物業牌照、環保及投訴處理等），近20個項目已落地。這標誌着特區政府在推行數字政府與智慧政務上邁向實質性成果，但同時亦對數據私隱保護、系統安全及公務員數字技能培訓提出更高要求。",
+      "keyPoints": [
+        "AI效能提升組",
+        "公共服務數碼轉型",
+        "智慧政務與治理效能"
+      ],
+      "references": [
+        {
+          "title": "AI效能提升組持續推動部門創新應用人工智能",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122600248.htm",
+          "summary": "公布提升組促成首批13個部門30個AI效能提升項目，涵蓋牌照、投訴及環境監測等範疇。"
+        },
+        {
+          "title": "個人資料外洩事故頻生與強制通報機製立法完善",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700674.htm",
+          "summary": "（背景呼應）推動數碼化與AI應用的同時，必須高度重視數據安全與私隱保障立法修例。"
+        },
+        {
+          "title": "跨境數據流動與粵港澳大灣區智慧政務協同",
+          "source": "香港政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100000.htm",
+          "summary": "（背景呼應）大灣區智慧政務協同發展對特區政府內部AI應用與數據治理提出協同要求。"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "由政務司副司長高層督導，打破部門數據孤島，以結果為目標全面提升政府治理效能。",
+          "economic": "透過AI自動化與智能化審批，大幅降低行政成本，提升商業登記與牌照審批效率，優化營商環境。",
+          "social": "改善市民及企業與政府互動體驗，提供更便捷、智能的公共服務與查詢申請渠道。",
+          "env_culture": "在公務員團隊中培育「數字創新、科技賦能」的工作文化，推動公務員體系現代化轉型。"
+        },
+        "stakeholders": [
+          {
+            "role": "AI效能提升組 / 政務司副司長辦公室",
+            "interest": "統籌並加速各政府部門應用AI，達成高質高效的施政目標。",
+            "constraint": "各部門原有IT系統架構不一，技術對接與數據標準整合需時。"
+          },
+          {
+            "role": "參與試點的13個政府部門（如運輸署、食環署等）",
+            "interest": "藉助AI減輕前線文書壓力，提升牌照審批與巡查效率。",
+            "constraint": "前線人員對新科技工具的適應與培訓成本，以及系統穩定性考量。"
+          },
+          {
+            "role": "市民及企業用戶",
+            "interest": "享受更快捷、省時的電子政務與智能查詢申請服務。",
+            "constraint": "對人工智能決策透明度及個人私隱安全存有合理關注。"
+          },
+          {
+            "role": "立法會及資訊科技界監察機構",
+            "interest": "確保AI項目公帑運用合宜，並落實嚴格的數據私隱與資安防護。",
+            "constraint": "需建立清晰的成效指標（KPI）以評估30個項目的實際投資回報率。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "落實首批13個部門30個AI項目（近20個已推出），在牌照審批與投訴處理見成效。",
+          "medium_term": "總結經驗並將AI應用推廣至其餘政府部門，優化跨部門數據互通平台。",
+          "long_term": "全面建成世界級的「數字政府」，實現全流程智能審批與預測性公共行政治理。",
+          "criteria_and_tradeoff": "在追求AI技術帶來的行政效率躍升與確保公眾數據私隱安全及系統韌性之間取得最佳平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "由政務司副司長領導的AI效能提升組，自2025年10月起推動13個部門在查詢、審批、監測及文書四大範疇應用AI，革新公共服務。",
+          "comparison": "相較於過去各部門各自為政的資訊化建設，現時由高層統籌的跨部門AI賦能更具協同效應與規模效益。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦政府高層帶領AI效能提升組推進公共服務數碼轉型的制度創新。",
+          "step2_angles": "從跨部門治理協同、行政效率提升及數據安全防護多維度進行評估。",
+          "step3_loop": "強調科技賦能必須與嚴密法治及私隱保障並重，方能贏取公眾長期信任。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261228-1",
+      "lang": "EN",
+      "title": "Balancing Administrative Efficiency and Data Governance in the Age of AI-Driven Public Administration",
+      "prompt": "With the continuous efforts of the AI Enhancement Task Force led by the Deputy Chief Secretary, the HKSAR Government is accelerating the adoption of artificial intelligence across various departments to enhance governance efficiency. However, integrating AI into public services also raises concerns regarding data privacy, algorithmic transparency, and administrative resilience. Discuss how the Government can strategically balance technological innovation in public administration with rigorous data governance and public trust.",
+      "framework": [
+        "1. [Strategic Imperative] Acknowledge the transformative role of the AI Enhancement Task Force in modernising public services (e.g., streamlining licensing and environmental monitoring across 13 departments) to meet rising public expectations.",
+        "2. [Risk Management & Trade-offs] Address the inherent risks of algorithmic bias, system vulnerabilities, and data privacy breaches, emphasising that efficiency must not compromise legal compliance or citizens' trust.",
+        "3. [Actionable Policy Recommendations] Propose a robust governance framework comprising cross-departmental data standards, mandatory privacy impact assessments (PIAs), and continuous upskilling programmes for civil servants."
+      ],
+      "sampleParagraph": "The integration of artificial intelligence into HKSAR public administration, spearheaded by the AI Enhancement Task Force, marks a pivotal stride towards a smart government. To sustain this momentum without eroding public trust, the administration must adopt a twin-track approach combining technological innovation with rigorous data governance. Specifically, while streamlining licensing and inspection workflows across departments, the Government must institutionalize transparent algorithmic auditing and stringent privacy impact assessments. Ultimately, cultivating a digitally fluent civil service equipped with robust cybersecurity protocols will ensure that efficiency gains translate into enduring public confidence."
+    },
+    {
+      "id": "jre-20261228-2",
+      "lang": "ZH",
+      "title": "論公私營協作在基層醫療與社區藥房發展中的機遇與挑戰",
+      "prompt": "特區政府近年積極推動基層醫療健康藍圖，並透過「社區藥房計劃」讓病人自選藥房分期配藥，以舒緩公營醫療壓力。然而，在冬季流感高峰期與長期病患激增的雙重壓力下，公私營協作模式在資源分配、專業監管及公眾信任方面仍面臨不少挑戰。試從公共行政與政策執行的角度，分析政府應如何優化社區藥房與基層醫療體系的協同效應。",
+      "framework": [
+        "1. 【審題與核心定位】闡述基層醫療藍圖與社區藥房計劃（如首階段四區20間藥房）在分流公營醫療、減少藥物浪費上的戰略價值。",
+        "2. 【持份者與利弊權衡】分析公私營協作中醫管局、私營藥劑師、病人及前線醫護的利益訴求與現實限制（如人手、系統對接及信任建立）。",
+        "3. 【分階段落地建議】提出短期內結合流感應急分流與中期擴展社區藥房網絡的具体政策建議，包含質量監控與量化KPI。"
+      ],
+      "sampleParagraph": "面對冬季流感高峰與人口老化帶來的結構性醫療壓力，特區政府推行「社區藥房計劃」實乃深化基層醫療發展的重要之舉。要確保公私營協作行穩致遠，政府不能僅停留於試點擴展，更需在政策執行層面建立標準化的數據互通機制（如醫健通）與嚴格的藥劑師專業監管框架。同時，應加強公眾教育，引導長者建立社區配藥的信心。透過資源下沉與精準分流，方能從根本上紓緩公立醫院急症室的超負荷壓力，實現醫療資源的可持續配置。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "醫療與民生",
+      "zh": "社區藥房計劃",
+      "en": "Community Pharmacy Programme",
+      "note": "指政府推行讓病人自選社區藥房分期配藥以減少浪費的基層醫療試行計劃。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "分期配藥",
+      "en": "Dispensing by Instalments",
+      "note": "公私營協作中常用之藥物管理方式，有助妥善用藥及減低浪費。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "不良教育中介",
+      "en": "Unscrupulous Education Intermediaries",
+      "note": "指以虛假宣傳、保證取錄或偽造錄取通知書牟利之非法中介機構。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "學歷審查與防偽",
+      "en": "Credential Verification and Anti-Forgery",
+      "note": "高等院校為應對假學歷及偽造文件而加強的過濾與查核機制。"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "AI效能提升組",
+      "en": "AI Efficiency Enhancement Task Force",
+      "note": "由政務司副司長帶領推動政府部門創新應用人工智能的跨部門組織。"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "智慧政務",
+      "en": "Smart Government / Smart Public Services",
+      "note": "運用創新科技與人工智能革新公共服務與行政文書的現代化治理模式。"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "如何有效打擊跨境假學歷與不良教育中介以維護香港教育樞紐信譽",
+      "question": "近年社交平台頻現不良中介以數十萬元兜售「內推保錄」，甚至偽造高仿真度大學錄取通知書。若小組獲委派就「如何全面防範及打擊假中介詐騙、保障香港高等教育聲譽」向局方提交對策，你們會提出哪些核心建議？",
+      "tips": [
+        "強調跨部門協作（教育局、警方、海關、消委會）聯合執法與跨境打擊。",
+        "建議由政府牽頭組織官方海外及內地巡迴招生，擠壓中介生存空間。",
+        "推動高校實施數位化防偽與公開透明的直招管道。"
+      ],
+      "framework": [
+        "1. 【破題定調】指出問題不僅損害消費者權益，更直接衝擊香港作為國際教育樞紐的法治與金漆招牌。",
+        "2. 【多方權衡】平衡高校自主招生權與政府打擊不良營商和詐騙的監管責任，避免合規中介受波及。",
+        "3. 【折衷落地】提出短期加強聯防舉報與嚴正澄清，中長期推動官方招生直通車與跨境誠信機制的綜合方案。"
+      ],
+      "sampleAnswer": "主席、各位組員。面對不良中介偽造錄取通知書與詐騙風氣，我們認為必須採取『打擊與疏導並重』的策略。短期內，教育局應聯同警方及消委會嚴厲打擊詐騙中介，並支持各大高校對造假零容忍、即時取消資格；中長期則應由政府牽頭組織官方巡迴招生，並建立統一透明的網上報名防偽驗證平台，從根本上壓縮灰色中介的生存空間，全力維護香港高等教育的崇高信譽。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "身為推動AI效能提升組的AO，如何應對公眾對AI審批私隱及系統安全的質疑",
+      "question": "政府正大力透過AI效能提升組在多個部門推動人工智能應用，涵蓋牌照審批與投訴處理。假設有議員及公眾質疑AI決策欠缺透明度並擔心市民個人私隱外洩，身為負責推動政策的政務主任，你會如何在記者會上回應並化解公眾疑慮？",
+      "tips": [
+        "展現同理心，肯定公眾對私隱與數據安全的合理關注。",
+        "具體說明政府在推動AI時實施的嚴格數據保密、私隱影響評估（PIA）及人工覆核機制。",
+        "強調科技賦能是為了提升行政效率與便利市民，而非取代人性化審慎把關。"
+      ],
+      "framework": [
+        "1. 【即時應變】以積極且具誠意態度接納公眾意見，釐清AI在政府架構中屬『輔助決策與行政優化』定位。",
+        "2. 【根因排查】闡述跨部門數據治理的防禦網，包括符合《個人資料（私隱）條例》的加密與合規審查。",
+        "3. 【長遠防範】建立持續的公眾解說機制、演算法審計及公務員數字治理培訓，確保智慧政務公開透明。"
+      ],
+      "sampleAnswer": "多謝考官。面對公眾對政府應用AI的私隱與透明度疑慮，作為負責推動的AO，我會第一時間澄清：政府引入AI的初心是為了提升公共服務效率，但『安全與私隱』永遠是我們的最高底線。在落實各項提升項目時，我們已嚴格執行私隱影響評估，所有涉及市民的數據均在加密及符合《私隱條例》下運作，且關鍵審批環節均設有人工覆核機制（Human-in-the-loop）。未來我們會加強公眾解說，確保科技創新與數據保障並行。"
+    }
+  ]
+}
