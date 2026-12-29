@@ -1,0 +1,319 @@
+{
+  "label": "2026年12月29日",
+  "topics": [
+    {
+      "id": "t-20261229-1",
+      "category": "土地與基建",
+      "title": "私人斜坡違例工程與勞工安全監管機制漏洞",
+      "summary": "飛鵝山芙蓉泌村日前發生私人斜坡護土牆倒塌致命意外，警方及屋宇署調查發現涉事工程屬未經批准的違例斜坡工程，且多名涉案工人生涉嫌違反逗留條件（非法勞工）。事件揭示私人斜坡工程監管盲點及前線地盤勞工安全防範機制的嚴重漏洞，引起社會對私人工程監管與非法勞工打擊力度的強烈關注。",
+      "keyPoints": [
+        "違例斜坡工程",
+        "勞工安全與非法勞工",
+        "跨部門協同執法"
+      ],
+      "references": [
+        {
+          "title": "屋宇署調查飛鵝山芙蓉泌村斜坡倒塌事件",
+          "source": "香港政府新聞公報",
+          "summary": "屋宇署與土力工程處證實涉事斜坡倒塌前正進行未經批准之違例工程，已即時疏散居民及展開刑事調查。",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800682.htm"
+        },
+        {
+          "title": "警方重案組調查飛鵝山斜坡倒塌致命事故　5名男工人被捕",
+          "source": "香港電台港聞",
+          "summary": "警方重案組跟進飛鵝山斜坡倒塌案，拘捕5名涉嫌違反逗留條件的內地工人，揭發疑似非法勞工問題。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883216-20261229.htm"
+        },
+        {
+          "title": "屋宇署正調查飛鵝山私人斜坡倒塌事件　指屬違例斜坡工程",
+          "source": "香港電台港聞",
+          "summary": "屋宇署指出斜坡工程未有預先獲得批准圖則及同意展開，將全面追究幕後指示者及工程承建商責任。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883168-20261228.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "暴露現行私人斜坡工程通報機制不足，屋宇署與地政總署在主動巡查及遏止「走灰色地帶」工程上面對執法難度。",
+          "economic": "業主為節省聘用合資格承建商及專業人士的成本，鋌而走險聘用無牌或非本地黑工進行高風險工程，破壞市場公平競爭。",
+          "social": "公眾對地盤勞工安全、非法勞工蠶食本地就業及危害社區生命財產安全產生強烈不滿與焦慮。",
+          "env_culture": "斜坡安全直接關係山泥傾瀉風險，氣候極端化下，非法改動斜坡對公眾安全構成極大威脅。"
+        },
+        "stakeholders": [
+          {
+            "role": "發展局／屋宇署／土力工程處",
+            "interest": "維護樓宇及斜坡安全，依法打擊違例建築工程。",
+            "constraint": "私人土地巡查人手有限，往往依賴舉報或事後調查方能介入。"
+          },
+          {
+            "role": "勞工處／香港警務處",
+            "interest": "保障職業安全及打擊非法勞工與黑工集團。",
+            "constraint": "隱蔽式小型工程流動性高，非法勞工取締及蒐證困難。"
+          },
+          {
+            "role": "私人業主／物業管理人",
+            "interest": "尋求低成本、快速度完成斜坡維修或加固。",
+            "constraint": "缺乏專業法規知識，容易誤信無牌承建商或涉嫌違法招攬。"
+          },
+          "學界／工程業界",
+          {
+            "role": "工程業界",
+            "interest": "推動行業規範化，維護專業工程師信譽。",
+            "constraint": "不合規工程擾亂市場，打擊合規承建商生存空間。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "立即進行全港高危私人斜坡及寮屋區斜坡緊急排查，並加強對非法勞工的突擊巡查。",
+          "medium_term": "檢討現行《建築物條例》，研究對未經授權斜坡工程引入加重刑罰及強制舉報機制。",
+          "long_term": "利用科技（如航拍、AI監測）建立私人斜坡動態資料庫，平衡業主維修誘因與法規監管。",
+          "criteria_and_tradeoff": "在加強執法阻嚇力與避免過度加重一般業主合法維修負擔之間取得平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "針對私人斜坡違例工程及非法勞工問題，政府需透過跨部門聯合執法、修例加刑及加強公眾教育，落實「生命至上、零容忍」的管治原則。",
+          "comparison": "相較於政府斜坡有完善的定期檢測制度，私人斜坡往往因業主懶政或缺乏資源而成為安全盲點。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視私人斜坡違例工程與非法勞工交織的安全危機。",
+          "step2_angles": "從屋宇監管、勞工安全及跨境非法就業多維度剖析成因。",
+          "step3_loop": "建立「源頭打擊、科技監測、嚴懲違法」的長效管治閉環。"
+        }
+      }
+    },
+    {
+      "id": "t-20261229-2",
+      "category": "醫療與民生",
+      "title": "網購包裹阻街與跨境生肉代購之法規漏洞",
+      "summary": "隨着網購及物流業蓬勃發展，部分營辦商長期將大量包裹擺放於公眾地方或佔用街道進行大規模分揀，食環署將於元旦起展開「方圓行動」嚴厲打擊；同時，跨境網購生肉代購亦衍生重大食物安全隱患，引發跨部門監管挑戰。",
+      "keyPoints": [
+        "網購包裹阻街",
+        "方圓行動專項執法",
+        "跨境代購生肉食安風險"
+      ],
+      "references": [
+        {
+          "title": "食環署一月一日起展開「方圓行動」打擊網購包裹阻街",
+          "source": "香港政府新聞公報",
+          "summary": "食環署宣布於2027年1月1日起全面推行「方圓行動」，對全港約200個網購包裹阻街黑點採取果斷無警告執法。",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800512.htm"
+        },
+        {
+          "title": "約200個網購包裹阻街地點　食環署元旦日起採取專項執法行動",
+          "source": "香港電台港聞",
+          "summary": "食環署指出物流業在公眾地方分揀包裹嚴重阻礙街道清掃及構成消防安全風險，將以先教育後果斷執法應對。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883211-20261229.htm"
+        },
+        {
+          "title": "食環署高度關注透過網上平台跨境代購及銷售生肉　並調查相關網店",
+          "source": "香港電台港聞",
+          "summary": "食環署與海關聯手打擊網上跨境代購受規管生肉活動，透過偵緝犬及口岸查檢堵截非法進口食物。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883164-20261228.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "考驗政府對新興電商物流及跨境代購模式的跨部門應變與執法協調能力（食環署與海關協同）。",
+          "economic": "平衡電子商務與物流業的高速發展需求與公共街道空間及食品安全底線之間的張力。",
+          "social": "物流阻街影響行人流通、環境衞生及消防安全；非法生肉代購則直接威脅市民身體健康。",
+          "env_culture": "改善社區市容，推動物流業界落實企業社會責任，尋求合規的物流中轉場地。"
+        },
+        "stakeholders": [
+          {
+            "role": "食物環境衞生署／食物安全中心",
+            "interest": "維護環境衞生與把關食物安全，取締違法阻街及無牌售肉。",
+            "constraint": "網上交易隱蔽性高、流動性強，搜證及執法人手面臨壓力。"
+          },
+          {
+            "role": "物流業營辦商／快遞業代表",
+            "interest": "保持營運效率，降低分揀成本。",
+            "constraint": "香港地價高昂，缺乏足夠的大型地面物流中轉站。"
+          },
+          {
+            "role": "香港海關",
+            "interest": "嚴防走私及未經檢疫受規管食物流入本地市場。",
+            "constraint": "旅客及郵遞快件數量龐大，口岸查檢百密恐有一疏。"
+          },
+          {
+            "role": "廣大市民／消費者",
+            "interest": "享受便捷網購服務的同時，期望享有暢通清潔的街道與安全食品。",
+            "constraint": "對網購食品來源及物流阻街問題的警覺性不一。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "推出「方圓行動」重點清除200個阻街黑點，加強口岸對跨境生肉的偵緝犬巡查。",
+          "medium_term": "與物流業界探討建立合規的社區快件暫存與分揀指引，打擊違法網店。",
+          "long_term": "推動智慧物流樞紐規劃，從城市空間規劃上容納電子商務帶來的物流轉型需求。",
+          "criteria_and_tradeoff": "在扶持新興電子商貿經濟與保障公眾安全、市容秩序之間尋求最佳政策平衡點。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "針對電商帶來的阻街與食安挑戰，政府透過專項執法、跨部門協查及業界溝通，落實源頭堵截與下游嚴懲。",
+          "comparison": "相較傳統實體零售，網上跨境代購及分布式物流營運更具去中心化特點，傳統巡查模式需向數碼化監管轉型。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦網購衍生之公共衞生與阻街危機。",
+          "step2_angles": "審視物流空間不足與跨境食安漏洞的制度成因。",
+          "step3_loop": "建立「科技溯源、跨部門協查、動態執法」的長效管理機制。"
+        }
+      }
+    },
+    {
+      "id": "t-20261229-3",
+      "category": "創科與數碼",
+      "title": "「智通行」先導計劃擴展與跨境通關數字化轉型",
+      "summary": "入境處在大橋香港口岸推出「智通行」先導計劃，利用人工智能及容貌識別技術落實「人車共檢」，大幅提升跨境私家車通關效率。社會各界對此創新科技應用反應正面，並探討進一步擴展至更多車型及口岸的可行性，成為推動智慧口岸建設的重要里程碑。",
+      "keyPoints": [
+        "智通行先導計劃",
+        "人工智能容貌識別",
+        "智慧口岸與通關提效"
+      ],
+      "references": [
+        {
+          "title": "入境事務處即日起接受登記使用「智通行」先導計劃服務",
+          "source": "香港政府新聞公報",
+          "summary": "入境處公布合資格永久居民可經「香港e-道」App登記「智通行」，在大橋口岸享用無須出示證件的AI容貌識別通關服務。",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800403.htm"
+        },
+        {
+          "title": "陳恒鑌冀「智通行」擴展至八座位車輛　李耀培倡設臨時人手查驗",
+          "source": "香港電台港聞",
+          "summary": "政界及交通界肯定「智通行」將通關時間縮至20秒的成效，並建議未來擴展至八座位車型及推廣至其他口岸。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883219-20261229.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "體現特區政府推動「數字政府」及智慧城市的行政效率，透過跨部門科技應用優化公共服務。",
+          "economic": "大幅降低跨境商務及物流旅客的時間成本，促進大灣區「一小時生活圈」的高效融合。",
+          "social": "顯著改善口岸車龍排隊情況，提升市民及旅客的過境體驗。",
+          "env_culture": "減少車輛怠速等待時間，間接有助降低碳排放，推動綠色智慧口岸發展。"
+        },
+        "stakeholders": [
+          {
+            "role": "入境事務處",
+            "interest": "運用科技提升口岸通關效率與邊防安全審查能力。",
+            "constraint": "系統初期需平衡AI辨識準確率與個人私隱保障。"
+          },
+          {
+            "role": "跨境私家車司機及乘客",
+            "interest": "追求極致便捷、免下車、秒速通關的流暢體驗。",
+            "constraint": "需提前完成手機流動應用程式登記及數據綁定。"
+          },
+          "立法會議員及交通業界",
+          {
+            "role": "立法會議員及交通業界",
+            "interest": "推動政策擴展至更多車型（如八座位車）及全面普及化。",
+            "constraint": "口岸硬體設施改造與不同車型座位配置的兼容挑戰。"
+          },
+          {
+            "role": "內地口岸管理部門",
+            "interest": "探討與香港實現「合作查驗、一次放行」等互聯互通模式。",
+            "constraint": "兩地法律及通關數據對接與互信機制協調。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "在大橋香港口岸順利推行「智通行」先導計劃，收集用戶數據與系統穩定性反饋。",
+          "medium_term": "研究將服務擴展至八座位車輛及其他主要陸路口岸。",
+          "long_term": "全面構建大灣區無感通關新生態，實現深港口岸全面科技化與智慧化轉型。",
+          "criteria_and_tradeoff": "在追求極致通關效率與確保國家安全、個人私隱數據保護之間取得最佳平衡。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "透過AI與容貌識別技術，入境處在港珠澳大橋口岸實現私家車「人車共檢」，大幅縮短通關時間至20秒。",
+          "comparison": "相較傳統需要下車檢查證件的繁瑣程序，「智通行」標誌着香港口岸通關模式從人手主導向高度自動化、智能化跨越。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦口岸科技化轉型與提升通關效率。",
+          "step2_angles": "從行政效能、科技應用及大灣區協同多角度評估成效。",
+          "step3_loop": "建立「先導試驗、優化推廣、跨岸聯通」的政策推展閉環。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261229-1",
+      "lang": "EN",
+      "title": "Enhancing Private Slope Safety and Regulatory Enforcement in Hong Kong",
+      "prompt": "Recent fatal slope collapse incidents involving unauthorized works and illegal workers have raised serious concerns regarding public safety and regulatory loopholes in private developments. Discuss how the HKSAR Government should strengthen inter-departmental coordination, tighten regulatory mechanisms, and combat illegal operations in private slope maintenance.",
+      "framework": [
+        "1. [Core Argument & Problem Diagnosis] Analyze how unauthorized private slope works combined with illegal employment compromise public safety, exposing systemic gaps in proactive monitoring and enforcement.",
+        "2. [Inter-Departmental Collaboration & Regulatory Reform] Propose tightening the Buildings Ordinance, introducing mandatory reporting mechanisms, and reinforcing joint operations between the Buildings Department, Lands Department, and Police.",
+        "3. [Actionable Recommendations & KPIs] Establish a risk-based dynamic database for private slopes and implement strict legal deterrents against illegal workers and non-compliant contractors."
+      ],
+      "sampleParagraph": "Safeguarding public safety in private slope maintenance requires a robust, proactive regulatory framework that bridges current enforcement gaps. The recent fatal incident underscores the urgent need for enhanced inter-departmental collaboration between the Buildings Department, the Labour Department, and the Police to crack down on unauthorized engineering works and illegal labor. Moving forward, the Government should implement a risk-based dynamic monitoring system for private slopes while imposing heavier legal penalties on non-compliant operators. Only through a combination of stringent statutory deterrence, proactive digital surveillance, and rigorous inter-agency coordination can the administration effectively eliminate such safety hazards and uphold the rule of law."
+    },
+    {
+      "id": "jre-20261229-2",
+      "lang": "ZH",
+      "title": "強化私人斜坡安全監管與打擊違例工程之政策反思",
+      "prompt": "近年私人斜坡違例工程及勞工安全事故頻生，暴露出現行監管制度的盲點。試從公共行政及管治角度，分析政府應如何透過跨部門協作、修例及科技應用，堵塞私人物業工程的監管漏洞，並確保公眾安全與勞工權益。",
+      "framework": [
+        "1. 【審題與核心立場】指出私人斜坡違例工程與非法勞工交織成重大公共安全隱患，政府必須摒棄被動舉報模式，轉為積極主動的風險管治。",
+        "2. 【多方權衡與制度漏洞】分析屋宇署與土力工程處在私人土地巡查人手限制，平衡業主維修誘因與加重罰則之間的政策張力。",
+        "3. 【分階段落地建議】提出短期內加強高危斜坡突擊巡查、中期修例加重違例刑罰、長遠推動智慧城市數據監測的具體KPI。"
+      ],
+      "sampleParagraph": "面對私人斜坡違例工程引致的致命意外，特區政府必須展現果斷的管治魄力，全方位堵塞現行規管機制的漏洞。首先，屋宇署與土力工程處應聯同警方及勞工處，採取主動巡查與情報主導的執法策略，嚴厲打擊無牌工程及非法勞工。其次，政府應檢討《建築物條例》，引入加重刑罰及強制舉報機制，提高違法成本。長遠而言，當局宜善用科技建立私人斜坡動態風險資料庫，兼顧市民生命安全與法規阻嚇力，鞏固公眾對政府施政的信心。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "土地與基建",
+      "zh": "違例斜坡工程",
+      "en": "Unauthorized Slope Works",
+      "note": "指未經屋宇署批准圖則及同意而進行之斜坡加固或護土牆工程。"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "專項執法行動",
+      "en": "Special Enforcement Operation",
+      "note": "如食環署「方圓行動」，指針對特定違規黑點進行集中、高強度的果斷執法。"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "智通行先導計劃",
+      "en": "Smart Pass Pilot Scheme",
+      "note": "入境處於口岸利用AI及容貌識別技術推行之無感通關創新服務。"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "跨部門協同執法",
+      "en": "Inter-departmental Collaborative Enforcement",
+      "note": "多個政府部門（如屋宇署、勞工處、警方、食環署與海關）跨界別聯手打擊違法行為。"
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "公私營協作",
+      "en": "Public-Private Partnership (PPP)",
+      "note": "政府與私人機構合作推動公共基建或樓宇維修支援服務。"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "應對網購包裹阻街與物流空間短缺之平衡策略",
+      "question": "隨着網購普及，物流營辦商在公眾地方大規模分揀包裹導致嚴重阻街。食環署即將展開「方 圓行動」嚴厲執法。作為AO，如何在扶持新興物流業發展與維護市容及消防安全之間取得平衡？",
+      "tips": [
+        "展現對新興經濟與民生秩序並重的宏觀思維。",
+        "提出行政執法與引導業界設立中轉站並行的可行方案。"
+      ],
+      "framework": [
+        "1. 【破題定調】肯定網購帶動經濟活力，但強調公共街道安全與環境衞生為不可妥協的底線。",
+        "2. 【多方權衡】分析物流業界面對高昂地價與空間不足的痛點，以及市民對無阻礙通行的訴求。",
+        "3. 【折衷落地】支持食環署「方圓行動」嚴格執法，同時聯同運輸及物流局探討設立臨時快件分揀點或推動智慧物流。"
+      ],
+      "sampleAnswer": "在平衡網購物流發展與街道秩序時，我們必須堅持「安全與民生並重」的原則。一方面，食環署透過「方圓行動」嚴正執法是必要的，能夠即時遏止嚴重阻街及消防隱患；另一方面，我們亦需正視業界缺乏分揀場地的結構性痛點。建議政府可由跨部門協作，短暫協調部分空置土地或短期租約用地作物流中轉，並透過科技引導業界落實預約分揀，做到執法與疏導雙管齊下。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "面對私人斜坡致命意外的危機公關與政策檢討",
+      "question": "飛鵝山發生私人斜坡倒塌導致工人死亡事件，公眾質疑政府對非法工程與違規勞工監管不力。如果你是負責該政策範疇的AO，你將如何向公眾及立法會交代？",
+      "tips": [
+        "展現同理心與對事件高度重視的公務員承擔。",
+        "結構清晰地交代即時應急、深入調查與長遠制度完善的部署。"
+      ],
+      "framework": [
+        "1. 【即時回應與同理心】對死者家屬致以深切慰問，強調政府對事件高度關注並正進行全面刑事與工程調查。",
+        "2. 【根因排查與跨部門協調】說明屋宇署、土力工程處及警方正全力追查違例工程幕後主使及非法勞工問題。",
+        "3. 【長遠防範】承諾檢討私人斜坡舉報及巡查機制，研究加重罰則以杜絕同類悲劇重演。"
+      ],
+      "sampleAnswer": "對於飛鵝山發生的不幸致命意外，我們感到十分難過，並已向死者家屬致以慰問。作為負責部門，我們高度重視涉事斜坡的違例工程與涉嫌非法勞工問題。目前，屋宇署正聯同土力工程處與警方全力深入調查事故成因，追究相關人士法律責任。短暫而言，我們已即時疏散居民及圍封危險範圍；長遠而言，我們將全面檢討現行私人斜坡的監管機制與舉報網絡，加強跨部門聯合打擊違法工程，確保公眾安全萬無一失。"
+    }
+  ]
+}

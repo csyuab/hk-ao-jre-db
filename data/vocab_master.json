@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "items": [
+    {
+      "category": "土地與基建",
+      "zh": "違例斜坡工程",
+      "en": "Unauthorized Slope Works",
+      "note": "指未經屋宇署批准圖則及同意而進行之斜坡加固或護土牆工程。",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "專項執法行動",
+      "en": "Special Enforcement Operation",
+      "note": "如食環署「方圓行動」，指針對特定違規黑點進行集中、高強度的果斷執法。",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "count": 1
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "智通行先導計劃",
+      "en": "Smart Pass Pilot Scheme",
+      "note": "入境處於口岸利用AI及容貌識別技術推行之無感通關創新服務。",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "跨部門協同執法",
+      "en": "Inter-departmental Collaborative Enforcement",
+      "note": "多個政府部門（如屋宇署、勞工處、警方、食環署與海關）跨界別聯手打擊違法行為。",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "count": 1
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "公私營協作",
+      "en": "Public-Private Partnership (PPP)",
+      "note": "政府與私人機構合作推動公共基建或樓宇維修支援服務。",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "count": 1
+    },
     {
       "category": "醫療與民生",
       "zh": "社區藥房計劃",
