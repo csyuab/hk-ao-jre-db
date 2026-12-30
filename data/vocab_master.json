@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "items": [
     {
       "category": "土地與基建",
@@ -7,7 +7,43 @@
       "en": "Unauthorized Slope Works",
       "note": "指未經屋宇署批准圖則及同意而進行之斜坡加固或護土牆工程。",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
+      "count": 2
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "醫療費用減免機制",
+      "en": "Medical Fee Waiver Mechanism",
+      "note": "醫管局為經濟困難病人提供醫療費用全免或半免的社會保障制度",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "count": 1
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "監管沙盒X",
+      "en": "Regulatory Sandbox X",
+      "note": "運輸及物流局推動創新運輸科技（如無人機）的彈性試驗監管框架",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "count": 1
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "低軌衞星星座",
+      "en": "Low Earth Orbit (LEO) Satellite Constellation",
+      "note": "配合國家太空經濟發展策略的多衞星聯網通訊系統",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "跨部門工作小組",
+      "en": "Inter-departmental Working Group",
+      "note": "特區政府統籌多個政策局及部門協同應對重大公共議題的高層次機制",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "count": 1
     },
     {

@@ -1,0 +1,325 @@
+{
+  "label": "2026年12月30日",
+  "topics": [
+    {
+      "id": "t-20261230-1",
+      "category": "土地與基建",
+      "title": "私人斜坡違例工程、非法勞工與建築安全監管機制之行政漏洞",
+      "summary": "近日飛鵝山芙蓉泌村發生私人斜坡倒塌並導致內地非法勞工死亡的嚴重工業意外。屋宇署證實該工程屬未按《建築物條例》批准的違例斜坡工程，警方隨後拘捕多名涉案人士，涉及誤殺及僱用不可合法受僱的人。事件揭示部分私人斜坡及護土牆工程缺乏專業岩土工程師監督、涉及多重嚴重違規及黑工問題，暴露出現行建築安全監管與勞工權益保障機制的漏洞。",
+      "keyPoints": [
+        "私人斜坡違例工程",
+        "非法勞工與誤殺罪名",
+        "建築物條例與職業安全監管"
+      ],
+      "references": [
+        {
+          "title": "黃大仙工業意外改列誤殺案",
+          "source": "香港政府新聞公報",
+          "summary": "警方將芙蓉泌村私人斜坡倒塌事故改列誤殺案，並拘捕地段公司董事及多名違法勞工。",
+          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm"
+        },
+        {
+          "title": "屋宇署：芙蓉泌村斜坡屬違例工程 暫認為事故涉人為倒塌",
+          "source": "香港電台港聞",
+          "summary": "屋宇署與警方聯合公佈調查進度，確認斜坡工程未經批准且涉及人為嚴重違規。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883281-20261229.htm"
+        },
+        {
+          "title": "飛鵝山斜坡倒塌事故 警方拘17人包括一人涉誤殺另通緝兩人",
+          "source": "香港電台港聞",
+          "summary": "警方至今就涉案斜坡倒塌及黑工問題拘捕17人，跨部門聯合打擊違法工程。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883272-20261229.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "暴露屋宇署、勞工處及入境處在私人土地工程及非法勞工巡查上的協作與執法盲點，亟需強化跨部門情報互聯。",
+          "economic": "業主為節省專業工程費用及規避合規成本，鋌而走險聘用黑工進行高風險岩土工程，擾亂建造業市場秩序。",
+          "social": "工業意外造成人命傷亡，引發社會對建造業職業安全、外判剝削及非技術工人生存狀況的高度關注。",
+          "env_culture": "私有斜坡及護土牆失修或違規開鑿，對周邊民居及道路使用者構成嚴重公共安全與地質災害隱患。"
+        },
+        "stakeholders": [
+          {
+            "role": "政府（屋宇署／勞工處／警方）",
+            "interest": "維持公眾安全、嚴正執法及追究刑事責任",
+            "constraint": "私人土地巡查人手有限，難以全面監察隱蔽斜坡工程"
+          },
+          {
+            "role": "地段業主與涉案公司",
+            "interest": "減低開發與維修成本",
+            "constraint": "受制於《建築物條例》及面臨嚴重刑事檢控"
+          },
+          {
+            "role": "建造業業界及工會",
+            "interest": "維護公平競爭及本地工人就業權益",
+            "constraint": "面對非法勞工壓價與惡性競爭"
+          },
+          {
+            "role": "公眾及周邊居民",
+            "interest": "保障生命財產安全",
+            "constraint": "對隱蔽斜坡違建缺乏知情權與舉報途徑"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "加緊清理現場危險斜坡，搜集證據並對涉案人士提出刑事檢控，向社會發出強烈阻嚇信號。",
+          "medium_term": "加強對偏遠及私人斜坡工程的突擊巡查，並建立跨部門（屋宇署、入境處、勞工處）舉報聯防機制。",
+          "long_term": "完善私人斜坡強制驗收及申報制度，利用無人機及遙感技術加強非高密度區的地質工程監控。",
+          "criteria_and_tradeoff": "在私有產權保障與公共安全之間取得平衡，避免過度行政干擾私人維修，但必須對高風險斜坡實施嚴格前端把關。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "由違例斜坡開鑿引發致命意外切入，檢視政府在建築安全、非法勞工及刑事檢控上的機制效能。",
+          "comparison": "對比公共工程嚴謹的岩土審批程序，凸顯私人土地小型或違規工程長期存在的規管真空。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視私人斜坡違建與黑工交織的高危安全隱患。",
+          "step2_angles": "從屋宇法規、勞工保障及跨部門執法三維度剖析制度漏洞。",
+          "step3_loop": "提出標本兼治的動態監測與重罰機制，重建建造業法治公信力。"
+        }
+      }
+    },
+    {
+      "id": "t-20261230-2",
+      "category": "醫療與民生",
+      "title": "公營醫療收費改革推行一年的政策成效與基層醫療承載力檢視",
+      "summary": "公營醫療收費改革首階段實施將近一年，醫管局數據顯示改革大致達到預期目標，有效減少醫療資源浪費，並將急症室次緊急及非緊急使用率降低。同時，優化後的醫療費用減免機制惠及近30萬全額減免人士，潛在受惠人數大幅擴展至200萬。然而，如何在精準扶貧與防止醫療資源遭濫用之間持續取得平衡，仍是公共醫療體系面對的重大考驗。",
+      "keyPoints": [
+        "公營醫療收費改革成效",
+        "急症室使用率下降與減少浪費",
+        "醫療費用減免機制大幅擴展"
+      ],
+      "references": [
+        {
+          "title": "公營醫療收費改革推行一年成效顯著",
+          "source": "香港政府新聞公報",
+          "summary": "醫管局總結公費改革實施一年的成效，強調加強對「貧、急、重、危」病人的保障並減少浪費。",
+          "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900535.htm"
+        },
+        {
+          "title": "醫管局稱公營醫療收費改革大致達預期效果 急症室整體使用率稍跌",
+          "source": "香港電台港聞",
+          "summary": "分析指出急症室次緊急個案跌幅顯著，造影檢查缺席率降低，資源配置更趨合理。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883296-20261229.htm"
+        },
+        {
+          "title": "醫管局：優化醫療費用減免涉額外約10億元 增至200萬人受惠",
+          "source": "香港電台港聞",
+          "summary": "全額減免人數大增，首11個月批出逾32萬宗申請，切實落實精準扶貧。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883289-20261229.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "體現政府以策略性資源分配優化公營醫療體系治理的決心，提升財政可持續性。",
+          "economic": "透過經濟誘因（共付費及收費重組）遏止公共醫療資源濫用，減輕庫房長遠財政負擔。",
+          "social": "同步擴大醫療費用減免，確保低收入及弱勢社群不因經濟原因被拒於優質醫療門檻之外。",
+          "env_culture": "引導公眾建立理智使用醫療資源的文化，推動分流至地區康健中心及私營基層醫療。"
+        },
+        "stakeholders": [
+          {
+            "role": "醫管局及特區政府",
+            "interest": "平衡醫療財政可持續性與公營服務質素",
+            "constraint": "面臨龐大的人口高齡化醫療需求壓力"
+          },
+          {
+            "role": "基層及長期病患者",
+            "interest": "獲得及時且經濟可承受的醫療照顧",
+            "constraint": "需適應新的收費架構與減免申請程序"
+          },
+          {
+            "role": "前線醫護人員",
+            "interest": "紓緩急症室及專科門診沉重工作量",
+            "constraint": "過渡期需處理大量減免審批及分流解說工作"
+          },
+          {
+            "role": "私營醫療界別",
+            "interest": "吸納部分回流的非緊急病人",
+            "constraint": "收費與公營體系改革後的性價比競爭壓力"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "透過價格機制成功分流非緊急病人，降低急症室負荷並減少檢查爽約率。",
+          "medium_term": "監察減免機制的審批流轉效率，確保接近30萬全額減免人士獲得實質支援。",
+          "long_term": "結合地區康健中心與社區藥房網絡，實現「大病在醫院、小病在社區」的長遠願景。",
+          "criteria_and_tradeoff": "在控制財政補貼額度與保障基層病人就醫權利之間取得平衡，避免改革過度冷卻有真正醫療需要的病人。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "透過調整公營醫療收費與擴闊減免，分析如何達成「貧、急、重、危」精準保障機制。",
+          "comparison": "對比改革前後急症室使用數據與檢查缺席率，量化政策介入的成效。"
+        },
+        "three_step_flow": {
+          "step1_focus": "檢視公營醫療收費改革實施一周年的結構性轉變。",
+          "step2_angles": "評估資源錯配改善、急症室分流與醫療費用減免擴展的成效。",
+          "step3_loop": "提出深化基層醫療聯動的長遠政策建議，確保公共醫療系統行穩致遠。"
+        }
+      }
+    },
+    {
+      "id": "t-20261230-3",
+      "category": "創科與數碼",
+      "title": "低空經濟「監管沙盒X」項目推進與低軌衞星牌照審批簡化",
+      "summary": "政府持續推進低空經濟發展，運輸及物流局聯同私營機構在大嶼山梅窩示範首度亮相的重型垂直起降貨運航空器及高載荷淤泥吊運無人機，展現科技在偏遠基建與離島物流的應用潛力。同時，政府公布簡化低軌衞星牌照審批安排，落實《施政報告》及對接國家「十五五」規劃，將發牌模式由「一對一」改為「以星座為本」，全面促進香港太空經濟及新興產業發展。",
+      "keyPoints": [
+        "低空經濟監管沙盒X項目示範",
+        "無人機離島吊運與物流應用",
+        "低軌衞星牌照審批簡化"
+      ],
+      "references": [
+        {
+          "title": "運輸及物流局局長出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動致辭",
+          "source": "香港政府新聞公報",
+          "summary": "局長陳美寶介紹低空經濟最新進展，展示高載荷無人機及重型貨運航空器。",
+          "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm"
+        },
+        {
+          "title": "政府公布簡化申請營辦低軌衞星牌照審批安排",
+          "source": "香港政府新聞公報",
+          "summary": "落實施政報告及對接國家十五五規劃，將低軌衞星發牌模式簡化為「以星座為本」。",
+          "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900394.htm"
+        },
+        {
+          "title": "高載荷無人機將淤泥運至梅窩污水廠 發展局稱研究在其他離島使用",
+          "source": "香港電台港聞",
+          "summary": "實地測試以無人機吊運脫水淤泥，大幅提升離島污水廠日常營運效率。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883297-20261229.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "體現特區政府由傳統行政規管轉向「規制沙盒」創新模式，主動配合國家航天強國與太空經濟戰略。",
+          "economic": "推動低空物流與商業航天產業鏈發展，吸納海內外創科企業來港落戶，開辟新的經濟增長點。",
+          "social": "利用無人機技術解決離島基建物流難題，提升偏遠地區公共服務效率與居民生活質素。",
+          "env_culture": "建立兼顧安全與創新應用的法規環境，推動綠色低碳的智慧城市交通與運輸模式。"
+        },
+        "stakeholders": [
+          {
+            "role": "特區政府（運輸及物流局／通訊辦）",
+            "interest": "推動經濟轉型與落實國家發展戰略",
+            "constraint": "平衡航空安全、頻譜資源與創新科技的監管要求"
+          },
+          {
+            "role": "創科企業與航天營辦商",
+            "interest": "爭取便捷的牌照審批與試驗場地",
+            "constraint": "受制於合規成本與技術標準對接國際的挑戰"
+          },
+          {
+            "role": "離島居民及工程承建商",
+            "interest": "享受高效率的物流與基建支援服務",
+            "constraint": "對無人機噪音及飛行安全保持關注"
+          },
+          {
+            "role": "大灣區合作夥伴",
+            "interest": "促進跨城低空物流網絡互聯互通",
+            "constraint": "需協調兩地空域管理與標準互認機制"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "透過「監管沙盒X」在梅窩及大嶼山落實具體應用場景，累積無人機營運數據。",
+          "medium_term": "落實低軌衞星「以星座為本」的新審批框架，吸引商業航天營辦商來港申牌。",
+          "long_term": "建立完善的低空空域管理系統及大灣區低空物流經濟生態圈。",
+          "criteria_and_tradeoff": "在推動產業高速發展與確保公眾航空安全之間作出精準風險評估，避免因過度放寬引發安全事故。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "透過低空經濟沙盒試驗與衞星牌照簡化，分析政府如何以政策創新支援戰略新興產業。",
+          "comparison": "對比傳統逐個衞星審批的繁複行政程序，凸顯「星座為本」與沙盒機制的靈活性。"
+        },
+        "three_step_flow": {
+          "step1_focus": "聚焦低空經濟與太空經濟作為新質生產力引擎的政策定位。",
+          "step2_angles": "剖析沙盒試驗可行性、行政審批拆牆鬆綁及大灣區協同效應。",
+          "step3_loop": "提出優化法規配套與人才培育的長遠建言，鞏固香港國際航運與創科樞紐地位。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20261230-1",
+      "lang": "EN",
+      "title": "Balancing Public Safety and Regulatory Innovation in Private Slope Engineering and Unauthorized Works",
+      "prompt": "The recent fatal slope collapse incident in Fei Ngo Shan involving unauthorized engineering works and illegal workers has exposed significant vulnerabilities in Hong Kong's private building safety and labor protection regimes. Discuss how the Government should strengthen inter-departmental enforcement and preventive oversight without stifling private property maintenance initiatives. Support your arguments with policy mechanisms.",
+      "framework": [
+        "1. [Core Policy Stance] Acknowledge the gravity of safety breaches and illegal labor exploitation; emphasize zero-tolerance for actions threatening public safety and labor rights.",
+        "2. [Regulatory & Inter-Departmental Gaps] Analyze the coordination challenges between the Buildings Department, Labour Department, and Immigration Department in monitoring clandestine private slope works.",
+        "3. [Actionable Recommendations] Propose a risk-based proactive inspection framework utilizing remote sensing/drones, alongside heightened criminal penalties and streamlined reporting channels for local communities."
+      ],
+      "sampleParagraph": "To effectively address the systemic vulnerabilities exposed by recent unauthorized slope engineering incidents, the Government must transition from a reactive complaint-driven model to a proactive, risk-based surveillance framework. A tripartite task force comprising the Buildings Department, Labour Department, and Immigration Department should be institutionalized to conduct targeted intelligence-led inspections on high-risk rural and private slopes. Simultaneously, leveraging geospatial technology and drone monitoring will significantly enhance detection capabilities against clandestine operations. Ultimately, upholding public safety and labour protection requires rigorous enforcement coupled with streamlined lawful maintenance pathways for property owners."
+    },
+    {
+      "id": "jre-20261230-2",
+      "lang": "ZH",
+      "title": "論公營醫療收費改革與基層醫療承載力之協同發展",
+      "prompt": "公營醫療收費改革實施一年以來，在減少資源浪費及分流急症室非緊急病人方面取得顯著成效，同時大幅擴展醫療費用減免機制。然而，面對人口高齡化及市民對公營醫療體系的剛性需求，政府應如何進一步優化公營與基層醫療的協同機制？試從公共行政資源分配、跨界別協作及公眾教育三個維度作深入論述。",
+      "framework": [
+        "1. 【審題與政策定位】肯定收費改革在引導理性就醫與精準扶貧（如減免受惠人數大增）方面的階段性成果。",
+        "2. 【深層挑戰與權衡】剖析公營體系結構性壓力，並平衡資源合理配置與基層市民就醫權益之間的張力。",
+        "3. 【落地政策建議】建議深化地區康健中心與社區藥房聯動，並透過大數據動態調配資源，實現可持續醫療治理。"
+      ],
+      "sampleParagraph": "公營醫療收費改革推行一年後的成效證明，透過經濟誘因重組高額度補貼架構，確實有效遏止資源浪費並分流急症室負荷。然而，長遠而言，單靠收費調整並不足以解決結構性需求。政府必須加速深化地區康健中心的樞紐角色，加強與私營基層醫療及社區藥房的協同聯動，建立分級醫療的閉環管理。唯有透過精準扶貧的醫療減免與社區化健康管理雙軌並行，方能在確保財政可持續性的同時，切實保障市民的健康福祉。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "土地與基建",
+      "zh": "違例斜坡工程",
+      "en": "Unauthorized Slope Works",
+      "note": "指未經屋宇署批准圖則及同意而進行的護土牆或斜坡建造工程"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "醫療費用減免機制",
+      "en": "Medical Fee Waiver Mechanism",
+      "note": "醫管局為經濟困難病人提供醫療費用全免或半免的社會保障制度"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "監管沙盒X",
+      "en": "Regulatory Sandbox X",
+      "note": "運輸及物流局推動創新運輸科技（如無人機）的彈性試驗監管框架"
+    },
+    {
+      "category": "創科與數碼",
+      "zh": "低軌衞星星座",
+      "en": "Low Earth Orbit (LEO) Satellite Constellation",
+      "note": "配合國家太空經濟發展策略的多衞星聯網通訊系統"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "跨部門工作小組",
+      "en": "Inter-departmental Working Group",
+      "note": "特區政府統籌多個政策局及部門協同應對重大公共議題的高層次機制"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "如何加強對私人斜坡違建與黑工問題的跨部門治理",
+      "question": "近日飛鵝山發生私人斜坡違例工程引致致命工業意外及非法勞工問題，引起社會廣泛關注。若你是負責統籌的政務主任，你會建議採取哪些跨部門協作措施，既能有效打击違法行為，又不會過度滋擾合規的私人維修工程？",
+      "tips": [
+        "強調跨部門情報互聯（屋宇署、勞工處、入境處、警方）",
+        "提出風險為本的巡查與科技輔助手段（如無人機偵測）",
+        "平衡嚴正執法與便利合規維修之間的行政比例原則"
+      ],
+      "framework": [
+        "1. 【破題定調】指出事件涉及公眾安全與法治底線，必須採取零容忍的跨部門聯合打擊態度。",
+        "2. 【多方權衡】權衡嚴厲執法帶來的阻嚇力，與避免因行政過嚴導致市民卻步進行正常斜坡維修的矛盾。",
+        "3. 【折衷落地】建立「以風險為本」的情報主導巡查機制，並透過一站式快速審批簡化合規斜坡維修程序。"
+      ],
+      "sampleAnswer": "多謝主考人。面對私人斜坡違建與黑工交織的複合危機，我們首要建立由屋宇署、勞工處及入境處組成的聯合特遣隊，實施情報主導的精準打擊。同時，為避免窒礙市民進行合規維修，我們應推出『斜坡維修快線』簡化行政審批，並輔以無人機遙感技術主動排查高風險隱蔽斜坡。這樣既能嚴守公共安全防線，也能確保合規市場健康發展。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "公營醫療收費改革後的公眾溝通與基層支援",
+      "question": "公營醫療收費改革實施一年後成效顯著，急症室使用率下跌且醫療減免擴大。然而，部分基層市民仍擔心未來改革可能加重其長期覆診負擔。作為負責政策宣傳的AO，你會如何向公眾及病人組織做好解說與預期管理？",
+      "tips": [
+        "展現同理心，以數據證明『貧、急、重、危』獲得更佳保障",
+        "善用數字政府與地區康健中心作為社區解說窗口",
+        "強調改革旨在優化資源運用而非轉嫁財政負擔"
+      ],
+      "framework": [
+        "1. 【即時同理】肯定基層市民對醫療開支的關注，澄清改革核心是『精準保障而非加重負擔』。",
+        "2. 【根因闡述】用具體數據（如近30萬人獲全額減免、減免名額增至200萬）向公眾展示資源已向弱勢傾斜。",
+        "3. 【長遠溝通】聯動地區康健中心與病人組織，建立恆常雙向溝通渠道，釋除公眾疑慮。"
+      ],
+      "sampleAnswer": "多謝提問。面對公眾對醫療收費改革的關注，我們首要以具體數據作透明溝通，向市民明確指出改革並非要增加市民負擔，而是透過策略性重組，確保有限資源精準投放在『貧、急、重、危』病人身上。例如，全額減免人數已大增至近30萬人。我們將透過地區康健中心及病人互助組織加強前線解說，確保每位有需要的市民都充分了解減免權益，消除不必要的憂慮。"
+    }
+  ]
+}
