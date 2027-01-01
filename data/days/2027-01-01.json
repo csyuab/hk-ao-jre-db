@@ -1,0 +1,334 @@
+{
+  "label": "2027年1月1日",
+  "topics": [
+    {
+      "id": "t-20270101-1",
+      "category": "醫療與民生",
+      "title": "私家醫院網絡安全事件與醫療數據私隱之規管強化",
+      "summary": "香港港安醫院（司徒拔道及荃灣分院）早前爆發嚴重網絡安全事件，經獨立專家深入調查後，發現影響範圍遠超預期，大量病人醫療紀錄遭到未經授權存取與外洩。醫務衞生局高度關注並即時暫停該院所有醫療機構與醫健通系統的連接。此事件突顯私營醫療機構在數碼化轉型及資訊保安上的結構性漏洞，亦引發社會對公私營協作中醫療數據庫安全及強制通報機制的強烈檢討。",
+      "keyPoints": [
+        "醫健通連接暫停",
+        "醫療數據外洩",
+        "網絡安全合規",
+        "強制通報機制"
+      ],
+      "references": [
+        {
+          "title": "衞生署繼續跟進早前公布的私家醫院網絡安全事件",
+          "source": "香港政府新聞公報",
+          "summary": "衞生署通報港安醫院事故影響範圍廣泛，已要求四星期內提交詳細調查報告。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm"
+        },
+        {
+          "title": "醫務衞生局高度關注香港港安醫院資料外洩事故",
+          "source": "香港政府新聞公報",
+          "summary": "醫衞局即時暫停港安醫院所有醫療機構與醫健通系統的連接，確保系統安全。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100740.htm"
+        },
+        {
+          "title": "「香港警察招募App」網絡安全事件",
+          "source": "香港政府新聞公報",
+          "summary": "警方發現招募App帳戶遭未經授權登入並暫停運作，反映公私營機構網絡安全同告嚴峻。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100709.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "政府對私營醫療機構的資訊保安監管是否足夠？現行法例對醫療數據外洩的懲罰阻嚇力是否需要提升？",
+          "economic": "私營醫院提升網絡防禦設施所需的大規模資本投入，對其營運成本及醫療服務收費的潛在影響。",
+          "social": "市民對醫療私隱的極度關注，醫健通系統作為公共醫療樞紐的公信力會否因事件受損。",
+          "env_culture": "醫療界別對數碼化便利與資料安全之間的風險意識落差，推動全行業資訊保安文化升級的迫切性。"
+        },
+        "stakeholders": [
+          {
+            "role": "醫務衞生局及衞生署",
+            "interest": "維護公營及互聯醫療系統（如醫健通）的整體安全性與公信力。",
+            "constraint": "私營醫院具獨立行政運作，政府直接介入其內部IT系統管理的法定權限有限。"
+          },
+          {
+            "role": "私家醫院管理層",
+            "interest": "維持醫院聲譽及商業運作，盡快恢復醫健通連接以減低病人流失。",
+            "constraint": "網絡安全防禦成本高昂，且過往對第三方IT供應商的合規審查存在盲點。"
+          },
+          {
+            "role": "廣大市民及病人",
+            "interest": "保障自身敏感醫療紀錄不被外洩或濫用，確保個人私隱權受到嚴密保護。",
+            "constraint": "對醫療大數據互聯互通的信心動搖，可能對參與電子健康紀錄產生抗拒感。"
+          },
+          {
+            "role": "個人資料私隱專員公署",
+            "interest": "嚴格執行《個人資料（私隱）條例》，調查違規企業並推動修例工作。",
+            "constraint": "現行條例在最高罰款額及強制通報時限上仍有完善空間。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "即時隔離受影響系統、切斷醫健通連接、要求提交獨立審查報告，防止危機擴大。",
+          "medium_term": "檢討私家醫院牌照條件，將網絡安全合規納入強制審查指標。",
+          "long_term": "全面修訂《個人資料（私隱）條例》引入強制通報機制及重罰，並建立全港醫療資安認證體系。",
+          "criteria_and_tradeoff": "在「維護公眾資訊安全及私隱」與「推動醫療數碼化及公私營協作效率」之間取得平衡，避免過度行政干預窒礙醫療科技創新。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 私院資安漏洞引發大規模醫療數據外洩；Who: 醫衞局、衞生署、私家醫院；What: 暫停醫健通連接並勒令限期整改；When: 2026年底至2027年起；Where: 全港私家醫院；How: 行政命令、牌照條款約束與獨立專家調查；How much: 涉及全港數百萬市民的醫健通數據安全防線。",
+          "comparison": "對比過往僅依賴業界自律的資訊保安指引，是次危機促使政府採取「斷正連線」的強力行政介入，標誌着醫療資安規管由「軟性指引」走向「硬性執法」。"
+        },
+        "three_step_flow": {
+          "step1_focus": "正視私營醫療機構網絡安全漏洞對全港公共醫療數據基建帶來的系統性風險。",
+          "step2_angles": "從法規監管、行政問責、私隱保障及公私營協作信任四個維度進行深度剖析。",
+          "step3_loop": "確保在推動智慧醫療與保障市民私隱之間建立具備強大防禦力與威嚇力的制度化平衡。"
+        }
+      }
+    },
+    {
+      "id": "t-20270101-2",
+      "category": "財政與經濟",
+      "title": "優化企業財資中心稅務優惠制度與鞏固國際金融中心地位",
+      "summary": "財經事務及庫務局與稅務局發表諮詢總結，落實優化香港企業財資中心（CTC）稅務優惠制度，引入更具競爭力的分級制度，並發布已修訂的《稅務條例釋義及執行指引第52號》。此政策旨在精準應對跨國企業在籌劃區域財資管理時的痛點，結合國家「十五五」規劃與香港回歸30周年的發展契機，進一步吸引海內外總部來港，鞏固香港作為國際金融及財資樞紐的競爭優勢。",
+      "keyPoints": [
+        "企業財資中心",
+        "稅務優惠分級制",
+        "跨國企業總部",
+        "國際金融樞紐"
+      ],
+      "references": [
+        {
+          "title": "財庫局和稅務局就有關優化香港企業財資中心稅務優惠制度發表諮詢總結",
+          "source": "香港政府新聞公報",
+          "summary": "公布優化諮詢總結並修訂指引，引入分級稅務優惠制度以解決業界痛點。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100449.htm"
+        },
+        {
+          "title": "香港海關擴展自由貿易協定中轉貨物便利計劃",
+          "source": "香港政府新聞公報",
+          "summary": "「中轉易」擴展至由內地經香港中轉往冰島的貨物，增強國際貿易樞紐功能。",
+          "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100342.htm"
+        },
+        {
+          "title": "李家超：感謝習近平對港澳關心支持　2027年對香港意義非凡",
+          "source": "香港電台港聞",
+          "summary": "特區政府全力推進《香港第一個五年規劃》並對接國家「十五五」規劃，鞏固發展動能。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883645-20270101.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "特區政府如何以敏捷的政策回應市場需求，透過行政立法協同優化財金法規以提升政策競爭力？",
+          "economic": "吸引跨國企業在港設立財資中心，帶動高端金融服務業、會計、法律及諮詢產業鏈的蓬勃發展，擴闊稅基。",
+          "social": "優化企業營商環境有助創造更多高增值就職機會，為本地青年提供優質的向上流動空間。",
+          "env_culture": "配合國家高水平對外開放戰略，鞏固香港作為內外雙循環重要節點的獨特功能定位。"
+        },
+        "stakeholders": [
+          {
+            "role": "財經事務及庫務局與稅務局",
+            "interest": "在合乎國際稅收標準（如OECD BEPS）前提下，最大化香港吸納跨國企業總部的吸引力。",
+            "constraint": "須平衡稅收收入與政策激勵之間的財政可持續性。"
+          },
+          {
+            "role": "跨國企業及大型集團",
+            "interest": "尋求更具靈活性與成本效益的稅務安排，以集中管理區內資金、外匯與融資活動。",
+            "constraint": "環球最低稅率（Pillar Two）等國際稅務新規的合規約束。"
+          },
+          {
+            "role": "金融業界及專業服務團體",
+            "interest": "樂見政府聽取意見並推出分級優惠，擴大業務客源與專業服務市場。",
+            "constraint": "需向海外客戶準確解讀及落實新修訂的稅務指引要求。"
+          },
+          {
+            "role": "立法會及經濟學者",
+            "interest": "監督政策成效、財政收支影響及對實體經濟的實際帶動作用。",
+            "constraint": "需評估全球地緣政治及競爭對手（如新加坡）的政策動態壓力。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "頒布修訂指引並向市場廣泛宣傳分級制度，吸引潛在企業落戶。",
+          "medium_term": "評估新制度下進駐香港的財資中心數量及其資金流動規模。",
+          "long_term": "深化與內地金融市場互聯互通，鞏固香港作為全球頂尖企業財資與總部經濟首選地的地位。",
+          "criteria_and_tradeoff": "在「維持香港低稅率與簡單稅制優勢」與「遵守國際反逃稅及公平稅負新規」之間作出精準政策拿捏。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 提升香港吸納跨國總部的競爭力；Who: 財庫局、稅務局、跨國企業；What: 優化企業財資中心稅務優惠並實施分級制；When: 2027年1月起正式落實；Where: 香港特別行政區；How: 修訂《稅務條例》與發布執行指引；How much: 惠及本港整體金融及專業服務業生態圈。",
+          "comparison": "相比鄰近地區積極爭奪跨國總部，香港透過精準分級優惠及「中轉易」等配套，展現出鞏固傳統金融優勢與開拓新增長點的行政效率。"
+        },
+        "three_step_flow": {
+          "step1_focus": "肯定優化企業財資中心稅務優惠對鞏固國際金融中心地位的戰略價值。",
+          "step2_angles": "從財政誘因、國際合規、產業聯動及總部經濟效應切入分析。",
+          "step3_loop": "確保政策在對接國家「十五五」規劃的同時，持續為本港經濟注入多元發展動能。"
+        }
+      }
+    },
+    {
+      "id": "t-20270101-3",
+      "category": "土地與基建",
+      "title": "北部都會區大學城用地申請與高等教育國際化發展",
+      "summary": "教育局就專上院校申請洪水橋大學城校園區用地正式截止，共接獲合資格專上院校提交十份建議書，反應極為積極。此項發展作為北部都會區建設的重要里程碑，由政務司司長主持專責審批小組將秉持擇優而取原則進行評審。政策旨在打造北都大學城為國際專上教育樞紐，吸引海內外頂尖人才及推動創科協同發展，同時考驗特區政府在土地規劃、資源分配與院校自主間的統籌能力。",
+      "keyPoints": [
+        "洪水橋大學城",
+        "北都大學城建設",
+        "專上院校建議書",
+        "國際教育樞紐"
+      ],
+      "references": [
+        {
+          "title": "教育局就專上院校申請洪水橋大學城校園區用地回應傳媒查詢",
+          "source": "香港政府新聞公報",
+          "summary": "洪水橋大學城用地申請正式截止，共接獲10份高質素建議書，政務司司長主持專責審批小組將嚴格審核。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100637.htm"
+        },
+        {
+          "title": "立法會會繼續配合政府施政　聆聽不同階層意見",
+          "source": "香港電台港聞",
+          "summary": "立法會主席李慧琼強調立法會全力配合政府施政，為創科發展、人才引進和產業升級營造有利環境。",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883608-20270101.htm"
+        },
+        {
+          "title": "樓宇維修支援及服務局董事局任命",
+          "source": "香港政府新聞公報",
+          "summary": "政府委任董事局成員以加強樓宇維修把關及基建配套，配合北都長遠發展。",
+          "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100476.htm"
+        }
+      ],
+      "analysis_frameworks": {
+        "dimensions": {
+          "governance": "跨部門專責審批機制（由政務司司長領導）在土地批核與高等教育策略規劃中的統籌與領導作用。",
+          "economic": "透過大學城建設帶動北部都會區的學研經濟、產學研協同創新及高端人才聚落效應。",
+          "social": "擴大本港高等教育容量，為本地及非本地生提供更優質的學習與生活環境，促進社會向上流動。",
+          "env_culture": "大學城校園規劃與綠色基建、碳中和目標及城鄉共融的平衡考量。"
+        },
+        "stakeholders": [
+          {
+            "role": "教育局及北都統籌辦公室",
+            "interest": "确保大學城用地分配符合香港長遠高等教育定位及「國際專上教育樞紐」的戰略目標。",
+            "constraint": "土地資源有限，須在眾多優秀申請中作出公平、透明且具前瞻性的甄選。"
+          },
+          {
+            "role": "本港及海內外專上院校",
+            "interest": "爭取校園區擴展空間以發展特色學科、科研實驗室及宿舍，提升國際競爭力。",
+            "constraint": "龐大的基建投資成本及未來的財務自負盈虧壓力。"
+          },
+          {
+            "role": "北部都會區居民及地區持份者",
+            "interest": "期望大學城帶動社區經濟、交通配套改善及就業機會。",
+            "constraint": "擔憂大型工程期間的交通負荷及社區承載力短期內受壓。"
+          },
+          {
+            "role": "立法會教育事務委員會議員",
+            "interest": "監督用地審批過程的公正性及公帑運用效益。",
+            "constraint": "需平衡不同院校的發展訴求與整體香港高等教育布局。"
+          }
+        ],
+        "timeline_tradeoffs": {
+          "short_term": "由政務司司長主持的專責小組進行嚴格評審，擇優批出洪水橋大學城用地。",
+          "medium_term": "展開詳細校園基建規劃與工程動工，落實各院校的發展藍圖。",
+          "long_term": "大學城全面落成啟用，形成集產、學、研於一體的國際化創科與教育高地。",
+          "criteria_and_tradeoff": "在「滿足院校短期擴展急切需求」與「確保北部都會區長遠空間規劃合理性」之間作出策略取捨。"
+        },
+        "mechanism_context": {
+          "structure_5w2h": "Why: 推進北部都會區大學城建設以打造國際專上教育樞紐；Who: 教育局、政務司司長審批小組、各大專院校；What: 處理洪水橋校園區用地申請及評審10份建議書；When: 2026年底至2027年；Where: 北部都會區洪水橋；How: 公開、透明、擇優而取的審批機制；How much: 影響全港未來數十年高等教育布局與人才戰略。",
+          "comparison": "相較過去傳統大學校園擴建的零散模式，北都大學城體現了政府透過頂層設計（Top-down Planning）將高等教育發展與區域經發戰略深度融合的嶄新行政思維。"
+        },
+        "three_step_flow": {
+          "step1_focus": "肯定洪水橋大學城用地申請反應熱烈，彰顯香港作為國際教育樞紐的強大吸引力。",
+          "step2_angles": "從跨部門審批領導力、產學研協同效應、北都整體規劃及人才戰略切入分析。",
+          "step3_loop": "確保大學城建設切實對接國家「十五五」規劃，為香港長遠高質量發展提供不竭的智力與人才支撐。"
+        }
+      }
+    }
+  ],
+  "jreQuestions": [
+    {
+      "id": "jre-20270101-1",
+      "lang": "EN",
+      "title": "Enhancing Cybersecurity and Data Governance in Public-Private Healthcare Collaboration",
+      "prompt": "Recent cybersecurity incidents involving private hospitals have exposed significant vulnerabilities in patient data management, prompting the Health Bureau to suspend their connection to the Electronic Health Record Sharing System (eHRSS). Discuss the policy implications of this crisis. How should the HKSAR Government balance the promotion of smart healthcare and public-private collaboration with the imperative of safeguarding data privacy and cyber resilience?",
+      "framework": [
+        "1. [Core Policy Context] Acknowledge the gravity of recent private hospital data breaches and the Health Bureau's prompt action (suspending eHRSS connection) to protect public cyber integrity, highlighting the tension between digital innovation and cybersecurity.",
+        "2. [Stakeholder Analysis & Trade-offs] Examine the competing interests between private medical institutions seeking operational autonomy and the Government's duty to enforce stringent data governance; evaluate the impact on public trust in smart health initiatives.",
+        "3. [Actionable Recommendations] Propose a three-pronged strategy: (a) legislate mandatory reporting mechanisms with heavier penalties under the Privacy Ordinance, (b) establish robust cybersecurity auditing standards as a prerequisite for eHRSS integration, and (c) provide technical support and capacity-building for smaller medical providers."
+      ],
+      "sampleParagraph": "Safeguarding data integrity in public-private healthcare collaboration is paramount. While the rapid expansion of digital health infrastructure like eHRSS drives efficiency, recent security breaches in private hospitals underline the perils of inadequate cyber resilience. To restore public confidence, the HKSAR Government must adopt a proactive regulatory posture. This entails conditioning eHRSS connectivity on rigorous, audited cybersecurity standards and enacting mandatory data breach notification laws. Ultimately, robust governance is not an impediment to innovation, but its indispensable foundation."
+    },
+    {
+      "id": "jre-20270101-2",
+      "lang": "ZH",
+      "title": "論北部都會區大學城建設與香港國際專上教育樞紐的協同發展",
+      "prompt": "教育局就洪水橋大學城校園區用地合資格專上院校建議書的申請經已截止，共接獲十份建議書反應積極。請從公共行政與政策分析角度，探討政府如何透過跨部門統籌機制，確保大學城建設切實推進香港發展成為國際專上教育樞紐，並平衡資源分配與院校自主。",
+      "framework": [
+        "1. 【審題與核心定位】指出洪水橋大學城是北部都會區建設的重要里程碑，標誌着政府以頂層設計將高等教育布局與區域創科發展深度結合。",
+        "2. 【持份者與利弊權衡】分析政務司司長主持的專責審批小組如何在「擇優而取」與「平衡各大專院校發展訴求」之間作出公正透明的資源配置。",
+        "3. 【分階段落地建議】提出短中期落實方案：包括優化產學研協同創新機制、完善北都交通與生活配套，以及建立長遠績效指標（KPI）以評估大學城對國際人才匯聚的實際貢獻。"
+      ],
+      "sampleParagraph": "洪水橋大學城用地的積極反響，充分體現了各界對北部都會區發展前景的信心。為將本港打造成為國際專上教育樞紐，特區政府必須發揮強有力的跨部門統籌角色。審批小組在秉持公平、透明和擇優而取原則的同時，應引導各大專院校發揮優勢學科，深化產學研協同效應。長遠而言，必須將大學城建設與香港整體創科產業鏈緊密掛鈎，吸引全球頂尖人才，確保公帑投入發揮最大社會與經濟效益。"
+    }
+  ],
+  "vocab": [
+    {
+      "category": "醫療與民生",
+      "zh": "電子健康紀錄統籌處",
+      "en": "Electronic Health Record Office (eHRO)",
+      "note": "醫務衞生局轄下負責統籌電子健康紀錄（醫健通）系統發展之專責機構"
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "強制通報機制",
+      "en": "Mandatory Notification Mechanism",
+      "note": "針對個人資料外洩事故要求機構於法定期限內向當局及受影響者通報之法定制度"
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "企業財資中心",
+      "en": "Corporate Treasury Centre (CTC)",
+      "note": "跨國企業在港設立專責管理集團內財務、融資及外匯風險之中心"
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "中轉貨物便利計劃",
+      "en": "Free Trade Agreement Transhipment Facilitation Scheme (Facilitation Scheme)",
+      "note": "香港海關推行之便利中轉貨物享有自由貿易協定關稅優惠之行政計劃"
+    },
+    {
+      "category": "土地與基建",
+      "zh": "洪水橋大學城校園區",
+      "en": "Hung Shui Kiu University Town Campus Area",
+      "note": "位於北部都會區專為發展專上教育及科研設施而規劃之策略性用地"
+    },
+    {
+      "category": "管治與法治",
+      "zh": "專責審批小組",
+      "en": "Dedicated Vetting Panel",
+      "note": "由高級官员（如政務司司長）領導負責審核重大政策項目申請之跨部門委員會"
+    }
+  ],
+  "interviews": [
+    {
+      "type": "小組討論",
+      "title": "私家醫院資料外洩危機與公共醫療資安防線之重建",
+      "question": "「近日私家醫院發生嚴重網絡安全事故導致病人醫療紀錄外洩，政府隨即暫停其醫健通連接。有意見認為政府反應過度影響私院運作，亦有意見認為應實施更嚴厲罰則。作為AO，你在小組討論中應如何引導討論以達致平衡？」",
+      "tips": [
+        "展現以公眾利益及資訊安全為首要考量的管治思維",
+        "兼顧私人醫療機構的營運現實與合規成本",
+        "提出具建設性的制度化完善方案而非情緒化批評"
+      ],
+      "framework": [
+        "1. 【破題定調】確立「資安至上、公信第一」的討論基調，指出醫健通作為公共基建不容有失。",
+        "2. 【多方權衡】理性分析暫停連接的必要性與對私院營運的短期衝擊，探討如何協助其限期整改。",
+        "3. 【折衷落地】總結各方意見，建議引入分級審查與強制資安認證，在保障私隱與推動智慧醫療間取得最佳平衡。"
+      ],
+      "sampleAnswer": "在討論私家醫院資安事件時，我們必須確立以保障公眾私隱及維護醫健通系統公信力為首要原則。暫停涉事醫院連接是必要且果斷的風險管控措施，並非過度反應。未來，我們應推動更嚴格的資安合規框架，引入強制通報及獨立審查機制，協助私營醫療機構提升防禦能力，從而在確保資訊安全的前提下，繼續穩妥推進公私營醫療協作。"
+    },
+    {
+      "type": "個人面試 / 情境題",
+      "title": "應對北都大學城用地競爭與跨部門審批挑戰",
+      "question": "「北部都會區洪水橋大學城用地申請反應熱烈，十家院校競逐有限土地。若你是負責統籌審批工作的AO，面對院校的各方遊說及土地資源緊絀的壓力，你會如何確保審批過程公平公正並向公眾交代？」",
+      "tips": [
+        "強調公開、透明、擇優而取的審批原則與客觀評審準則",
+        "展現政務主任的政治敏感度與抵禦外來干擾的堅定立場",
+        "闡述如何透過清晰的溝通向公眾及未能中選的院校做好解說工作"
+      ],
+      "framework": [
+        "1. 【即時應變】堅持政務司司長領導的專責審批小組之客觀獨立性，嚴守機密與公平競爭原則。",
+        "2. 【根因排查】確立清晰的評審KPI（如學科優勢、科研能力、對北都產業協同的貢獻度等）。",
+        "3. 【長遠防範】做好全方位解說與公關預案，向公眾及落選院校詳細交代評審準則，確保程序公義與施政透明度。"
+      ],
+      "sampleAnswer": "面對北都大學城用地的熱烈競逐，作為負責統籌的AO，我會堅守公開、透明和擇優而取的原則。評審工作將严格依照政務司司長領導的專責小組既定客觀準則進行，重點評估院校的學科優勢、科研實力及其對北部都會區整體創科產業鏈的貢獻。對於未獲批的院校，我們將透過具建設性的溝通做好解說，確保整個審批過程經得起公眾與議會的監察，落實公平公正的良好管治。"
+    }
+  ]
+}

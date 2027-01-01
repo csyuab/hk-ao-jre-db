@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "items": [
+    {
+      "category": "管治與法治",
+      "zh": "強制通報機制",
+      "en": "Mandatory Breach Notification Mechanism",
+      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
+      "count": 3
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "電子健康紀錄統籌處",
+      "en": "Electronic Health Record Office (eHRO)",
+      "note": "醫務衞生局轄下負責統籌電子健康紀錄（醫健通）系統發展之專責機構",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "count": 1
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "企業財資中心",
+      "en": "Corporate Treasury Centre (CTC)",
+      "note": "跨國企業在港設立專責管理集團內財務、融資及外匯風險之中心",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "count": 1
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "中轉貨物便利計劃",
+      "en": "Free Trade Agreement Transhipment Facilitation Scheme (Facilitation Scheme)",
+      "note": "香港海關推行之便利中轉貨物享有自由貿易協定關稅優惠之行政計劃",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "count": 1
+    },
+    {
+      "category": "土地與基建",
+      "zh": "洪水橋大學城校園區",
+      "en": "Hung Shui Kiu University Town Campus Area",
+      "note": "位於北部都會區專為發展專上教育及科研設施而規劃之策略性用地",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "count": 1
+    },
+    {
+      "category": "管治與法治",
+      "zh": "專責審批小組",
+      "en": "Dedicated Vetting Panel",
+      "note": "由高級官员（如政務司司長）領導負責審核重大政策項目申請之跨部門委員會",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "count": 1
+    },
     {
       "category": "土地與基建",
       "zh": "違例斜坡工程",
@@ -135,15 +189,6 @@
       "firstSeen": "2026-12-28",
       "lastSeen": "2026-12-28",
       "count": 1
-    },
-    {
-      "category": "管治與法治",
-      "zh": "強制通報機制",
-      "en": "Mandatory Breach Notification Mechanism",
-      "note": "指法律強制規定機構在發生資料外洩後於指定時限內向監管機構及公眾通報的制度。",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27",
-      "count": 2
     },
     {
       "category": "管治與法治",
