@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "items": [
+    {
+      "category": "財政與經濟",
+      "zh": "企業財資中心",
+      "en": "Corporate Treasury Centre (CTC)",
+      "note": "跨國企業在港設立專責管理集團內財務、融資及外匯風險之中心",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "count": 2
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "遊客承載力",
+      "en": "Visitor Carrying Capacity",
+      "note": "郊野公園或景點在不破壞生態環境下所能承受之最大遊客數量。",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2027-01-02",
+      "count": 2
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "醫健通系統",
+      "en": "Electronic Health Record Sharing System (eHRSS)",
+      "note": "香港跨界別互通病人醫療紀錄的數碼基建",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "count": 1
+    },
+    {
+      "category": "醫療與民生",
+      "zh": "資料外洩事故",
+      "en": "Data Breach Incident",
+      "note": "個人資料或醫療紀錄遭未經授權存取的資安事件",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "count": 1
+    },
+    {
+      "category": "財政與經濟",
+      "zh": "黃金中央清算及結算系統",
+      "en": "Gold Central Clearing and Settlement System",
+      "note": "金管局推動的大宗商品生態圈金融基建",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "count": 1
+    },
+    {
+      "category": "綠色與交通",
+      "zh": "實名預約制",
+      "en": "Real-name Booking System",
+      "note": "防止炒賣名額及有效追蹤訪客身份的管理措施",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "count": 1
+    },
     {
       "category": "管治與法治",
       "zh": "強制通報機制",
@@ -15,15 +69,6 @@
       "zh": "電子健康紀錄統籌處",
       "en": "Electronic Health Record Office (eHRO)",
       "note": "醫務衞生局轄下負責統籌電子健康紀錄（醫健通）系統發展之專責機構",
-      "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "count": 1
-    },
-    {
-      "category": "財政與經濟",
-      "zh": "企業財資中心",
-      "en": "Corporate Treasury Centre (CTC)",
-      "note": "跨國企業在港設立專責管理集團內財務、融資及外匯風險之中心",
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01",
       "count": 1
@@ -204,15 +249,6 @@
       "zh": "臨時避寒中心",
       "en": "Temporary Cold Shelter",
       "note": "民政事務總署於寒冷天氣警告生效時開放予公眾避寒之處所。",
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-27",
-      "count": 1
-    },
-    {
-      "category": "綠色與交通",
-      "zh": "遊客承載力",
-      "en": "Visitor Carrying Capacity",
-      "note": "郊野公園或景點在不破壞生態環境下所能承受之最大遊客數量。",
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-27",
       "count": 1
